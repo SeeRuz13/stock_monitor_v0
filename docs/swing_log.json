@@ -1,5 +1,5 @@
 {
-  "last_signal_date": "2026-11-27",
+  "last_signal_date": "2026-12-01",
   "trades": [
     {
       "id": "DIS-2026-11-25-breakout",
@@ -17,10 +17,10 @@
       "indicative_target": 138.4294,
       "entry_date": "2026-11-27",
       "entry": 125.45,
-      "return_pct": 1.022,
-      "r_multiple": 0.205,
-      "last_price": 127.24,
-      "days": 1
+      "return_pct": 2.094,
+      "r_multiple": 0.419,
+      "last_price": 128.59,
+      "days": 2
     }
   ],
   "last_weekly_summary": "2026-11-27"

@@ -1,12 +1,63 @@
 {
-  "updated": "2026-11-28T03:24+00:00",
+  "updated": "2026-12-01T10:03+00:00",
   "pac_market": {
     "reference": "CW8.PA",
-    "drawdown_pct": -4.94,
-    "above_sma_pct": 2.28,
+    "drawdown_pct": -2.67,
+    "above_sma_pct": 4.53,
     "multiplier": 1.0
   },
-  "setups_today": [],
+  "setups_today": [
+    {
+      "ticker": "DIS",
+      "name": "Disney",
+      "eligible": true,
+      "score": 0.002,
+      "stats": {
+        "trades": 21,
+        "win_rate": 52.4,
+        "avg_win_pct": 3.99,
+        "avg_loss_pct": -3.67,
+        "expectancy_pct": 0.344,
+        "expectancy_r": 0.002,
+        "profit_factor": 1.2,
+        "avg_days": 10.0
+      },
+      "setup": "breakout",
+      "signal_date": "2026-11-30",
+      "entry_ref": 128.59,
+      "stop": 122.4839,
+      "target": 140.8021,
+      "exit_on_sma": false,
+      "max_days": 15,
+      "atr": 3.053,
+      "indicative_target": 140.8021
+    },
+    {
+      "ticker": "RO.SW",
+      "name": "Roche",
+      "eligible": false,
+      "score": -0.072,
+      "stats": {
+        "trades": 56,
+        "win_rate": 60.7,
+        "avg_win_pct": 1.16,
+        "avg_loss_pct": -2.69,
+        "expectancy_pct": -0.352,
+        "expectancy_r": -0.072,
+        "profit_factor": 0.67,
+        "avg_days": 3.2
+      },
+      "setup": "pullback",
+      "signal_date": "2026-12-01",
+      "entry_ref": 408.0,
+      "stop": 392.4255,
+      "target": null,
+      "exit_on_sma": true,
+      "max_days": 10,
+      "atr": 6.2298,
+      "indicative_target": 411.4
+    }
+  ],
   "paper": {
     "open": [
       {
@@ -25,10 +76,10 @@
         "indicative_target": 138.4294,
         "entry_date": "2026-11-27",
         "entry": 125.45,
-        "return_pct": 1.022,
-        "r_multiple": 0.205,
-        "last_price": 127.24,
-        "days": 1
+        "return_pct": 2.094,
+        "r_multiple": 0.419,
+        "last_price": 128.59,
+        "days": 2
       }
     ],
     "recent_closed": [],
