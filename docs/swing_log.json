@@ -1,5 +1,5 @@
 {
-  "last_signal_date": "2026-12-01",
+  "last_signal_date": "2026-12-02",
   "trades": [
     {
       "id": "DIS-2026-11-25-breakout",
@@ -17,10 +17,25 @@
       "indicative_target": 138.4294,
       "entry_date": "2026-11-27",
       "entry": 125.45,
-      "return_pct": 2.094,
-      "r_multiple": 0.419,
-      "last_price": 128.59,
-      "days": 2
+      "return_pct": 3.372,
+      "r_multiple": 0.675,
+      "last_price": 130.2,
+      "days": 4
+    },
+    {
+      "id": "CPR.MI-2026-12-02-breakout",
+      "ticker": "CPR.MI",
+      "name": "Campari",
+      "status": "pending",
+      "setup": "breakout",
+      "signal_date": "2026-12-02",
+      "entry_ref": 7.058,
+      "stop": 6.7817,
+      "target": 7.6107,
+      "exit_on_sma": false,
+      "max_days": 15,
+      "atr": 0.1382,
+      "indicative_target": 7.6107
     }
   ],
   "last_weekly_summary": "2026-11-27"
