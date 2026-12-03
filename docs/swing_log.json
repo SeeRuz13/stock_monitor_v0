@@ -1,5 +1,5 @@
 {
-  "last_signal_date": "2026-12-02",
+  "last_signal_date": "2026-12-03",
   "trades": [
     {
       "id": "DIS-2026-11-25-breakout",
@@ -17,16 +17,16 @@
       "indicative_target": 138.4294,
       "entry_date": "2026-11-27",
       "entry": 125.45,
-      "return_pct": 3.372,
-      "r_multiple": 0.675,
-      "last_price": 130.2,
-      "days": 4
+      "return_pct": 3.154,
+      "r_multiple": 0.632,
+      "last_price": 129.925,
+      "days": 5
     },
     {
       "id": "CPR.MI-2026-12-02-breakout",
       "ticker": "CPR.MI",
       "name": "Campari",
-      "status": "pending",
+      "status": "open",
       "setup": "breakout",
       "signal_date": "2026-12-02",
       "entry_ref": 7.058,
@@ -35,7 +35,28 @@
       "exit_on_sma": false,
       "max_days": 15,
       "atr": 0.1382,
-      "indicative_target": 7.6107
+      "indicative_target": 7.6107,
+      "entry_date": "2026-12-03",
+      "entry": 7.002,
+      "return_pct": 0.655,
+      "r_multiple": 0.208,
+      "last_price": 7.062,
+      "days": 1
+    },
+    {
+      "id": "LDO.MI-2026-12-03-breakout",
+      "ticker": "LDO.MI",
+      "name": "Leonardo",
+      "status": "pending",
+      "setup": "breakout",
+      "signal_date": "2026-12-03",
+      "entry_ref": 55.37,
+      "stop": 52.1911,
+      "target": 61.7278,
+      "exit_on_sma": false,
+      "max_days": 15,
+      "atr": 1.5895,
+      "indicative_target": 61.7278
     }
   ],
   "last_weekly_summary": "2026-11-27"
