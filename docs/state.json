@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T21:05+00:00",
+  "updated": "2026-12-05T02:58+00:00",
   "pac_market": {
     "reference": "CW8.PA",
     "drawdown_pct": -1.13,
@@ -48,39 +48,14 @@
         "avg_days": 3.2
       },
       "setup": "pullback",
-      "signal_date": "2026-12-03",
-      "entry_ref": 467.11,
-      "stop": 429.0214,
+      "signal_date": "2026-12-04",
+      "entry_ref": 450.0,
+      "stop": 410.8856,
       "target": null,
       "exit_on_sma": true,
       "max_days": 10,
-      "atr": 15.2354,
-      "indicative_target": 479.832
-    },
-    {
-      "ticker": "WMT",
-      "name": "Walmart",
-      "eligible": false,
-      "score": -0.063,
-      "stats": {
-        "trades": 82,
-        "win_rate": 54.9,
-        "avg_win_pct": 0.9,
-        "avg_loss_pct": -1.67,
-        "expectancy_pct": -0.259,
-        "expectancy_r": -0.063,
-        "profit_factor": 0.66,
-        "avg_days": 3.2
-      },
-      "setup": "pullback",
-      "signal_date": "2026-12-03",
-      "entry_ref": 126.04,
-      "stop": 119.0228,
-      "target": null,
-      "exit_on_sma": true,
-      "max_days": 10,
-      "atr": 2.8069,
-      "indicative_target": 128.638
+      "atr": 15.6458,
+      "indicative_target": 471.262
     },
     {
       "ticker": "SAP.DE",
@@ -123,14 +98,14 @@
         "avg_days": 3.4
       },
       "setup": "pullback",
-      "signal_date": "2026-12-03",
-      "entry_ref": 346.85,
-      "stop": 327.889,
+      "signal_date": "2026-12-04",
+      "entry_ref": 345.87,
+      "stop": 327.0758,
       "target": null,
       "exit_on_sma": true,
       "max_days": 10,
-      "atr": 7.5844,
-      "indicative_target": 352.306
+      "atr": 7.5177,
+      "indicative_target": 349.772
     }
   ],
   "paper": {
@@ -151,10 +126,10 @@
         "indicative_target": 138.4294,
         "entry_date": "2026-11-27",
         "entry": 125.45,
-        "return_pct": 3.154,
-        "r_multiple": 0.632,
-        "last_price": 129.925,
-        "days": 5
+        "return_pct": 3.237,
+        "r_multiple": 0.648,
+        "last_price": 130.03,
+        "days": 6
       },
       {
         "id": "CPR.MI-2026-12-02-breakout",

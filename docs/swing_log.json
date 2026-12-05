@@ -1,5 +1,5 @@
 {
-  "last_signal_date": "2026-12-03",
+  "last_signal_date": "2026-12-04",
   "trades": [
     {
       "id": "DIS-2026-11-25-breakout",
@@ -17,10 +17,10 @@
       "indicative_target": 138.4294,
       "entry_date": "2026-11-27",
       "entry": 125.45,
-      "return_pct": 3.154,
-      "r_multiple": 0.632,
-      "last_price": 129.925,
-      "days": 5
+      "return_pct": 3.237,
+      "r_multiple": 0.648,
+      "last_price": 130.03,
+      "days": 6
     },
     {
       "id": "CPR.MI-2026-12-02-breakout",
@@ -59,5 +59,5 @@
       "indicative_target": 61.7278
     }
   ],
-  "last_weekly_summary": "2026-11-27"
+  "last_weekly_summary": "2026-12-04"
 }
