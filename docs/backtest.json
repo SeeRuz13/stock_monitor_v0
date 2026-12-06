@@ -1,37 +1,37 @@
 {
-  "updated": "2026-11-29T18:28+00:00",
+  "updated": "2026-12-06T18:29+00:00",
   "swing": {
     "setups": {
       "pullback": {
-        "trades": 5399,
+        "trades": 5394,
         "win_rate": 62.3,
         "avg_win_pct": 1.8,
         "avg_loss_pct": -3.3,
-        "expectancy_pct": -0.121,
+        "expectancy_pct": -0.12,
         "expectancy_r": -0.034,
         "profit_factor": 0.9,
         "avg_days": 3.3
       },
       "breakout": {
-        "trades": 2185,
-        "win_rate": 47.8,
-        "avg_win_pct": 5.57,
-        "avg_loss_pct": -4.18,
-        "expectancy_pct": 0.482,
-        "expectancy_r": 0.08,
-        "profit_factor": 1.22,
+        "trades": 2169,
+        "win_rate": 47.9,
+        "avg_win_pct": 5.58,
+        "avg_loss_pct": -4.19,
+        "expectancy_pct": 0.494,
+        "expectancy_r": 0.081,
+        "profit_factor": 1.23,
         "avg_days": 10.5
       }
     },
     "setups_by_market": {
       "pullback": {
         "IT": {
-          "trades": 1633,
+          "trades": 1630,
           "win_rate": 61.5,
           "avg_win_pct": 1.69,
-          "avg_loss_pct": -3.52,
-          "expectancy_pct": -0.316,
-          "expectancy_r": -0.058,
+          "avg_loss_pct": -3.53,
+          "expectancy_pct": -0.319,
+          "expectancy_r": -0.059,
           "profit_factor": 0.77,
           "avg_days": 3.4
         },
@@ -40,51 +40,51 @@
           "win_rate": 65.3,
           "avg_win_pct": 1.63,
           "avg_loss_pct": -2.85,
-          "expectancy_pct": 0.074,
+          "expectancy_pct": 0.076,
           "expectancy_r": -0.012,
-          "profit_factor": 1.07,
-          "avg_days": 3.2
+          "profit_factor": 1.08,
+          "avg_days": 3.3
         },
         "US": {
-          "trades": 2085,
+          "trades": 2083,
           "win_rate": 60.6,
           "avg_win_pct": 2.04,
           "avg_loss_pct": -3.46,
-          "expectancy_pct": -0.126,
-          "expectancy_r": -0.032,
+          "expectancy_pct": -0.124,
+          "expectancy_r": -0.031,
           "profit_factor": 0.91,
           "avg_days": 3.3
         }
       },
       "breakout": {
         "IT": {
-          "trades": 761,
-          "win_rate": 51.9,
-          "avg_win_pct": 5.12,
-          "avg_loss_pct": -4.19,
-          "expectancy_pct": 0.642,
-          "expectancy_r": 0.145,
+          "trades": 753,
+          "win_rate": 52.3,
+          "avg_win_pct": 5.11,
+          "avg_loss_pct": -4.23,
+          "expectancy_pct": 0.655,
+          "expectancy_r": 0.15,
           "profit_factor": 1.32,
           "avg_days": 10.8
         },
         "EU": {
-          "trades": 596,
-          "win_rate": 44.8,
-          "avg_win_pct": 5.05,
+          "trades": 592,
+          "win_rate": 44.6,
+          "avg_win_pct": 5.08,
           "avg_loss_pct": -3.47,
-          "expectancy_pct": 0.345,
-          "expectancy_r": 0.063,
+          "expectancy_pct": 0.343,
+          "expectancy_r": 0.06,
           "profit_factor": 1.18,
           "avg_days": 10.7
         },
         "US": {
-          "trades": 828,
-          "win_rate": 46.3,
-          "avg_win_pct": 6.4,
-          "avg_loss_pct": -4.7,
-          "expectancy_pct": 0.433,
-          "expectancy_r": 0.032,
-          "profit_factor": 1.17,
+          "trades": 824,
+          "win_rate": 46.4,
+          "avg_win_pct": 6.41,
+          "avg_loss_pct": -4.69,
+          "expectancy_pct": 0.455,
+          "expectancy_r": 0.034,
+          "profit_factor": 1.18,
           "avg_days": 10.0
         }
       }
@@ -92,21 +92,21 @@
     "setups_by_year": {
       "pullback": {
         "2017": {
-          "trades": 208,
-          "win_rate": 59.6,
+          "trades": 200,
+          "win_rate": 59.0,
           "avg_win_pct": 1.27,
-          "avg_loss_pct": -2.18,
-          "expectancy_pct": -0.121,
-          "expectancy_r": -0.017,
-          "profit_factor": 0.86,
+          "avg_loss_pct": -2.16,
+          "expectancy_pct": -0.138,
+          "expectancy_r": -0.02,
+          "profit_factor": 0.84,
           "avg_days": 3.4
         },
         "2018": {
           "trades": 507,
           "win_rate": 58.4,
           "avg_win_pct": 1.74,
-          "avg_loss_pct": -3.54,
-          "expectancy_pct": -0.456,
+          "avg_loss_pct": -3.53,
+          "expectancy_pct": -0.453,
           "expectancy_r": -0.094,
           "profit_factor": 0.69,
           "avg_days": 3.2
@@ -153,9 +153,9 @@
         },
         "2023": {
           "trades": 678,
-          "win_rate": 67.0,
-          "avg_win_pct": 1.89,
-          "avg_loss_pct": -3.02,
+          "win_rate": 67.1,
+          "avg_win_pct": 1.88,
+          "avg_loss_pct": -3.03,
           "expectancy_pct": 0.268,
           "expectancy_r": 0.039,
           "profit_factor": 1.27,
@@ -182,26 +182,26 @@
           "avg_days": 3.5
         },
         "2026": {
-          "trades": 601,
-          "win_rate": 63.6,
-          "avg_win_pct": 2.11,
+          "trades": 604,
+          "win_rate": 63.7,
+          "avg_win_pct": 2.1,
           "avg_loss_pct": -3.38,
-          "expectancy_pct": 0.107,
-          "expectancy_r": 0.006,
+          "expectancy_pct": 0.114,
+          "expectancy_r": 0.007,
           "profit_factor": 1.09,
-          "avg_days": 3.4
+          "avg_days": 3.3
         }
       },
       "breakout": {
         "2017": {
-          "trades": 96,
-          "win_rate": 47.9,
-          "avg_win_pct": 3.49,
-          "avg_loss_pct": -3.15,
-          "expectancy_pct": 0.033,
-          "expectancy_r": 0.025,
-          "profit_factor": 1.02,
-          "avg_days": 10.8
+          "trades": 83,
+          "win_rate": 48.2,
+          "avg_win_pct": 3.48,
+          "avg_loss_pct": -3.13,
+          "expectancy_pct": 0.057,
+          "expectancy_r": 0.014,
+          "profit_factor": 1.04,
+          "avg_days": 10.6
         },
         "2018": {
           "trades": 205,
@@ -214,33 +214,33 @@
           "avg_days": 9.8
         },
         "2019": {
-          "trades": 265,
-          "win_rate": 47.5,
+          "trades": 262,
+          "win_rate": 48.1,
           "avg_win_pct": 4.17,
           "avg_loss_pct": -3.52,
-          "expectancy_pct": 0.136,
-          "expectancy_r": 0.076,
-          "profit_factor": 1.07,
+          "expectancy_pct": 0.177,
+          "expectancy_r": 0.086,
+          "profit_factor": 1.1,
           "avg_days": 11.3
         },
         "2020": {
           "trades": 235,
-          "win_rate": 46.4,
-          "avg_win_pct": 7.12,
-          "avg_loss_pct": -4.83,
-          "expectancy_pct": 0.713,
-          "expectancy_r": 0.073,
-          "profit_factor": 1.28,
+          "win_rate": 46.8,
+          "avg_win_pct": 7.08,
+          "avg_loss_pct": -4.85,
+          "expectancy_pct": 0.738,
+          "expectancy_r": 0.078,
+          "profit_factor": 1.29,
           "avg_days": 9.6
         },
         "2021": {
-          "trades": 257,
-          "win_rate": 51.8,
+          "trades": 258,
+          "win_rate": 51.6,
           "avg_win_pct": 4.83,
-          "avg_loss_pct": -4.43,
-          "expectancy_pct": 0.364,
-          "expectancy_r": 0.1,
-          "profit_factor": 1.17,
+          "avg_loss_pct": -4.41,
+          "expectancy_pct": 0.352,
+          "expectancy_r": 0.095,
+          "profit_factor": 1.16,
           "avg_days": 10.5
         },
         "2022": {
@@ -254,13 +254,13 @@
           "avg_days": 10.6
         },
         "2023": {
-          "trades": 292,
-          "win_rate": 45.9,
+          "trades": 291,
+          "win_rate": 46.0,
           "avg_win_pct": 5.5,
           "avg_loss_pct": -4.05,
-          "expectancy_pct": 0.333,
-          "expectancy_r": 0.009,
-          "profit_factor": 1.15,
+          "expectancy_pct": 0.343,
+          "expectancy_r": 0.012,
+          "profit_factor": 1.16,
           "avg_days": 10.9
         },
         "2024": {
@@ -383,9 +383,9 @@
             "win_rate": 67.6,
             "avg_win_pct": 1.41,
             "avg_loss_pct": -2.93,
-            "expectancy_pct": 0.002,
+            "expectancy_pct": 0.005,
             "expectancy_r": 0.02,
-            "profit_factor": 1.0,
+            "profit_factor": 1.01,
             "avg_days": 3.5
           },
           "breakout": {
@@ -431,23 +431,23 @@
         "market": "IT",
         "setups": {
           "pullback": {
-            "trades": 74,
-            "win_rate": 59.5,
-            "avg_win_pct": 1.21,
+            "trades": 73,
+            "win_rate": 58.9,
+            "avg_win_pct": 1.2,
             "avg_loss_pct": -2.68,
-            "expectancy_pct": -0.367,
-            "expectancy_r": -0.076,
-            "profit_factor": 0.66,
+            "expectancy_pct": -0.393,
+            "expectancy_r": -0.079,
+            "profit_factor": 0.64,
             "avg_days": 3.7
           },
           "breakout": {
             "trades": 31,
-            "win_rate": 48.4,
-            "avg_win_pct": 3.75,
-            "avg_loss_pct": -3.37,
-            "expectancy_pct": 0.074,
-            "expectancy_r": 0.027,
-            "profit_factor": 1.04,
+            "win_rate": 51.6,
+            "avg_win_pct": 3.54,
+            "avg_loss_pct": -3.44,
+            "expectancy_pct": 0.165,
+            "expectancy_r": 0.053,
+            "profit_factor": 1.1,
             "avg_days": 11.0
           }
         }
@@ -457,14 +457,14 @@
         "market": "IT",
         "setups": {
           "pullback": {
-            "trades": 81,
-            "win_rate": 60.5,
-            "avg_win_pct": 1.17,
+            "trades": 80,
+            "win_rate": 60.0,
+            "avg_win_pct": 1.14,
             "avg_loss_pct": -2.02,
-            "expectancy_pct": -0.092,
-            "expectancy_r": -0.052,
-            "profit_factor": 0.88,
-            "avg_days": 3.5
+            "expectancy_pct": -0.122,
+            "expectancy_r": -0.06,
+            "profit_factor": 0.85,
+            "avg_days": 3.6
           },
           "breakout": {
             "trades": 36,
@@ -493,14 +493,14 @@
             "avg_days": 3.4
           },
           "breakout": {
-            "trades": 36,
-            "win_rate": 63.9,
-            "avg_win_pct": 4.75,
+            "trades": 35,
+            "win_rate": 62.9,
+            "avg_win_pct": 4.77,
             "avg_loss_pct": -6.44,
-            "expectancy_pct": 0.709,
-            "expectancy_r": 0.159,
-            "profit_factor": 1.3,
-            "avg_days": 10.9
+            "expectancy_pct": 0.606,
+            "expectancy_r": 0.14,
+            "profit_factor": 1.25,
+            "avg_days": 10.8
           }
         }
       },
@@ -545,14 +545,14 @@
             "avg_days": 3.2
           },
           "breakout": {
-            "trades": 31,
-            "win_rate": 61.3,
-            "avg_win_pct": 6.17,
+            "trades": 30,
+            "win_rate": 60.0,
+            "avg_win_pct": 6.24,
             "avg_loss_pct": -4.0,
-            "expectancy_pct": 2.229,
-            "expectancy_r": 0.419,
-            "profit_factor": 2.44,
-            "avg_days": 10.3
+            "expectancy_pct": 2.145,
+            "expectancy_r": 0.387,
+            "profit_factor": 2.34,
+            "avg_days": 10.1
           }
         }
       },
@@ -667,21 +667,21 @@
           "pullback": {
             "trades": 60,
             "win_rate": 56.7,
-            "avg_win_pct": 1.87,
+            "avg_win_pct": 1.88,
             "avg_loss_pct": -3.19,
-            "expectancy_pct": -0.322,
-            "expectancy_r": -0.032,
+            "expectancy_pct": -0.318,
+            "expectancy_r": -0.031,
             "profit_factor": 0.77,
             "avg_days": 3.8
           },
           "breakout": {
-            "trades": 30,
-            "win_rate": 53.3,
+            "trades": 29,
+            "win_rate": 55.2,
             "avg_win_pct": 4.93,
-            "avg_loss_pct": -5.17,
-            "expectancy_pct": 0.217,
-            "expectancy_r": 0.089,
-            "profit_factor": 1.09,
+            "avg_loss_pct": -5.33,
+            "expectancy_pct": 0.331,
+            "expectancy_r": 0.128,
+            "profit_factor": 1.14,
             "avg_days": 10.6
           }
         }
@@ -717,24 +717,24 @@
         "market": "IT",
         "setups": {
           "pullback": {
-            "trades": 59,
-            "win_rate": 57.6,
-            "avg_win_pct": 1.28,
+            "trades": 58,
+            "win_rate": 56.9,
+            "avg_win_pct": 1.29,
             "avg_loss_pct": -2.19,
-            "expectancy_pct": -0.192,
-            "expectancy_r": -0.076,
-            "profit_factor": 0.79,
+            "expectancy_pct": -0.209,
+            "expectancy_r": -0.081,
+            "profit_factor": 0.78,
             "avg_days": 3.4
           },
           "breakout": {
-            "trades": 22,
-            "win_rate": 31.8,
+            "trades": 21,
+            "win_rate": 33.3,
             "avg_win_pct": 2.88,
-            "avg_loss_pct": -3.01,
-            "expectancy_pct": -1.138,
-            "expectancy_r": -0.353,
-            "profit_factor": 0.45,
-            "avg_days": 9.9
+            "avg_loss_pct": -3.05,
+            "expectancy_pct": -1.075,
+            "expectancy_r": -0.318,
+            "profit_factor": 0.47,
+            "avg_days": 10.2
           }
         }
       },
@@ -779,14 +779,14 @@
             "avg_days": 3.3
           },
           "breakout": {
-            "trades": 36,
-            "win_rate": 50.0,
+            "trades": 35,
+            "win_rate": 51.4,
             "avg_win_pct": 4.56,
-            "avg_loss_pct": -3.03,
-            "expectancy_pct": 0.761,
-            "expectancy_r": 0.183,
-            "profit_factor": 1.5,
-            "avg_days": 9.3
+            "avg_loss_pct": -3.2,
+            "expectancy_pct": 0.791,
+            "expectancy_r": 0.192,
+            "profit_factor": 1.51,
+            "avg_days": 9.2
           }
         }
       },
@@ -797,22 +797,22 @@
           "pullback": {
             "trades": 47,
             "win_rate": 59.6,
-            "avg_win_pct": 1.33,
+            "avg_win_pct": 1.32,
             "avg_loss_pct": -2.57,
-            "expectancy_pct": -0.247,
+            "expectancy_pct": -0.249,
             "expectancy_r": -0.064,
             "profit_factor": 0.76,
-            "avg_days": 3.4
+            "avg_days": 3.5
           },
           "breakout": {
-            "trades": 21,
-            "win_rate": 57.1,
+            "trades": 20,
+            "win_rate": 60.0,
             "avg_win_pct": 4.49,
-            "avg_loss_pct": -3.21,
-            "expectancy_pct": 1.189,
-            "expectancy_r": 0.342,
-            "profit_factor": 1.86,
-            "avg_days": 13.5
+            "avg_loss_pct": -3.47,
+            "expectancy_pct": 1.305,
+            "expectancy_r": 0.372,
+            "profit_factor": 1.94,
+            "avg_days": 13.4
           }
         }
       },
@@ -857,14 +857,14 @@
             "avg_days": 3.4
           },
           "breakout": {
-            "trades": 38,
-            "win_rate": 44.7,
+            "trades": 37,
+            "win_rate": 45.9,
             "avg_win_pct": 4.25,
-            "avg_loss_pct": -3.09,
-            "expectancy_pct": 0.194,
-            "expectancy_r": 0.017,
-            "profit_factor": 1.11,
-            "avg_days": 10.9
+            "avg_loss_pct": -3.15,
+            "expectancy_pct": 0.25,
+            "expectancy_r": 0.031,
+            "profit_factor": 1.15,
+            "avg_days": 10.8
           }
         }
       },
@@ -900,13 +900,13 @@
         "setups": {
           "pullback": {
             "trades": 78,
-            "win_rate": 60.3,
-            "avg_win_pct": 1.62,
-            "avg_loss_pct": -2.85,
-            "expectancy_pct": -0.157,
-            "expectancy_r": -0.035,
+            "win_rate": 61.5,
+            "avg_win_pct": 1.59,
+            "avg_loss_pct": -2.94,
+            "expectancy_pct": -0.153,
+            "expectancy_r": -0.034,
             "profit_factor": 0.86,
-            "avg_days": 3.0
+            "avg_days": 3.1
           },
           "breakout": {
             "trades": 37,
@@ -935,14 +935,14 @@
             "avg_days": 3.1
           },
           "breakout": {
-            "trades": 38,
-            "win_rate": 57.9,
+            "trades": 37,
+            "win_rate": 59.5,
             "avg_win_pct": 4.69,
-            "avg_loss_pct": -3.37,
-            "expectancy_pct": 1.299,
-            "expectancy_r": 0.266,
-            "profit_factor": 1.92,
-            "avg_days": 12.0
+            "avg_loss_pct": -3.47,
+            "expectancy_pct": 1.383,
+            "expectancy_r": 0.286,
+            "profit_factor": 1.98,
+            "avg_days": 11.9
           }
         }
       },
@@ -954,10 +954,10 @@
             "trades": 67,
             "win_rate": 61.2,
             "avg_win_pct": 2.27,
-            "avg_loss_pct": -3.15,
-            "expectancy_pct": 0.168,
-            "expectancy_r": 0.019,
-            "profit_factor": 1.14,
+            "avg_loss_pct": -3.11,
+            "expectancy_pct": 0.183,
+            "expectancy_r": 0.021,
+            "profit_factor": 1.15,
             "avg_days": 3.3
           },
           "breakout": {
@@ -977,13 +977,13 @@
         "market": "EU",
         "setups": {
           "pullback": {
-            "trades": 72,
-            "win_rate": 62.5,
-            "avg_win_pct": 1.52,
+            "trades": 73,
+            "win_rate": 63.0,
+            "avg_win_pct": 1.51,
             "avg_loss_pct": -2.91,
-            "expectancy_pct": -0.143,
-            "expectancy_r": -0.084,
-            "profit_factor": 0.87,
+            "expectancy_pct": -0.127,
+            "expectancy_r": -0.081,
+            "profit_factor": 0.88,
             "avg_days": 3.0
           },
           "breakout": {
@@ -1091,14 +1091,14 @@
             "avg_days": 3.1
           },
           "breakout": {
-            "trades": 31,
-            "win_rate": 58.1,
-            "avg_win_pct": 9.67,
+            "trades": 30,
+            "win_rate": 56.7,
+            "avg_win_pct": 10.08,
             "avg_loss_pct": -3.69,
-            "expectancy_pct": 4.07,
-            "expectancy_r": 0.453,
-            "profit_factor": 3.63,
-            "avg_days": 8.9
+            "expectancy_pct": 4.115,
+            "expectancy_r": 0.442,
+            "profit_factor": 3.57,
+            "avg_days": 8.7
           }
         }
       },
@@ -1145,12 +1145,12 @@
           "breakout": {
             "trades": 27,
             "win_rate": 18.5,
-            "avg_win_pct": 3.99,
+            "avg_win_pct": 4.55,
             "avg_loss_pct": -3.86,
-            "expectancy_pct": -2.405,
-            "expectancy_r": -0.52,
-            "profit_factor": 0.23,
-            "avg_days": 11.3
+            "expectancy_pct": -2.301,
+            "expectancy_r": -0.513,
+            "profit_factor": 0.27,
+            "avg_days": 11.2
           }
         }
       },
@@ -1195,14 +1195,14 @@
             "avg_days": 3.1
           },
           "breakout": {
-            "trades": 21,
-            "win_rate": 52.4,
-            "avg_win_pct": 4.14,
+            "trades": 20,
+            "win_rate": 50.0,
+            "avg_win_pct": 4.32,
             "avg_loss_pct": -3.82,
-            "expectancy_pct": 0.349,
-            "expectancy_r": 0.09,
-            "profit_factor": 1.19,
-            "avg_days": 11.6
+            "expectancy_pct": 0.249,
+            "expectancy_r": 0.043,
+            "profit_factor": 1.13,
+            "avg_days": 11.4
           }
         }
       },
@@ -1315,14 +1315,14 @@
         "market": "EU",
         "setups": {
           "pullback": {
-            "trades": 64,
-            "win_rate": 60.9,
-            "avg_win_pct": 1.95,
+            "trades": 63,
+            "win_rate": 60.3,
+            "avg_win_pct": 1.98,
             "avg_loss_pct": -4.23,
-            "expectancy_pct": -0.462,
-            "expectancy_r": -0.109,
-            "profit_factor": 0.72,
-            "avg_days": 3.2
+            "expectancy_pct": -0.486,
+            "expectancy_r": -0.115,
+            "profit_factor": 0.71,
+            "avg_days": 3.3
           },
           "breakout": {
             "trades": 21,
@@ -1351,14 +1351,14 @@
             "avg_days": 2.8
           },
           "breakout": {
-            "trades": 24,
-            "win_rate": 37.5,
-            "avg_win_pct": 4.9,
+            "trades": 23,
+            "win_rate": 34.8,
+            "avg_win_pct": 5.14,
             "avg_loss_pct": -3.1,
-            "expectancy_pct": -0.104,
-            "expectancy_r": -0.125,
-            "profit_factor": 0.95,
-            "avg_days": 10.7
+            "expectancy_pct": -0.237,
+            "expectancy_r": -0.166,
+            "profit_factor": 0.88,
+            "avg_days": 10.5
           }
         }
       },
@@ -1429,14 +1429,14 @@
             "avg_days": 3.1
           },
           "breakout": {
-            "trades": 21,
-            "win_rate": 61.9,
+            "trades": 20,
+            "win_rate": 65.0,
             "avg_win_pct": 4.82,
-            "avg_loss_pct": -3.19,
-            "expectancy_pct": 1.766,
-            "expectancy_r": 0.414,
-            "profit_factor": 2.45,
-            "avg_days": 12.9
+            "avg_loss_pct": -3.26,
+            "expectancy_pct": 1.99,
+            "expectancy_r": 0.47,
+            "profit_factor": 2.75,
+            "avg_days": 12.8
           }
         }
       },
@@ -1445,12 +1445,12 @@
         "market": "EU",
         "setups": {
           "pullback": {
-            "trades": 81,
-            "win_rate": 59.3,
-            "avg_win_pct": 1.56,
+            "trades": 80,
+            "win_rate": 58.8,
+            "avg_win_pct": 1.58,
             "avg_loss_pct": -3.23,
-            "expectancy_pct": -0.391,
-            "expectancy_r": -0.12,
+            "expectancy_pct": -0.405,
+            "expectancy_r": -0.125,
             "profit_factor": 0.7,
             "avg_days": 3.0
           },
@@ -1549,13 +1549,13 @@
         "market": "EU",
         "setups": {
           "pullback": {
-            "trades": 75,
-            "win_rate": 60.0,
-            "avg_win_pct": 1.23,
+            "trades": 76,
+            "win_rate": 60.5,
+            "avg_win_pct": 1.27,
             "avg_loss_pct": -2.28,
-            "expectancy_pct": -0.178,
-            "expectancy_r": -0.097,
-            "profit_factor": 0.8,
+            "expectancy_pct": -0.136,
+            "expectancy_r": -0.088,
+            "profit_factor": 0.85,
             "avg_days": 3.3
           },
           "breakout": {
@@ -1577,11 +1577,11 @@
           "pullback": {
             "trades": 67,
             "win_rate": 62.7,
-            "avg_win_pct": 1.21,
+            "avg_win_pct": 1.22,
             "avg_loss_pct": -3.81,
-            "expectancy_pct": -0.663,
-            "expectancy_r": -0.159,
-            "profit_factor": 0.53,
+            "expectancy_pct": -0.657,
+            "expectancy_r": -0.158,
+            "profit_factor": 0.54,
             "avg_days": 3.2
           },
           "breakout": {
@@ -1589,7 +1589,7 @@
             "win_rate": 46.2,
             "avg_win_pct": 6.07,
             "avg_loss_pct": -4.01,
-            "expectancy_pct": 0.641,
+            "expectancy_pct": 0.64,
             "expectancy_r": 0.164,
             "profit_factor": 1.3,
             "avg_days": 9.9
@@ -1663,14 +1663,14 @@
             "avg_days": 3.1
           },
           "breakout": {
-            "trades": 33,
-            "win_rate": 54.5,
+            "trades": 32,
+            "win_rate": 56.2,
             "avg_win_pct": 8.7,
-            "avg_loss_pct": -5.75,
-            "expectancy_pct": 2.13,
-            "expectancy_r": 0.275,
-            "profit_factor": 1.81,
-            "avg_days": 10.5
+            "avg_loss_pct": -5.57,
+            "expectancy_pct": 2.458,
+            "expectancy_r": 0.316,
+            "profit_factor": 2.01,
+            "avg_days": 10.7
           }
         }
       },
@@ -1705,13 +1705,13 @@
         "market": "US",
         "setups": {
           "pullback": {
-            "trades": 80,
-            "win_rate": 68.8,
-            "avg_win_pct": 1.65,
+            "trades": 79,
+            "win_rate": 68.4,
+            "avg_win_pct": 1.66,
             "avg_loss_pct": -3.35,
-            "expectancy_pct": 0.085,
-            "expectancy_r": 0.003,
-            "profit_factor": 1.08,
+            "expectancy_pct": 0.072,
+            "expectancy_r": -0.001,
+            "profit_factor": 1.07,
             "avg_days": 3.0
           },
           "breakout": {
@@ -1767,13 +1767,13 @@
             "avg_days": 3.4
           },
           "breakout": {
-            "trades": 32,
-            "win_rate": 56.2,
+            "trades": 31,
+            "win_rate": 58.1,
             "avg_win_pct": 11.04,
-            "avg_loss_pct": -7.41,
-            "expectancy_pct": 2.968,
-            "expectancy_r": 0.296,
-            "profit_factor": 1.92,
+            "avg_loss_pct": -7.59,
+            "expectancy_pct": 3.226,
+            "expectancy_r": 0.34,
+            "profit_factor": 2.01,
             "avg_days": 7.6
           }
         }
@@ -1979,7 +1979,7 @@
             "win_rate": 50.0,
             "avg_win_pct": 5.33,
             "avg_loss_pct": -5.56,
-            "expectancy_pct": -0.114,
+            "expectancy_pct": -0.113,
             "expectancy_r": 0.05,
             "profit_factor": 0.96,
             "avg_days": 8.1
@@ -1991,24 +1991,24 @@
         "market": "US",
         "setups": {
           "pullback": {
-            "trades": 82,
-            "win_rate": 61.0,
+            "trades": 83,
+            "win_rate": 61.4,
             "avg_win_pct": 1.03,
             "avg_loss_pct": -1.67,
-            "expectancy_pct": -0.023,
-            "expectancy_r": -0.01,
-            "profit_factor": 0.97,
-            "avg_days": 3.5
+            "expectancy_pct": -0.012,
+            "expectancy_r": -0.008,
+            "profit_factor": 0.98,
+            "avg_days": 3.4
           },
           "breakout": {
-            "trades": 24,
-            "win_rate": 45.8,
+            "trades": 23,
+            "win_rate": 47.8,
             "avg_win_pct": 3.81,
-            "avg_loss_pct": -1.81,
-            "expectancy_pct": 0.765,
-            "expectancy_r": 0.265,
-            "profit_factor": 1.78,
-            "avg_days": 11.2
+            "avg_loss_pct": -1.76,
+            "expectancy_pct": 0.903,
+            "expectancy_r": 0.328,
+            "profit_factor": 1.98,
+            "avg_days": 11.4
           }
         }
       },
@@ -2095,13 +2095,13 @@
         "market": "US",
         "setups": {
           "pullback": {
-            "trades": 73,
-            "win_rate": 64.4,
-            "avg_win_pct": 1.51,
-            "avg_loss_pct": -3.25,
-            "expectancy_pct": -0.185,
-            "expectancy_r": -0.055,
-            "profit_factor": 0.84,
+            "trades": 72,
+            "win_rate": 65.3,
+            "avg_win_pct": 1.5,
+            "avg_loss_pct": -3.23,
+            "expectancy_pct": -0.144,
+            "expectancy_r": -0.042,
+            "profit_factor": 0.87,
             "avg_days": 3.0
           },
           "breakout": {
@@ -2148,13 +2148,13 @@
         "setups": {
           "pullback": {
             "trades": 66,
-            "win_rate": 56.1,
-            "avg_win_pct": 1.64,
-            "avg_loss_pct": -3.42,
-            "expectancy_pct": -0.585,
-            "expectancy_r": -0.065,
-            "profit_factor": 0.61,
-            "avg_days": 3.8
+            "win_rate": 57.6,
+            "avg_win_pct": 1.6,
+            "avg_loss_pct": -3.48,
+            "expectancy_pct": -0.552,
+            "expectancy_r": -0.058,
+            "profit_factor": 0.63,
+            "avg_days": 3.7
           },
           "breakout": {
             "trades": 22,
@@ -2173,12 +2173,12 @@
         "market": "US",
         "setups": {
           "pullback": {
-            "trades": 63,
-            "win_rate": 60.3,
-            "avg_win_pct": 2.03,
+            "trades": 62,
+            "win_rate": 59.7,
+            "avg_win_pct": 2.07,
             "avg_loss_pct": -4.16,
-            "expectancy_pct": -0.427,
-            "expectancy_r": -0.176,
+            "expectancy_pct": -0.441,
+            "expectancy_r": -0.18,
             "profit_factor": 0.74,
             "avg_days": 3.4
           },
@@ -2211,12 +2211,12 @@
           "breakout": {
             "trades": 28,
             "win_rate": 32.1,
-            "avg_win_pct": 12.1,
+            "avg_win_pct": 12.0,
             "avg_loss_pct": -6.88,
-            "expectancy_pct": -0.777,
-            "expectancy_r": -0.127,
+            "expectancy_pct": -0.809,
+            "expectancy_r": -0.131,
             "profit_factor": 0.83,
-            "avg_days": 8.2
+            "avg_days": 8.4
           }
         }
       },
@@ -2237,12 +2237,12 @@
           "breakout": {
             "trades": 32,
             "win_rate": 68.8,
-            "avg_win_pct": 9.83,
-            "avg_loss_pct": -5.43,
-            "expectancy_pct": 5.061,
-            "expectancy_r": 0.64,
-            "profit_factor": 3.98,
-            "avg_days": 10.9
+            "avg_win_pct": 9.88,
+            "avg_loss_pct": -5.04,
+            "expectancy_pct": 5.218,
+            "expectancy_r": 0.626,
+            "profit_factor": 4.31,
+            "avg_days": 10.8
           }
         }
       },
@@ -2365,38 +2365,38 @@
             "avg_days": 3.9
           },
           "breakout": {
-            "trades": 27,
-            "win_rate": 48.1,
-            "avg_win_pct": 6.16,
+            "trades": 26,
+            "win_rate": 46.2,
+            "avg_win_pct": 6.32,
             "avg_loss_pct": -4.55,
-            "expectancy_pct": 0.605,
-            "expectancy_r": 0.096,
-            "profit_factor": 1.26,
-            "avg_days": 10.9
+            "expectancy_pct": 0.465,
+            "expectancy_r": 0.056,
+            "profit_factor": 1.19,
+            "avg_days": 10.7
           }
         }
       }
     }
   },
   "pac": {
-    "windows": 162,
+    "windows": 163,
     "horizon_months": 48,
     "first_start": "2009-06-16",
-    "last_start": "2022-11-01",
+    "last_start": "2022-12-01",
     "budget": 100.0,
     "base": 7.5,
     "avg_final": {
-      "lump_sum": 158.01,
-      "plain": 149.51,
-      "modulated": 150.92
+      "lump_sum": 158.12,
+      "plain": 149.65,
+      "modulated": 151.06
     },
     "worst_final": {
       "lump_sum": 120.95,
       "plain": 111.45,
       "modulated": 113.76
     },
-    "modulated_beats_plain_pct": 82.7,
-    "lump_sum_beats_plain_pct": 79.0,
+    "modulated_beats_plain_pct": 82.8,
+    "lump_sum_beats_plain_pct": 79.1,
     "reference_ticker": "CW8.PA",
     "note": "Valori finali per 100 investiti (budget normalizzato a 100)."
   }
