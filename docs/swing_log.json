@@ -1,5 +1,5 @@
 {
-  "last_signal_date": "2026-12-04",
+  "last_signal_date": "2026-12-07",
   "trades": [
     {
       "id": "DIS-2026-11-25-breakout",
@@ -17,10 +17,10 @@
       "indicative_target": 138.4294,
       "entry_date": "2026-11-27",
       "entry": 125.45,
-      "return_pct": 3.237,
-      "r_multiple": 0.648,
-      "last_price": 130.03,
-      "days": 6
+      "return_pct": 5.547,
+      "r_multiple": 1.111,
+      "last_price": 132.94,
+      "days": 7
     },
     {
       "id": "CPR.MI-2026-12-02-breakout",
@@ -38,16 +38,16 @@
       "indicative_target": 7.6107,
       "entry_date": "2026-12-03",
       "entry": 7.002,
-      "return_pct": 0.655,
-      "r_multiple": 0.208,
-      "last_price": 7.062,
-      "days": 1
+      "return_pct": 2.28,
+      "r_multiple": 0.725,
+      "last_price": 7.176,
+      "days": 2
     },
     {
       "id": "LDO.MI-2026-12-03-breakout",
       "ticker": "LDO.MI",
       "name": "Leonardo",
-      "status": "pending",
+      "status": "open",
       "setup": "breakout",
       "signal_date": "2026-12-03",
       "entry_ref": 55.37,
@@ -56,7 +56,13 @@
       "exit_on_sma": false,
       "max_days": 15,
       "atr": 1.5895,
-      "indicative_target": 61.7278
+      "indicative_target": 61.7278,
+      "entry_date": "2026-12-04",
+      "entry": 55.14,
+      "return_pct": 0.705,
+      "r_multiple": 0.132,
+      "last_price": 55.64,
+      "days": 1
     }
   ],
   "last_weekly_summary": "2026-12-04"

@@ -1,111 +1,36 @@
 {
-  "updated": "2026-12-05T02:58+00:00",
+  "updated": "2026-12-08T07:11+00:00",
   "pac_market": {
     "reference": "CW8.PA",
-    "drawdown_pct": -1.13,
-    "above_sma_pct": 6.03,
+    "drawdown_pct": -2.14,
+    "above_sma_pct": 4.88,
     "multiplier": 1.0
   },
   "setups_today": [
     {
-      "ticker": "LDO.MI",
-      "name": "Leonardo",
-      "eligible": true,
-      "score": 0.277,
-      "stats": {
-        "trades": 31,
-        "win_rate": 48.4,
-        "avg_win_pct": 7.84,
-        "avg_loss_pct": -4.55,
-        "expectancy_pct": 1.446,
-        "expectancy_r": 0.277,
-        "profit_factor": 1.62,
-        "avg_days": 10.1
-      },
-      "setup": "breakout",
-      "signal_date": "2026-12-03",
-      "entry_ref": 55.37,
-      "stop": 52.1911,
-      "target": 61.7278,
-      "exit_on_sma": false,
-      "max_days": 15,
-      "atr": 1.5895,
-      "indicative_target": 61.7278
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Microsoft",
+      "ticker": "NEXI.MI",
+      "name": "Nexi",
       "eligible": false,
-      "score": 0.056,
+      "score": -0.188,
       "stats": {
-        "trades": 67,
-        "win_rate": 65.7,
-        "avg_win_pct": 1.47,
-        "avg_loss_pct": -2.37,
-        "expectancy_pct": 0.151,
-        "expectancy_r": 0.056,
-        "profit_factor": 1.19,
-        "avg_days": 3.2
+        "trades": 22,
+        "win_rate": 59.1,
+        "avg_win_pct": 1.73,
+        "avg_loss_pct": -5.54,
+        "expectancy_pct": -1.243,
+        "expectancy_r": -0.188,
+        "profit_factor": 0.45,
+        "avg_days": 3.7
       },
       "setup": "pullback",
       "signal_date": "2026-12-04",
-      "entry_ref": 450.0,
-      "stop": 410.8856,
+      "entry_ref": 4.374,
+      "stop": 4.0908,
       "target": null,
       "exit_on_sma": true,
       "max_days": 10,
-      "atr": 15.6458,
-      "indicative_target": 471.262
-    },
-    {
-      "ticker": "SAP.DE",
-      "name": "SAP",
-      "eligible": false,
-      "score": -0.084,
-      "stats": {
-        "trades": 72,
-        "win_rate": 62.5,
-        "avg_win_pct": 1.52,
-        "avg_loss_pct": -2.91,
-        "expectancy_pct": -0.143,
-        "expectancy_r": -0.084,
-        "profit_factor": 0.87,
-        "avg_days": 3.0
-      },
-      "setup": "pullback",
-      "signal_date": "2026-12-03",
-      "entry_ref": 186.02,
-      "stop": 172.4938,
-      "target": null,
-      "exit_on_sma": true,
-      "max_days": 10,
-      "atr": 5.4105,
-      "indicative_target": 190.576
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple",
-      "eligible": false,
-      "score": -0.09,
-      "stats": {
-        "trades": 90,
-        "win_rate": 60.0,
-        "avg_win_pct": 1.65,
-        "avg_loss_pct": -2.88,
-        "expectancy_pct": -0.161,
-        "expectancy_r": -0.09,
-        "profit_factor": 0.86,
-        "avg_days": 3.4
-      },
-      "setup": "pullback",
-      "signal_date": "2026-12-04",
-      "entry_ref": 345.87,
-      "stop": 327.0758,
-      "target": null,
-      "exit_on_sma": true,
-      "max_days": 10,
-      "atr": 7.5177,
-      "indicative_target": 349.772
+      "atr": 0.1133,
+      "indicative_target": 4.499
     }
   ],
   "paper": {
@@ -126,10 +51,10 @@
         "indicative_target": 138.4294,
         "entry_date": "2026-11-27",
         "entry": 125.45,
-        "return_pct": 3.237,
-        "r_multiple": 0.648,
-        "last_price": 130.03,
-        "days": 6
+        "return_pct": 5.547,
+        "r_multiple": 1.111,
+        "last_price": 132.94,
+        "days": 7
       },
       {
         "id": "CPR.MI-2026-12-02-breakout",
@@ -147,16 +72,16 @@
         "indicative_target": 7.6107,
         "entry_date": "2026-12-03",
         "entry": 7.002,
-        "return_pct": 0.655,
-        "r_multiple": 0.208,
-        "last_price": 7.062,
-        "days": 1
+        "return_pct": 2.28,
+        "r_multiple": 0.725,
+        "last_price": 7.176,
+        "days": 2
       },
       {
         "id": "LDO.MI-2026-12-03-breakout",
         "ticker": "LDO.MI",
         "name": "Leonardo",
-        "status": "pending",
+        "status": "open",
         "setup": "breakout",
         "signal_date": "2026-12-03",
         "entry_ref": 55.37,
@@ -165,7 +90,13 @@
         "exit_on_sma": false,
         "max_days": 15,
         "atr": 1.5895,
-        "indicative_target": 61.7278
+        "indicative_target": 61.7278,
+        "entry_date": "2026-12-04",
+        "entry": 55.14,
+        "return_pct": 0.705,
+        "r_multiple": 0.132,
+        "last_price": 55.64,
+        "days": 1
       }
     ],
     "recent_closed": [],
