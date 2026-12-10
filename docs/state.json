@@ -1,12 +1,87 @@
 {
-  "updated": "2026-12-09T05:58+00:00",
+  "updated": "2026-12-10T09:51+00:00",
   "pac_market": {
     "reference": "CW8.PA",
-    "drawdown_pct": -3.55,
-    "above_sma_pct": 3.32,
+    "drawdown_pct": -3.75,
+    "above_sma_pct": 2.99,
     "multiplier": 1.0
   },
   "setups_today": [
+    {
+      "ticker": "SAN.PA",
+      "name": "Sanofi",
+      "eligible": false,
+      "score": 0.077,
+      "stats": {
+        "trades": 55,
+        "win_rate": 70.9,
+        "avg_win_pct": 1.64,
+        "avg_loss_pct": -2.41,
+        "expectancy_pct": 0.458,
+        "expectancy_r": 0.077,
+        "profit_factor": 1.65,
+        "avg_days": 3.1
+      },
+      "setup": "pullback",
+      "signal_date": "2026-12-10",
+      "entry_ref": 98.3,
+      "stop": 91.607,
+      "target": null,
+      "exit_on_sma": true,
+      "max_days": 10,
+      "atr": 2.6772,
+      "indicative_target": 98.934
+    },
+    {
+      "ticker": "IBE.MC",
+      "name": "Iberdrola",
+      "eligible": false,
+      "score": -0.012,
+      "stats": {
+        "trades": 79,
+        "win_rate": 63.3,
+        "avg_win_pct": 1.18,
+        "avg_loss_pct": -2.34,
+        "expectancy_pct": -0.11,
+        "expectancy_r": -0.012,
+        "profit_factor": 0.87,
+        "avg_days": 3.6
+      },
+      "setup": "pullback",
+      "signal_date": "2026-12-10",
+      "entry_ref": 23.11,
+      "stop": 22.26,
+      "target": null,
+      "exit_on_sma": true,
+      "max_days": 10,
+      "atr": 0.34,
+      "indicative_target": 23.506
+    },
+    {
+      "ticker": "RO.SW",
+      "name": "Roche",
+      "eligible": false,
+      "score": -0.072,
+      "stats": {
+        "trades": 56,
+        "win_rate": 60.7,
+        "avg_win_pct": 1.16,
+        "avg_loss_pct": -2.69,
+        "expectancy_pct": -0.352,
+        "expectancy_r": -0.072,
+        "profit_factor": 0.67,
+        "avg_days": 3.2
+      },
+      "setup": "pullback",
+      "signal_date": "2026-12-10",
+      "entry_ref": 410.4,
+      "stop": 393.7919,
+      "target": null,
+      "exit_on_sma": true,
+      "max_days": 10,
+      "atr": 6.6432,
+      "indicative_target": 418.48
+    },
     {
       "ticker": "NEXI.MI",
       "name": "Nexi",
@@ -23,14 +98,14 @@
         "avg_days": 3.7
       },
       "setup": "pullback",
-      "signal_date": "2026-12-07",
-      "entry_ref": 4.337,
-      "stop": 4.0431,
+      "signal_date": "2026-12-10",
+      "entry_ref": 4.21,
+      "stop": 3.9318,
       "target": null,
       "exit_on_sma": true,
       "max_days": 10,
-      "atr": 0.1176,
-      "indicative_target": 4.46
+      "atr": 0.1113,
+      "indicative_target": 4.305
     }
   ],
   "paper": {
@@ -51,10 +126,10 @@
         "indicative_target": 138.4294,
         "entry_date": "2026-11-27",
         "entry": 125.45,
-        "return_pct": 5.651,
-        "r_multiple": 1.132,
-        "last_price": 133.07,
-        "days": 8
+        "return_pct": 5.73,
+        "r_multiple": 1.147,
+        "last_price": 133.17,
+        "days": 9
       },
       {
         "id": "CPR.MI-2026-12-02-breakout",
@@ -72,10 +147,10 @@
         "indicative_target": 7.6107,
         "entry_date": "2026-12-03",
         "entry": 7.002,
-        "return_pct": 2.736,
-        "r_multiple": 0.87,
-        "last_price": 7.208,
-        "days": 3
+        "return_pct": 3.506,
+        "r_multiple": 1.114,
+        "last_price": 7.262,
+        "days": 6
       },
       {
         "id": "LDO.MI-2026-12-03-breakout",
@@ -93,10 +168,10 @@
         "indicative_target": 61.7278,
         "entry_date": "2026-12-04",
         "entry": 55.14,
-        "return_pct": 0.633,
-        "r_multiple": 0.118,
-        "last_price": 55.6,
-        "days": 2
+        "return_pct": 2.805,
+        "r_multiple": 0.524,
+        "last_price": 56.8,
+        "days": 5
       }
     ],
     "recent_closed": [],
