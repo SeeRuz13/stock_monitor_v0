@@ -17,10 +17,10 @@
       "indicative_target": 138.4294,
       "entry_date": "2026-11-27",
       "entry": 125.45,
-      "return_pct": 5.127,
-      "r_multiple": 1.027,
-      "last_price": 132.41,
-      "days": 10
+      "return_pct": 4.563,
+      "r_multiple": 0.914,
+      "last_price": 131.7,
+      "days": 11
     },
     {
       "id": "CPR.MI-2026-12-02-breakout",
@@ -38,9 +38,9 @@
       "indicative_target": 7.6107,
       "entry_date": "2026-12-03",
       "entry": 7.002,
-      "return_pct": 1.682,
-      "r_multiple": 0.534,
-      "last_price": 7.134,
+      "return_pct": 3.563,
+      "r_multiple": 1.132,
+      "last_price": 7.266,
       "days": 7
     },
     {
@@ -59,9 +59,9 @@
       "indicative_target": 61.7278,
       "entry_date": "2026-12-04",
       "entry": 55.14,
-      "return_pct": 2.045,
-      "r_multiple": 0.382,
-      "last_price": 56.38,
+      "return_pct": 2.913,
+      "r_multiple": 0.545,
+      "last_price": 56.86,
       "days": 6
     }
   ],
