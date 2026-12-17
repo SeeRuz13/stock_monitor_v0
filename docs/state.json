@@ -1,12 +1,62 @@
 {
-  "updated": "2026-12-16T09:33+00:00",
+  "updated": "2026-12-17T01:52+00:00",
   "pac_market": {
     "reference": "CW8.PA",
     "drawdown_pct": -6.03,
-    "above_sma_pct": 0.29,
+    "above_sma_pct": 0.34,
     "multiplier": 1.25
   },
   "setups_today": [
+    {
+      "ticker": "V",
+      "name": "Visa",
+      "eligible": false,
+      "score": 0.092,
+      "stats": {
+        "trades": 76,
+        "win_rate": 72.4,
+        "avg_win_pct": 1.43,
+        "avg_loss_pct": -2.4,
+        "expectancy_pct": 0.375,
+        "expectancy_r": 0.092,
+        "profit_factor": 1.57,
+        "avg_days": 3.1
+      },
+      "setup": "pullback",
+      "signal_date": "2026-12-15",
+      "entry_ref": 417.06,
+      "stop": 396.0983,
+      "target": null,
+      "exit_on_sma": true,
+      "max_days": 10,
+      "atr": 8.3847,
+      "indicative_target": 429.076
+    },
+    {
+      "ticker": "ADS.DE",
+      "name": "Adidas",
+      "eligible": false,
+      "score": 0.066,
+      "stats": {
+        "trades": 61,
+        "win_rate": 68.9,
+        "avg_win_pct": 2.04,
+        "avg_loss_pct": -2.85,
+        "expectancy_pct": 0.521,
+        "expectancy_r": 0.066,
+        "profit_factor": 1.59,
+        "avg_days": 3.3
+      },
+      "setup": "pullback",
+      "signal_date": "2026-12-15",
+      "entry_ref": 158.3,
+      "stop": 147.8489,
+      "target": null,
+      "exit_on_sma": true,
+      "max_days": 10,
+      "atr": 4.1804,
+      "indicative_target": 164.31
+    },
     {
       "ticker": "ITX.MC",
       "name": "Inditex",
@@ -23,14 +73,14 @@
         "avg_days": 3.1
       },
       "setup": "pullback",
-      "signal_date": "2026-12-16",
-      "entry_ref": 57.72,
-      "stop": 54.9884,
+      "signal_date": "2026-12-15",
+      "entry_ref": 58.34,
+      "stop": 55.5945,
       "target": null,
       "exit_on_sma": true,
       "max_days": 10,
-      "atr": 1.0926,
-      "indicative_target": 58.368
+      "atr": 1.0982,
+      "indicative_target": 58.78
     },
     {
       "ticker": "KO",
@@ -48,14 +98,14 @@
         "avg_days": 3.5
       },
       "setup": "pullback",
-      "signal_date": "2026-12-14",
-      "entry_ref": 93.43,
-      "stop": 89.2096,
+      "signal_date": "2026-12-15",
+      "entry_ref": 93.33,
+      "stop": 89.2343,
       "target": null,
       "exit_on_sma": true,
       "max_days": 10,
-      "atr": 1.6882,
-      "indicative_target": 95.184
+      "atr": 1.6383,
+      "indicative_target": 94.44
     },
     {
       "ticker": "MA",
@@ -73,14 +123,14 @@
         "avg_days": 2.7
       },
       "setup": "pullback",
-      "signal_date": "2026-12-14",
-      "entry_ref": 656.65,
-      "stop": 624.947,
+      "signal_date": "2026-12-15",
+      "entry_ref": 639.88,
+      "stop": 607.3825,
       "target": null,
       "exit_on_sma": true,
       "max_days": 10,
-      "atr": 12.6812,
-      "indicative_target": 667.09
+      "atr": 12.999,
+      "indicative_target": 659.58
     },
     {
       "ticker": "COST",
@@ -98,14 +148,39 @@
         "avg_days": 3.1
       },
       "setup": "pullback",
-      "signal_date": "2026-12-14",
-      "entry_ref": 1036.5601,
-      "stop": 989.8572,
+      "signal_date": "2026-12-15",
+      "entry_ref": 1011.81,
+      "stop": 963.6055,
       "target": null,
       "exit_on_sma": true,
       "max_days": 10,
-      "atr": 18.6812,
-      "indicative_target": 1063.774
+      "atr": 19.2818,
+      "indicative_target": 1048.964
+    },
+    {
+      "ticker": "ENI.MI",
+      "name": "Eni",
+      "eligible": false,
+      "score": -0.035,
+      "stats": {
+        "trades": 72,
+        "win_rate": 62.5,
+        "avg_win_pct": 1.58,
+        "avg_loss_pct": -2.92,
+        "expectancy_pct": -0.107,
+        "expectancy_r": -0.035,
+        "profit_factor": 0.9,
+        "avg_days": 3.4
+      },
+      "setup": "pullback",
+      "signal_date": "2026-12-15",
+      "entry_ref": 22.66,
+      "stop": 21.314,
+      "target": null,
+      "exit_on_sma": true,
+      "max_days": 10,
+      "atr": 0.5384,
+      "indicative_target": 23.733
     },
     {
       "ticker": "WMT",
@@ -123,14 +198,39 @@
         "avg_days": 3.1
       },
       "setup": "pullback",
-      "signal_date": "2026-12-14",
-      "entry_ref": 122.6,
-      "stop": 115.8756,
+      "signal_date": "2026-12-15",
+      "entry_ref": 120.36,
+      "stop": 113.5838,
       "target": null,
       "exit_on_sma": true,
       "max_days": 10,
-      "atr": 2.6898,
-      "indicative_target": 124.6339
+      "atr": 2.7105,
+      "indicative_target": 123.4942
+    },
+    {
+      "ticker": "LLY",
+      "name": "Eli Lilly",
+      "eligible": false,
+      "score": -0.067,
+      "stats": {
+        "trades": 83,
+        "win_rate": 57.8,
+        "avg_win_pct": 1.62,
+        "avg_loss_pct": -2.88,
+        "expectancy_pct": -0.276,
+        "expectancy_r": -0.067,
+        "profit_factor": 0.77,
+        "avg_days": 3.7
+      },
+      "setup": "pullback",
+      "signal_date": "2026-12-15",
+      "entry_ref": 1347.48,
+      "stop": 1254.6637,
+      "target": null,
+      "exit_on_sma": true,
+      "max_days": 10,
+      "atr": 37.1265,
+      "indicative_target": 1372.672
     },
     {
       "ticker": "AAPL",
@@ -148,39 +248,39 @@
         "avg_days": 3.4
       },
       "setup": "pullback",
-      "signal_date": "2026-12-14",
-      "entry_ref": 332.67,
-      "stop": 313.9758,
+      "signal_date": "2026-12-15",
+      "entry_ref": 327.68,
+      "stop": 309.2943,
       "target": null,
       "exit_on_sma": true,
       "max_days": 10,
-      "atr": 7.4777,
-      "indicative_target": 343.814
+      "atr": 7.3543,
+      "indicative_target": 338.54
     },
     {
-      "ticker": "SAP.DE",
-      "name": "SAP",
+      "ticker": "BMPS.MI",
+      "name": "Banca MPS",
       "eligible": false,
-      "score": -0.081,
+      "score": -0.088,
       "stats": {
-        "trades": 73,
-        "win_rate": 63.0,
-        "avg_win_pct": 1.51,
-        "avg_loss_pct": -2.91,
-        "expectancy_pct": -0.127,
-        "expectancy_r": -0.081,
-        "profit_factor": 0.88,
-        "avg_days": 3.0
+        "trades": 46,
+        "win_rate": 52.2,
+        "avg_win_pct": 2.34,
+        "avg_loss_pct": -4.9,
+        "expectancy_pct": -1.125,
+        "expectancy_r": -0.088,
+        "profit_factor": 0.52,
+        "avg_days": 3.6
       },
       "setup": "pullback",
-      "signal_date": "2026-12-16",
-      "entry_ref": 180.98,
-      "stop": 168.7051,
+      "signal_date": "2026-12-15",
+      "entry_ref": 10.45,
+      "stop": 9.8454,
       "target": null,
       "exit_on_sma": true,
       "max_days": 10,
-      "atr": 4.91,
-      "indicative_target": 183.66
+      "atr": 0.2419,
+      "indicative_target": 10.7288
     }
   ],
   "paper": {
@@ -201,10 +301,10 @@
         "indicative_target": 138.4294,
         "entry_date": "2026-11-27",
         "entry": 125.45,
-        "return_pct": 4.968,
-        "r_multiple": 0.995,
-        "last_price": 132.21,
-        "days": 12
+        "return_pct": 2.991,
+        "r_multiple": 0.599,
+        "last_price": 129.72,
+        "days": 13
       },
       {
         "id": "CPR.MI-2026-12-02-breakout",
@@ -222,10 +322,10 @@
         "indicative_target": 7.6107,
         "entry_date": "2026-12-03",
         "entry": 7.002,
-        "return_pct": 1.796,
-        "r_multiple": 0.571,
-        "last_price": 7.142,
-        "days": 10
+        "return_pct": 2.423,
+        "r_multiple": 0.77,
+        "last_price": 7.186,
+        "days": 9
       },
       {
         "id": "LDO.MI-2026-12-03-breakout",
@@ -243,10 +343,10 @@
         "indicative_target": 61.7278,
         "entry_date": "2026-12-04",
         "entry": 55.14,
-        "return_pct": 2.968,
-        "r_multiple": 0.555,
-        "last_price": 56.89,
-        "days": 9
+        "return_pct": 4.035,
+        "r_multiple": 0.755,
+        "last_price": 57.48,
+        "days": 8
       }
     ],
     "recent_closed": [],
