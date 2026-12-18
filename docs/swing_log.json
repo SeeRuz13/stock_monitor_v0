@@ -1,11 +1,11 @@
 {
-  "last_signal_date": "2026-12-15",
+  "last_signal_date": "2026-12-17",
   "trades": [
     {
       "id": "DIS-2026-11-25-breakout",
       "ticker": "DIS",
       "name": "Disney",
-      "status": "open",
+      "status": "closed",
       "setup": "breakout",
       "signal_date": "2026-11-25",
       "entry_ref": 125.6,
@@ -16,11 +16,14 @@
       "atr": 3.2074,
       "indicative_target": 138.4294,
       "entry_date": "2026-11-27",
-      "entry": 125.45,
-      "return_pct": 2.991,
-      "r_multiple": 0.599,
+      "entry": 124.4829,
+      "return_pct": 1.111,
+      "r_multiple": 0.261,
       "last_price": 129.72,
-      "days": 13
+      "days": 15,
+      "exit_date": "2026-12-17",
+      "exit": 126.37,
+      "exit_reason": "tempo massimo"
     },
     {
       "id": "CPR.MI-2026-12-02-breakout",
@@ -38,10 +41,10 @@
       "indicative_target": 7.6107,
       "entry_date": "2026-12-03",
       "entry": 7.002,
-      "return_pct": 2.423,
-      "r_multiple": 0.77,
-      "last_price": 7.186,
-      "days": 9
+      "return_pct": 1.054,
+      "r_multiple": 0.335,
+      "last_price": 7.09,
+      "days": 10
     },
     {
       "id": "LDO.MI-2026-12-03-breakout",
@@ -59,10 +62,10 @@
       "indicative_target": 61.7278,
       "entry_date": "2026-12-04",
       "entry": 55.14,
-      "return_pct": 4.035,
-      "r_multiple": 0.755,
-      "last_price": 57.48,
-      "days": 8
+      "return_pct": 1.574,
+      "r_multiple": 0.294,
+      "last_price": 56.12,
+      "days": 9
     }
   ],
   "last_weekly_summary": "2026-12-11"
