@@ -1,5 +1,5 @@
 {
-  "last_signal_date": "2026-12-18",
+  "last_signal_date": "2026-12-21",
   "trades": [
     {
       "id": "DIS-2026-11-25-breakout",
@@ -41,10 +41,10 @@
       "indicative_target": 7.6107,
       "entry_date": "2026-12-03",
       "entry": 7.002,
-      "return_pct": 0.655,
-      "r_multiple": 0.208,
-      "last_price": 7.062,
-      "days": 11
+      "return_pct": 1.767,
+      "r_multiple": 0.562,
+      "last_price": 7.14,
+      "days": 12
     },
     {
       "id": "LDO.MI-2026-12-03-breakout",
@@ -62,10 +62,10 @@
       "indicative_target": 61.7278,
       "entry_date": "2026-12-04",
       "entry": 55.14,
-      "return_pct": 0.597,
-      "r_multiple": 0.112,
-      "last_price": 55.58,
-      "days": 10
+      "return_pct": 3.058,
+      "r_multiple": 0.572,
+      "last_price": 56.94,
+      "days": 11
     }
   ],
   "last_weekly_summary": "2026-12-18"

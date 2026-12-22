@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:47+00:00",
+  "updated": "2026-12-22T02:47+00:00",
   "pac_market": {
     "reference": "CW8.PA",
     "drawdown_pct": -3.54,
@@ -8,104 +8,54 @@
   },
   "setups_today": [
     {
-      "ticker": "SAN.PA",
-      "name": "Sanofi",
-      "eligible": false,
-      "score": 0.077,
-      "stats": {
-        "trades": 55,
-        "win_rate": 70.9,
-        "avg_win_pct": 1.64,
-        "avg_loss_pct": -2.41,
-        "expectancy_pct": 0.458,
-        "expectancy_r": 0.077,
-        "profit_factor": 1.65,
-        "avg_days": 3.1
-      },
-      "setup": "pullback",
-      "signal_date": "2026-12-17",
-      "entry_ref": 96.44,
-      "stop": 90.5384,
-      "target": null,
-      "exit_on_sma": true,
-      "max_days": 10,
-      "atr": 2.3606,
-      "indicative_target": 97.862
-    },
-    {
-      "ticker": "OR.PA",
-      "name": "L'Oreal",
-      "eligible": false,
-      "score": 0.035,
-      "stats": {
-        "trades": 75,
-        "win_rate": 68.0,
-        "avg_win_pct": 1.34,
-        "avg_loss_pct": -2.29,
-        "expectancy_pct": 0.179,
-        "expectancy_r": 0.035,
-        "profit_factor": 1.24,
-        "avg_days": 3.1
-      },
-      "setup": "pullback",
-      "signal_date": "2026-12-17",
-      "entry_ref": 447.2,
-      "stop": 428.5521,
-      "target": null,
-      "exit_on_sma": true,
-      "max_days": 10,
-      "atr": 7.4592,
-      "indicative_target": 457.53
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom",
-      "eligible": false,
-      "score": -0.044,
+      "ticker": "UNI.MI",
+      "name": "Unipol",
+      "eligible": true,
+      "score": 0.288,
       "stats": {
         "trades": 37,
-        "win_rate": 37.8,
-        "avg_win_pct": 6.58,
-        "avg_loss_pct": -4.51,
-        "expectancy_pct": -0.315,
-        "expectancy_r": -0.044,
-        "profit_factor": 0.89,
-        "avg_days": 8.0
+        "win_rate": 59.5,
+        "avg_win_pct": 4.72,
+        "avg_loss_pct": -3.47,
+        "expectancy_pct": 1.4,
+        "expectancy_r": 0.288,
+        "profit_factor": 1.99,
+        "avg_days": 11.9
       },
       "setup": "breakout",
       "signal_date": "2026-12-18",
-      "entry_ref": 391.05,
-      "stop": 353.2395,
-      "target": 466.6709,
+      "entry_ref": 27.45,
+      "stop": 26.1081,
+      "target": 30.1339,
       "exit_on_sma": false,
       "max_days": 15,
-      "atr": 18.9052,
-      "indicative_target": 466.6709
+      "atr": 0.671,
+      "indicative_target": 30.1339
     },
     {
-      "ticker": "CPR.MI",
-      "name": "Campari",
+      "ticker": "DTE.DE",
+      "name": "Deutsche Telekom",
       "eligible": false,
-      "score": -0.064,
+      "score": -0.032,
       "stats": {
-        "trades": 47,
-        "win_rate": 59.6,
-        "avg_win_pct": 1.32,
-        "avg_loss_pct": -2.57,
-        "expectancy_pct": -0.249,
-        "expectancy_r": -0.064,
-        "profit_factor": 0.76,
-        "avg_days": 3.5
+        "trades": 26,
+        "win_rate": 46.2,
+        "avg_win_pct": 3.6,
+        "avg_loss_pct": -2.74,
+        "expectancy_pct": 0.183,
+        "expectancy_r": -0.032,
+        "profit_factor": 1.12,
+        "avg_days": 10.5
       },
-      "setup": "pullback",
-      "signal_date": "2026-12-17",
-      "entry_ref": 7.062,
-      "stop": 6.7247,
-      "target": null,
-      "exit_on_sma": true,
-      "max_days": 10,
-      "atr": 0.1349,
-      "indicative_target": 7.1612
+      "setup": "breakout",
+      "signal_date": "2026-12-18",
+      "entry_ref": 27.95,
+      "stop": 26.9454,
+      "target": 29.9591,
+      "exit_on_sma": false,
+      "max_days": 15,
+      "atr": 0.5023,
+      "indicative_target": 29.9591
     },
     {
       "ticker": "LLY",
@@ -123,64 +73,14 @@
         "avg_days": 3.7
       },
       "setup": "pullback",
-      "signal_date": "2026-12-18",
-      "entry_ref": 1315.0,
-      "stop": 1226.5765,
+      "signal_date": "2026-12-21",
+      "entry_ref": 1314.47,
+      "stop": 1227.6793,
       "target": null,
       "exit_on_sma": true,
       "max_days": 10,
-      "atr": 35.3694,
-      "indicative_target": 1336.388
-    },
-    {
-      "ticker": "NESN.SW",
-      "name": "Nestle",
-      "eligible": false,
-      "score": -0.176,
-      "stats": {
-        "trades": 51,
-        "win_rate": 52.9,
-        "avg_win_pct": 0.81,
-        "avg_loss_pct": -2.16,
-        "expectancy_pct": -0.59,
-        "expectancy_r": -0.176,
-        "profit_factor": 0.42,
-        "avg_days": 3.5
-      },
-      "setup": "pullback",
-      "signal_date": "2026-12-17",
-      "entry_ref": 84.5,
-      "stop": 81.3229,
-      "target": null,
-      "exit_on_sma": true,
-      "max_days": 10,
-      "atr": 1.2708,
-      "indicative_target": 86.642
-    },
-    {
-      "ticker": "PLTR",
-      "name": "Palantir",
-      "eligible": false,
-      "score": -0.572,
-      "stats": {
-        "trades": 26,
-        "win_rate": 38.5,
-        "avg_win_pct": 9.83,
-        "avg_loss_pct": -8.39,
-        "expectancy_pct": -1.387,
-        "expectancy_r": -0.572,
-        "profit_factor": 0.73,
-        "avg_days": 8.8
-      },
-      "setup": "breakout",
-      "signal_date": "2026-12-18",
-      "entry_ref": 204.26,
-      "stop": 186.1993,
-      "target": 240.3813,
-      "exit_on_sma": false,
-      "max_days": 15,
-      "atr": 9.0303,
-      "indicative_target": 240.3813
+      "atr": 34.7163,
+      "indicative_target": 1326.612
     }
   ],
   "paper": {
@@ -201,10 +101,10 @@
         "indicative_target": 7.6107,
         "entry_date": "2026-12-03",
         "entry": 7.002,
-        "return_pct": 0.655,
-        "r_multiple": 0.208,
-        "last_price": 7.062,
-        "days": 11
+        "return_pct": 1.767,
+        "r_multiple": 0.562,
+        "last_price": 7.14,
+        "days": 12
       },
       {
         "id": "LDO.MI-2026-12-03-breakout",
@@ -222,10 +122,10 @@
         "indicative_target": 61.7278,
         "entry_date": "2026-12-04",
         "entry": 55.14,
-        "return_pct": 0.597,
-        "r_multiple": 0.112,
-        "last_price": 55.58,
-        "days": 10
+        "return_pct": 3.058,
+        "r_multiple": 0.572,
+        "last_price": 56.94,
+        "days": 11
       }
     ],
     "recent_closed": [
