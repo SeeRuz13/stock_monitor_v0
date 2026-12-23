@@ -41,10 +41,10 @@
       "indicative_target": 7.6107,
       "entry_date": "2026-12-03",
       "entry": 7.002,
-      "return_pct": 1.767,
-      "r_multiple": 0.562,
-      "last_price": 7.14,
-      "days": 12
+      "return_pct": -0.285,
+      "r_multiple": -0.091,
+      "last_price": 6.996,
+      "days": 13
     },
     {
       "id": "LDO.MI-2026-12-03-breakout",
@@ -62,10 +62,10 @@
       "indicative_target": 61.7278,
       "entry_date": "2026-12-04",
       "entry": 55.14,
-      "return_pct": 3.058,
-      "r_multiple": 0.572,
-      "last_price": 56.94,
-      "days": 11
+      "return_pct": 7.909,
+      "r_multiple": 1.479,
+      "last_price": 59.62,
+      "days": 12
     }
   ],
   "last_weekly_summary": "2026-12-18"
