@@ -1,38 +1,12 @@
 {
-  "updated": "2026-12-23T01:32+00:00",
+  "updated": "2026-12-24T01:39+00:00",
   "pac_market": {
     "reference": "CW8.PA",
-    "drawdown_pct": -3.54,
-    "above_sma_pct": 2.89,
+    "drawdown_pct": -1.64,
+    "above_sma_pct": 4.77,
     "multiplier": 1.0
   },
-  "setups_today": [
-    {
-      "ticker": "LLY",
-      "name": "Eli Lilly",
-      "eligible": false,
-      "score": -0.067,
-      "stats": {
-        "trades": 83,
-        "win_rate": 57.8,
-        "avg_win_pct": 1.62,
-        "avg_loss_pct": -2.88,
-        "expectancy_pct": -0.276,
-        "expectancy_r": -0.067,
-        "profit_factor": 0.77,
-        "avg_days": 3.7
-      },
-      "setup": "pullback",
-      "signal_date": "2026-12-21",
-      "entry_ref": 1314.47,
-      "stop": 1227.6793,
-      "target": null,
-      "exit_on_sma": true,
-      "max_days": 10,
-      "atr": 34.7163,
-      "indicative_target": 1326.612
-    }
-  ],
+  "setups_today": [],
   "paper": {
     "open": [
       {
@@ -51,10 +25,10 @@
         "indicative_target": 7.6107,
         "entry_date": "2026-12-03",
         "entry": 7.002,
-        "return_pct": -0.285,
-        "r_multiple": -0.091,
-        "last_price": 6.996,
-        "days": 13
+        "return_pct": -0.029,
+        "r_multiple": -0.009,
+        "last_price": 7.014,
+        "days": 14
       },
       {
         "id": "LDO.MI-2026-12-03-breakout",
@@ -72,10 +46,10 @@
         "indicative_target": 61.7278,
         "entry_date": "2026-12-04",
         "entry": 55.14,
-        "return_pct": 7.909,
-        "r_multiple": 1.479,
-        "last_price": 59.62,
-        "days": 12
+        "return_pct": 9.483,
+        "r_multiple": 1.773,
+        "last_price": 60.49,
+        "days": 13
       }
     ],
     "recent_closed": [
