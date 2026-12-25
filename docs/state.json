@@ -1,35 +1,14 @@
 {
-  "updated": "2026-12-24T01:39+00:00",
+  "updated": "2026-12-25T01:30+00:00",
   "pac_market": {
     "reference": "CW8.PA",
-    "drawdown_pct": -1.64,
-    "above_sma_pct": 4.77,
+    "drawdown_pct": -0.92,
+    "above_sma_pct": 5.46,
     "multiplier": 1.0
   },
   "setups_today": [],
   "paper": {
     "open": [
-      {
-        "id": "CPR.MI-2026-12-02-breakout",
-        "ticker": "CPR.MI",
-        "name": "Campari",
-        "status": "open",
-        "setup": "breakout",
-        "signal_date": "2026-12-02",
-        "entry_ref": 7.058,
-        "stop": 6.7817,
-        "target": 7.6107,
-        "exit_on_sma": false,
-        "max_days": 15,
-        "atr": 0.1382,
-        "indicative_target": 7.6107,
-        "entry_date": "2026-12-03",
-        "entry": 7.002,
-        "return_pct": -0.029,
-        "r_multiple": -0.009,
-        "last_price": 7.014,
-        "days": 14
-      },
       {
         "id": "LDO.MI-2026-12-03-breakout",
         "ticker": "LDO.MI",
@@ -46,13 +25,37 @@
         "indicative_target": 61.7278,
         "entry_date": "2026-12-04",
         "entry": 55.14,
-        "return_pct": 9.483,
-        "r_multiple": 1.773,
-        "last_price": 60.49,
-        "days": 13
+        "return_pct": 10.931,
+        "r_multiple": 2.044,
+        "last_price": 61.29,
+        "days": 14
       }
     ],
     "recent_closed": [
+      {
+        "id": "CPR.MI-2026-12-02-breakout",
+        "ticker": "CPR.MI",
+        "name": "Campari",
+        "status": "closed",
+        "setup": "breakout",
+        "signal_date": "2026-12-02",
+        "entry_ref": 7.058,
+        "stop": 6.7817,
+        "target": 7.6107,
+        "exit_on_sma": false,
+        "max_days": 15,
+        "atr": 0.1382,
+        "indicative_target": 7.6107,
+        "entry_date": "2026-12-03",
+        "entry": 7.002,
+        "return_pct": -0.114,
+        "r_multiple": -0.036,
+        "last_price": 7.014,
+        "days": 15,
+        "exit_date": "2026-12-23",
+        "exit": 7.008,
+        "exit_reason": "tempo massimo"
+      },
       {
         "id": "DIS-2026-11-25-breakout",
         "ticker": "DIS",
@@ -79,13 +82,13 @@
       }
     ],
     "stats": {
-      "trades": 1,
-      "win_rate": 100.0,
+      "trades": 2,
+      "win_rate": 50.0,
       "avg_win_pct": 1.11,
-      "avg_loss_pct": 0.0,
-      "expectancy_pct": 1.111,
-      "expectancy_r": 0.261,
-      "profit_factor": null,
+      "avg_loss_pct": -0.11,
+      "expectancy_pct": 0.498,
+      "expectancy_r": 0.113,
+      "profit_factor": 9.75,
       "avg_days": 15.0
     }
   },
