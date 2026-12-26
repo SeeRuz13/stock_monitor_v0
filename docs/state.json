@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-25T01:30+00:00",
+  "updated": "2026-12-26T01:27+00:00",
   "pac_market": {
     "reference": "CW8.PA",
-    "drawdown_pct": -0.92,
-    "above_sma_pct": 5.46,
+    "drawdown_pct": -0.29,
+    "above_sma_pct": 6.04,
     "multiplier": 1.0
   },
   "setups_today": [],
