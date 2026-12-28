@@ -2,36 +2,41 @@
 <meta name="dash-form" content="dashboard">
 <style>
 .mr { font-family: var(--font-anthropic-sans); color: var(--color-fg); display: grid; gap: var(--cds-gap-xl); }
-.mr h1.mr-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
-.mr h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+.mr-hero { background: color-mix(in srgb, var(--color-warn) 12%, var(--color-panel)); border: 1px solid var(--color-border-line); border-radius: calc(var(--cds-radius) * 2); padding: var(--cds-pad-lg) var(--cds-pad-xl, 24px); }
+.mr-hello { font-size: var(--cds-font-size-title); font-weight: var(--cds-font-weight-medium); line-height: 1.2; }
+.mr-box { background: var(--color-panel); border: 1px solid var(--color-border-line); border-top: 4px solid var(--mr-accent, var(--color-border-line)); border-radius: calc(var(--cds-radius) * 2); padding: var(--cds-pad-lg); }
+.mr-c1 { --mr-accent: #4e79a7; } .mr-c2 { --mr-accent: #e8a33d; } .mr-c3 { --mr-accent: #59a14f; } .mr-c4 { --mr-accent: #76b7b2; }
+.mr-c5 { --mr-accent: #e15759; } .mr-c6 { --mr-accent: #b07aa1; } .mr-c7 { --mr-accent: #9c755f; }
+.mr-ico { display: inline-grid; place-items: center; width: 1.8em; height: 1.8em; border-radius: 50%; background: color-mix(in srgb, var(--mr-accent) 18%, var(--color-bg)); margin-right: 4px; font-size: 0.9em; }
+.mr h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); display: flex; align-items: center; }
 .mr-note { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 0 0 var(--cds-gap-sm); }
-.mr-take { font-size: var(--cds-font-size-body); margin: var(--cds-gap-sm) 0 0; line-height: 1.5; }
+.mr-take { font-size: var(--cds-font-size-body); margin: var(--cds-gap-sm) 0 var(--cds-gap-xs); line-height: 1.55; }
 .mr-take b, .mr-num { font-variant-numeric: tabular-nums; }
 .mr-up { color: var(--color-ok); } .mr-down { color: var(--color-bad); } .mr-flat { color: var(--color-fg-muted); }
-.mr-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); position: relative; }
+.mr-card { background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); position: relative; }
 .mr-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--cds-gap-sm); min-height: 120px; }
-.mr-tile { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md); position: relative; display: grid; gap: 2px; }
+.mr-tile { border-radius: calc(var(--cds-radius) * 1.5); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md); position: relative; display: grid; gap: 2px; }
 .mr-tile .mr-group { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
 .mr-tile .mr-name { font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-body); }
-.mr-tile .mr-last { font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-heading); font-variant-numeric: tabular-nums; }
+.mr-tile .mr-last { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
 .mr-tile .mr-chg { font-variant-numeric: tabular-nums; font-weight: var(--cds-font-weight-medium); }
 .mr-tile .mr-sub { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
 .mr-spark { width: 100%; height: 36px; display: block; margin-top: var(--cds-gap-xs); touch-action: pan-y; }
 .mr-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-xs) var(--cds-pad-sm); font-size: var(--cds-font-size-caption); white-space: nowrap; z-index: 5; font-variant-numeric: tabular-nums; }
 .mr-thermo { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--cds-gap-sm); }
 .mr-label { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
-.mr-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; }
+.mr-big { font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; }
 .mr-gauge { min-height: 110px; }
 .mr-bar { height: 10px; border-radius: 5px; background: var(--cds-chart-grid); overflow: hidden; margin: var(--cds-gap-xs) 0; }
 .mr-bar > span { display: block; height: 100%; background: var(--color-ok); }
-.mr-seg { display: inline-flex; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); overflow: hidden; margin-bottom: var(--cds-gap-sm); }
+.mr-seg { display: inline-flex; border: 1px solid var(--color-border-line); border-radius: 999px; background: var(--color-bg); overflow: hidden; margin-bottom: var(--cds-gap-sm); }
 .mr-seg button { font: inherit; font-size: var(--cds-font-size-caption); background: transparent; color: var(--color-fg-muted); border: 0; padding: var(--cds-pad-xs) var(--cds-pad-md); cursor: pointer; }
-.mr-seg button[aria-pressed="true"] { background: var(--color-panel); color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+.mr-seg button[aria-pressed="true"] { background: color-mix(in srgb, var(--mr-accent, var(--color-fg)) 22%, var(--color-bg)); color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
 .mr-seg button:focus-visible, .mr-cell:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 1px; }
 .mr-heat { display: grid; gap: var(--cds-gap-md); min-height: 200px; }
 .mr-heat-group h3 { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
 .mr-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(70px, 1fr)); gap: 3px; }
-.mr-cell { border: 0; border-radius: 4px; padding: 6px 4px; min-height: 46px; color: var(--color-fg); font: inherit; font-size: var(--cds-font-size-caption); text-align: center; cursor: pointer; display: grid; align-content: center; gap: 1px; }
+.mr-cell { border: 0; border-radius: 8px; padding: 6px 4px; min-height: 46px; color: var(--color-fg); font: inherit; font-size: var(--cds-font-size-caption); text-align: center; cursor: pointer; display: grid; align-content: center; gap: 1px; }
 .mr-cell .mr-cn { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .mr-cell .mr-cv { font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
 .mr-cell[aria-pressed="true"] { outline: 2px solid var(--color-fg); }
@@ -41,103 +46,107 @@
 .mr-sectors text { font-size: var(--cds-font-size-caption); fill: var(--cds-text-secondary); }
 .mr-sectors text.mr-val { fill: var(--color-fg); font-variant-numeric: tabular-nums; }
 .mr-news { display: grid; gap: var(--cds-gap-sm); min-height: 120px; }
-.mr-news-item { display: grid; grid-template-columns: 6px 1fr; gap: var(--cds-gap-md); }
+.mr-news-item { border-radius: calc(var(--cds-radius) * 1.5); display: grid; grid-template-columns: 6px 1fr; gap: var(--cds-gap-md); }
 .mr-news-item .mr-stripe { border-radius: 3px; background: var(--cds-chart-muted); }
 .mr-news-item.positivo .mr-stripe { background: var(--color-ok); }
 .mr-news-item.negativo .mr-stripe { background: var(--color-bad); }
-.mr-news-tag { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); text-transform: uppercase; letter-spacing: .04em; }
+.mr-news-tag { display: inline-block; font-size: var(--cds-font-size-caption); color: var(--color-fg); background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: 999px; padding: 1px 8px; }
 .mr-news-title { font-weight: var(--cds-font-weight-medium); margin: 2px 0; }
 .mr-news-why { margin: 0; line-height: 1.45; }
 .mr-news-src { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: 4px; }
 .mr-news-src a { color: inherit; }
 .mr-agenda { display: grid; gap: 0; min-height: 80px; }
-.mr-ag-row { display: grid; grid-template-columns: minmax(90px, 120px) 1fr; gap: var(--cds-gap-md); padding: var(--cds-pad-sm) 0; border-bottom: 1px solid var(--color-border-line); }
+.mr-agenda { gap: var(--cds-gap-sm); }
+.mr-ag-row { display: grid; grid-template-columns: minmax(90px, 120px) 1fr; gap: var(--cds-gap-md); padding: var(--cds-pad-sm) var(--cds-pad-md); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: calc(var(--cds-radius) * 1.5); }
+.mr-ag-when { color: var(--mr-accent); }
 .mr-ag-when { font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
 .mr-ag-why { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
 .mr-sys { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: var(--cds-gap-sm); min-height: 80px; }
+.mr-sys .mr-card { border-radius: calc(var(--cds-radius) * 1.5); }
 .mr-sys .mr-prog { position: relative; height: 8px; border-radius: 4px; background: var(--cds-chart-grid); margin: var(--cds-gap-sm) 0 2px; }
 .mr-sys .mr-prog i { position: absolute; top: -3px; width: 3px; height: 14px; border-radius: 2px; background: var(--color-fg); }
 .mr-sys .mr-prog-l { display: flex; justify-content: space-between; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
 .mr-empty { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+details.mr-foot { padding: 0 var(--cds-pad-sm); }
 details.mr-foot summary { cursor: pointer; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
 details.mr-foot p { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
 @media (prefers-reduced-motion: no-preference) { .mr-bar > span { transition: width var(--cds-dur-slow) var(--cds-ease-out); } }
 </style>
 
 <div class="mr" lang="it" data-read>
-  <header id="intestazione">
-    <h1 class="mr-title">Mercati del mattino</h1>
+  <header id="intestazione" class="mr-hero">
+    <div class="mr-hello">☀️ Buongiorno! Ecco com'è messa la borsa</div>
     <p class="mr-take" data-draw="sintesi">—</p>
-    <p class="mr-note">Ultimo aggiornamento dei prezzi: <span data-draw="aggiornato">—</span></p>
+    <p class="mr-note">Prezzi aggiornati a <span data-draw="aggiornato">—</span></p>
   </header>
 
-  <section id="mercati">
-    <h2>Indici e mercati</h2>
-    <p class="mr-note">Variazione dell'ultima seduta di ciascun mercato; il mini grafico copre circa 3 mesi (tocca per leggere i valori).</p>
+  <section id="mercati" class="mr-box mr-c1">
+    <h2><span class="mr-ico" aria-hidden="true">📈</span> Com'è andata</h2>
+    <p class="mr-note">L'ultima seduta di ogni mercato. Il mini grafico copre gli ultimi 3 mesi: toccalo per leggere i valori.</p>
     <div class="mr-tiles" data-draw="tiles" data-source="mercati storico"></div>
   </section>
 
-  <section id="termometro">
-    <h2>Termometro del mercato</h2>
+  <section id="termometro" class="mr-box mr-c2">
+    <h2><span class="mr-ico" aria-hidden="true">🌡️</span> Quanta paura c'è?</h2>
     <div class="mr-thermo">
       <div class="mr-card" id="card-vix" data-embeddable>
         <div class="mr-label">Indice della paura (VIX)</div>
         <div class="mr-gauge" data-draw="vix">—</div>
-        <p class="mr-note">Sotto 20 mercato calmo, tra 20 e 30 nervoso, oltre 30 panico.</p>
+        <p class="mr-note">Sotto 20 tutto tranquillo, tra 20 e 30 un po' di nervosismo, sopra 30 panico.</p>
       </div>
       <div class="mr-card" id="card-trend" data-embeddable>
-        <div class="mr-label">Titoli monitorati in tendenza rialzista</div>
+        <div class="mr-label">Titoli che stanno salendo nel lungo periodo</div>
         <div data-draw="breadth">—</div>
-        <p class="mr-note">Quota degli 80 titoli seguiti che stanno sopra la loro media a 200 giorni.</p>
+        <p class="mr-note">Quanti degli 80 titoli che seguiamo sono sopra la loro media a 200 giorni.</p>
       </div>
       <div class="mr-card" id="card-world" data-embeddable>
-        <div class="mr-label">MSCI World dal massimo di 1 anno</div>
+        <div class="mr-label">Borse mondiali (MSCI World) dal massimo</div>
         <div data-draw="world">—</div>
-        <p class="mr-note">Il PAC aumenta gli acquisti sotto −5% (×1,25), −10% (×1,5) e −20% (×2).</p>
+        <p class="mr-note">Il PAC compra di più se scende sotto −5% (×1,25), −10% (×1,5) e −20% (×2).</p>
       </div>
     </div>
   </section>
 
-  <section id="mappa">
-    <h2>Mappa dei titoli</h2>
-    <p class="mr-note">Gli 80 titoli che il sistema scansiona, colorati per variazione. Tocca un riquadro per il dettaglio.</p>
+  <section id="mappa" class="mr-box mr-c3">
+    <h2><span class="mr-ico" aria-hidden="true">🗺️</span> Chi sale e chi scende</h2>
+    <p class="mr-note">Gli 80 titoli che il sistema tiene d'occhio. Verde sale, rosso scende: tocca un riquadro per i dettagli.</p>
     <div class="mr-seg" role="group" aria-label="Periodo della mappa">
-      <button type="button" data-heat="chg_pct" aria-pressed="true">Ultima seduta</button>
-      <button type="button" data-heat="chg_1m_pct" aria-pressed="false">1 mese</button>
+      <button type="button" data-heat="chg_pct" aria-pressed="true">Ieri</button>
+      <button type="button" data-heat="chg_1m_pct" aria-pressed="false">Ultimo mese</button>
     </div>
     <div class="mr-heat" data-draw="heatmap" data-source="titoli"></div>
   </section>
 
-  <section id="settori">
-    <h2>Settori USA</h2>
-    <p class="mr-note">Variazione dei fondi settoriali Select Sector SPDR, ordinati dal migliore al peggiore.</p>
+  <section id="settori" class="mr-box mr-c4">
+    <h2><span class="mr-ico" aria-hidden="true">🏭</span> Settori in America</h2>
+    <p class="mr-note">Quali settori di Wall Street sono andati meglio e quali peggio.</p>
     <div class="mr-seg" role="group" aria-label="Periodo dei settori">
-      <button type="button" data-sect="chg_pct" aria-pressed="true">Ultima seduta</button>
-      <button type="button" data-sect="chg_1m_pct" aria-pressed="false">1 mese</button>
+      <button type="button" data-sect="chg_pct" aria-pressed="true">Ieri</button>
+      <button type="button" data-sect="chg_1m_pct" aria-pressed="false">Ultimo mese</button>
     </div>
     <div class="mr-sectors" id="grafico-settori" data-embeddable data-draw="settori" data-source="settori"></div>
   </section>
 
-  <section id="notizie">
-    <h2>Notizie principali</h2>
-    <p class="mr-note">Fatti, non consigli. Barra verde: notizia favorevole ai mercati, rossa: sfavorevole, grigia: neutra.</p>
+  <section id="notizie" class="mr-box mr-c5">
+    <h2><span class="mr-ico" aria-hidden="true">📰</span> Di cosa si parla</h2>
+    <p class="mr-note">Solo fatti, niente consigli. 🟢 buona notizia per i mercati · 🔴 cattiva · ⚪ neutra.</p>
     <div class="mr-news" data-draw="notizie" data-source="notizie"></div>
   </section>
 
-  <section id="agenda">
-    <h2>Agenda dei prossimi giorni</h2>
+  <section id="agenda" class="mr-box mr-c6">
+    <h2><span class="mr-ico" aria-hidden="true">📅</span> Cosa ci aspetta</h2>
     <div class="mr-agenda" data-draw="agenda" data-source="agenda"></div>
   </section>
 
-  <section id="sistema">
-    <h2>Il nostro sistema</h2>
-    <p class="mr-note">Segnali e operazioni simulate (su carta) della strategia breakout. La barra va dallo stop all'obiettivo; il segno è il prezzo attuale o di uscita.</p>
+  <section id="sistema" class="mr-box mr-c7">
+    <h2><span class="mr-ico" aria-hidden="true">🤖</span> Il nostro sistema</h2>
+    <p class="mr-note">Segnali e operazioni simulate (solo su carta). La barra va dallo stop all'obiettivo: il segno nero è dove siamo adesso.</p>
     <div class="mr-sys" data-draw="sistema" data-source="sistema"></div>
   </section>
 
   <details class="mr-foot" id="note">
-    <summary>Da dove vengono i numeri</summary>
-    <p>Prezzi da Yahoo Finance, scaricati ogni mattina da GitHub Actions (repository stock_monitor_v0). I mercati europei e asiatici mostrano l'ultima seduta disponibile al momento dell'aggiornamento; Wall Street la chiusura della sera prima. Le notizie e l'agenda sono raccolte da Claude con ricerche web e citano la fonte. Nessun importo personale è presente in questa pagina.</p>
+    <summary>Da dove arrivano i numeri?</summary>
+    <p>I prezzi vengono da Yahoo Finance e li scarica GitHub ogni mattina (repository stock_monitor_v0). Europa e Asia mostrano l'ultima seduta disponibile, Wall Street la chiusura della sera prima. Notizie e agenda le raccoglie Claude con ricerche web, sempre con la fonte. In questa pagina non ci sono importi personali.</p>
   </details>
 </div>
 
@@ -146,7 +155,11 @@ details.mr-foot p { font-size: var(--cds-font-size-caption); color: var(--color-
   const it = d3.formatLocale({ decimal: ",", thousands: ".", grouping: [3], currency: ["", " €"] });
   const POL = { "^VIX": -1, "^TNX": 0, "EURUSD=X": 0, "BZ=F": 0 };
   const enc = (s) => String(s).replace(/%/g, "%25").replace(/&/g, "%26").replace(/=/g, "%3D");
-  const fmtPct = (v, d = 1) => v == null || isNaN(v) ? "—" : (v > 0 ? "+" : v < 0 ? "−" : "") + it.format("." + d + "f")(Math.abs(v)) + "%";
+  const fmtPct = (v, d = 1) => {
+    if (v == null || isNaN(v)) return "—";
+    const r = +(+v).toFixed(d);
+    return (r > 0 ? "+" : r < 0 ? "−" : "") + it.format("." + d + "f")(Math.abs(r)) + "%";
+  };
   const fmtNum = (v) => {
     if (v == null || isNaN(v)) return "—";
     const a = Math.abs(v);
@@ -199,12 +212,16 @@ details.mr-foot p { font-size: var(--cds-font-size-caption); color: var(--color-
     };
     const eu = ["FTSEMIB.MI", "^STOXX50E", "^GDAXI"].map((t) => by[t]).filter(Boolean);
     const euAvg = d3.mean(eu, (r) => r.chg_pct);
-    add(euAvg == null ? "Europa: " : euAvg > 0.1 ? "Europa in rialzo: " : euAvg < -0.1 ? "Europa in calo: " : "Europa senza direzione: ");
-    chg("FTSEMIB.MI", "FTSE MIB"); add(", "); chg("^GDAXI", "DAX"); add(". ");
-    if (by["^GSPC"]) { add("Wall Street (" + fmtDay(by["^GSPC"].date) + "): "); chg("^GSPC", "S&P 500"); add(", "); chg("^IXIC", "Nasdaq"); add(". "); }
+    add(euAvg == null ? "Europa: " : euAvg > 0.5 ? "Europa di buon umore 😊 " : euAvg > 0.1 ? "Europa che sale piano piano: " : euAvg < -0.5 ? "Giornata storta in Europa 😬 " : euAvg < -0.1 ? "Europa un po' giù: " : "Europa ferma, senza grandi movimenti: ");
+    chg("FTSEMIB.MI", "Milano"); add(", "); chg("^GDAXI", "Francoforte"); add(". ");
+    if (by["^GSPC"]) {
+      const us = by["^GSPC"].chg_pct;
+      add(us == null ? "Wall Street " : us > 0.5 ? "Wall Street corre " : us > 0 ? "Wall Street in leggero rialzo " : us < -0.5 ? "Wall Street pesante " : "Wall Street un filo sotto ");
+      add("(" + fmtDay(by["^GSPC"].date) + "): "); chg("^GSPC", "S&P 500"); add(", "); chg("^IXIC", "Nasdaq"); add(". ");
+    }
     if (by["^VIX"]) {
       const v = by["^VIX"].last;
-      add("Paura " + (v < 20 ? "bassa" : v < 30 ? "in aumento" : "alta") + " (VIX ");
+      add(v < 20 ? "Nessun panico in giro (VIX " : v < 30 ? "Un po' di nervosismo nell'aria (VIX " : "Aria di panico (VIX ");
       span(el, it.format(",.1f")(v), mark("mercati", "last", "ticker=" + enc("^VIX")), "");
       add(").");
     }
@@ -316,7 +333,7 @@ details.mr-foot p { font-size: var(--cds-font-size-caption); color: var(--color-
     span(line, v == null ? "—" : it.format(",.1f")(v), { "data-source": "termometro", "data-field": "vix", "data-row": "0" }, "mr-big");
     line.appendChild(document.createTextNode("  "));
     span(line, fmtPct(t.vix_chg_pct), { "data-source": "termometro", "data-field": "vix_chg_pct", "data-row": "0" }, cls(t.vix_chg_pct, -1));
-    span(line, v == null ? "" : (v < 20 ? " · calmo" : v < 30 ? " · nervoso" : " · panico"), {}, "mr-flat");
+    span(line, v == null ? "" : (v < 20 ? " · tranquillo 😌" : v < 30 ? " · nervoso 😟" : " · panico 😱"), {}, "mr-flat");
     el.appendChild(line);
   });
 
@@ -365,7 +382,7 @@ details.mr-foot p { font-size: var(--cds-font-size-caption); color: var(--color-
     el.appendChild(detail);
     const showDetail = (r) => {
       detail.replaceChildren();
-      if (!r) { span(detail, "Tocca un titolo per vedere prezzo, variazioni e tendenza.", {}, "mr-empty"); return; }
+      if (!r) { span(detail, "👆 Tocca un titolo per vedere prezzo, variazioni e tendenza.", {}, "mr-empty"); return; }
       const w = "ticker=" + enc(r.ticker);
       const b = document.createElement("b"); b.textContent = r.name; detail.appendChild(b);
       detail.appendChild(document.createTextNode(" (" + r.ticker + ") · ultimo "));
@@ -515,7 +532,7 @@ details.mr-foot p { font-size: var(--cds-font-size-caption); color: var(--color-
     rows.forEach((r, i) => {
       const m = (f) => ({ "data-source": "sistema", "data-field": f, "data-row": String(i) });
       const card = document.createElement("div"); card.className = "mr-card";
-      span(card, r.kind + " · " + r.status + (r.exit_reason ? " (" + r.exit_reason + ")" : ""), {}, "mr-label");
+      span(card, (r.status === "aperta" ? "🟡 " : r.status === "chiusa" ? (r.return_pct > 0 ? "✅ " : "⚪ ") : "🆕 ") + r.kind + " · " + r.status + (r.exit_reason ? " (" + r.exit_reason + ")" : ""), {}, "mr-label");
       const name = document.createElement("div"); name.className = "mr-news-title";
       span(name, r.name, m("name")); name.appendChild(document.createTextNode(" "));
       span(name, r.ticker, m("ticker"), "mr-flat");
