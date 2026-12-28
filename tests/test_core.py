@@ -121,3 +121,45 @@ if __name__ == "__main__":
         if name.startswith("test_") and callable(fn):
             fn()
             print("ok", name)
+
+
+def test_pac_pause_and_settings():
+    from datetime import date
+
+    import daily_run
+    from daily_run import parse_amount, pac_settings, run_pac, set_pac_option
+
+    assert parse_amount("15000") == 15000
+    assert parse_amount("15.000") == 15000
+    assert parse_amount("15k") == 15000
+    assert parse_amount("1.500,50") == 1500.5
+    assert parse_amount("abc") is None
+
+    cfg = load_config()["pac"]
+    private = {}
+    assert pac_settings(private, {**cfg, "paused": True})["paused"] is True
+    set_pac_option(private, cfg, "pac budget 12.000")
+    set_pac_option(private, cfg, "pac base 500")
+    st = pac_settings(private, cfg)
+    assert st["budget"] == 12000 and st["base"] == 500
+
+    idx = pd.bdate_range("2023-01-02", periods=400)
+    close = pd.Series(np.linspace(100, 120, len(idx)), index=idx)
+    df = pd.DataFrame({"Open": close, "High": close, "Low": close, "Close": close, "Volume": 1000})
+    data = {a["ticker"]: df for a in cfg["assets"]}
+    data[cfg["reference_ticker"]] = df
+    today = idx[-1].date()
+
+    paused_cfg = {**cfg, "paused": True}
+    msg, public = run_pac(private, paused_cfg, data, today)
+    assert "in pausa" in msg and public["paused"] is True
+    assert private["pac"]["history"] == []
+    assert run_pac(private, paused_cfg, data, today)[0] is None  # un solo avviso al mese
+
+    assert "riattivo" in set_pac_option(private, paused_cfg, "pac riprendi")
+    msg, public = run_pac(private, paused_cfg, data, today)
+    assert public["paused"] is False and "investi" in msg
+    rec = private["pac"]["history"][-1]
+    assert rec["status"] == "pending"
+    assert sum(b["amount"] for b in rec["buys"]) <= 500 * 2
+    assert daily_run.set_pac_option(private, cfg, "ciao") is None

@@ -61,7 +61,17 @@ delle 10 operazioni gratuite al mese su Revolut).
 **Comandi Telegram** (solo dal tuo account):
 - `pac fatto`: hai comprato quanto suggerito, il sistema lo registra
 - `pac saltato`: questo mese non hai comprato
-- `stato`: riepilogo del PAC (investito, valore attuale, pesi)
+- `stato`: riepilogo del PAC (investito, valore attuale, pesi, budget, importo base)
+- `pac pausa` / `pac riprendi`: sospende o riattiva i suggerimenti di acquisto
+  (in pausa arriva comunque, una volta al mese, lo stato del mercato)
+- `pac budget 15000`: totale da investire nel PAC
+- `pac base 500`: importo mensile di base, prima del moltiplicatore
+- `aiuto`: elenco dei comandi
+
+Budget e importo base impostati da Telegram vengono salvati cifrati e hanno la
+precedenza sulle Variables `PAC_BUDGET` / `PAC_MONTHLY_BASE`. Con
+`"paused": true` in `config.json` il PAC parte in pausa finche' non scrivi
+`pac riprendi`.
 
 I comandi vengono letti ogni 4 ore, tutti i giorni (workflow "Comandi Telegram"),
 quindi la risposta può arrivare dopo qualche ora. Conferma l'acquisto entro fine

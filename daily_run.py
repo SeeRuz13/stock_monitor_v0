@@ -1,7 +1,8 @@
 """
 Run giornaliero, dopo la chiusura dei mercati (GitHub Actions, lun-ven 21:30 UTC).
 
-1. Legge i comandi Telegram del titolare ("pac fatto", "pac saltato", "stato").
+1. Legge i comandi Telegram del titolare ("pac fatto", "pac saltato", "stato",
+   "pac pausa", "pac riprendi", "pac budget N", "pac base N").
 2. Compravendite rapide:
    - aggiorna le operazioni "su carta" gia' aperte (docs/swing_log.json) e
      avvisa quando si chiudono;
@@ -13,6 +14,7 @@ Run giornaliero, dopo la chiusura dei mercati (GitHub Actions, lun-ven 21:30 UTC
 4. Scrive docs/state.json per la dashboard (senza importi personali).
 """
 
+import re
 from datetime import date, datetime, timedelta, timezone
 
 from common import (
@@ -44,6 +46,71 @@ def fmt_pct(x: float, decimals: int = 1) -> str:
 
 # ---------------------------------------------------------------- comandi
 
+HELP_TEXT = (
+    "Comandi:\n"
+    "• «pac fatto» / «pac saltato» – conferma o salta l'acquisto del mese\n"
+    "• «stato» – situazione del PAC\n"
+    "• «pac pausa» / «pac riprendi» – sospende o riattiva i suggerimenti di acquisto\n"
+    "• «pac budget 15000» – totale da investire nel PAC\n"
+    "• «pac base 500» – importo mensile di base (prima del moltiplicatore)"
+)
+
+
+def parse_amount(raw: str):
+    """'15000', '15.000', '15k', '1.500,50' -> float; None se non valido."""
+    raw = raw.strip().lower().replace("€", "").replace("eur", "").strip()
+    mult = 1.0
+    if raw.endswith("k"):
+        mult, raw = 1000.0, raw[:-1].strip()
+    if "," in raw:
+        raw = raw.replace(".", "").replace(",", ".")
+    elif re.fullmatch(r"\d{1,3}(\.\d{3})+", raw):
+        raw = raw.replace(".", "")
+    try:
+        value = float(raw) * mult
+    except ValueError:
+        return None
+    return value if value >= 0 else None
+
+
+def pac_settings(private: dict, pac_cfg: dict) -> dict:
+    """Budget, importo base e pausa del PAC. Priorita': impostazioni date via
+    Telegram (stato privato cifrato) > variabili GitHub > config.json."""
+    pac = private.get("pac", {})
+    budget = pac.get("budget")
+    base = pac.get("monthly_base")
+    paused = pac.get("paused")
+    return {
+        "budget": budget if budget is not None else env_number("PAC_BUDGET", pac_cfg.get("budget_default", 40000)),
+        "base": base if base is not None else env_number("PAC_MONTHLY_BASE", pac_cfg.get("monthly_base_default", 3000)),
+        "paused": paused if paused is not None else bool(pac_cfg.get("paused", False)),
+    }
+
+
+def set_pac_option(private: dict, pac_cfg: dict, text: str) -> str:
+    pac = private.setdefault("pac", {"units": {}, "invested": {}, "history": []})
+    if text in ("pac pausa", "pausa pac", "pac stop"):
+        pac["paused"] = True
+        return "⏸ PAC in pausa: continuo a monitorare il mercato ma non ti suggerisco acquisti. Scrivi «pac riprendi» per riattivarlo."
+    if text in ("pac riprendi", "riprendi pac", "pac via"):
+        pac["paused"] = False
+        st = pac_settings(private, pac_cfg)
+        return (f"▶️ PAC riattivo: budget {fmt_money(st['budget'], decimals=0)}, base mensile "
+                f"{fmt_money(st['base'], decimals=0)}. Il suggerimento del mese arriva con il prossimo aggiornamento serale.")
+    m = re.fullmatch(r"pac (budget|base) (.+)", text)
+    if not m:
+        return None
+    value = parse_amount(m.group(2))
+    if value is None:
+        return f"Non ho capito l'importo «{m.group(2)}». Esempio: «pac {m.group(1)} 15000»."
+    if m.group(1) == "budget":
+        pac["budget"] = value
+        invested = sum(pac.get("invested", {}).values())
+        return f"✅ Budget PAC: {fmt_money(value, decimals=0)} (gia' investiti {fmt_money(invested, decimals=0)})."
+    pac["monthly_base"] = value
+    return f"✅ Importo base mensile PAC: {fmt_money(value, decimals=0)} (nei cali puo' salire fino a ×2)."
+
+
 def process_commands(private: dict, prices: dict, pac_cfg: dict) -> list:
     """Ritorna i messaggi di risposta da mandare al titolare."""
     if not TELEGRAM_TOKEN or not TELEGRAM_CHAT_IDS:
@@ -64,7 +131,11 @@ def process_commands(private: dict, prices: dict, pac_cfg: dict) -> list:
         elif text in ("stato", "riepilogo", "/stato"):
             replies.append(pac_summary(private, prices, pac_cfg))
         elif text in ("aiuto", "help", "/help", "/start"):
-            replies.append("Comandi: «pac fatto», «pac saltato», «stato».")
+            replies.append(HELP_TEXT)
+        else:
+            reply = set_pac_option(private, pac_cfg, text)
+            if reply:
+                replies.append(reply)
     return replies
 
 
@@ -95,8 +166,9 @@ def confirm_pac(private: dict, done: bool, prices: dict = None) -> str:
 
 def pac_summary(private: dict, prices: dict, pac_cfg: dict) -> str:
     pac = private.get("pac", {})
-    budget = env_number("PAC_BUDGET", pac_cfg.get("budget_default", 40000))
-    lines = ["<b>PAC – situazione</b>"]
+    st = pac_settings(private, pac_cfg)
+    budget = st["budget"]
+    lines = ["<b>PAC – situazione</b>" + (" (⏸ in pausa)" if st["paused"] else "")]
     tot_inv, tot_val = 0.0, 0.0
     for a in pac_cfg["assets"]:
         inv = pac.get("invested", {}).get(a["key"], 0.0)
@@ -117,6 +189,7 @@ def pac_summary(private: dict, prices: dict, pac_cfg: dict) -> str:
                 w = units * prices[a["key"]] / tot_val * 100
                 lines.append(f"   {a['name']}: {fmt_num(w, 0)}% (obiettivo {a['weight']}%)")
     lines.append(f"Budget restante: {fmt_money(max(budget - tot_inv, 0), decimals=0)} su {fmt_money(budget, decimals=0)}")
+    lines.append(f"Importo base mensile: {fmt_money(st['base'], decimals=0)}")
     return "\n".join(lines)
 
 
@@ -133,9 +206,25 @@ def run_pac(private: dict, pac_cfg: dict, data: dict, today: date, stale: list =
     public = {"reference": ref, **state}
 
     pac = private.setdefault("pac", {"units": {}, "invested": {}, "history": []})
+    st = pac_settings(private, pac_cfg)
+    public["paused"] = st["paused"]
     month_key = today.strftime("%Y-%m")
     if any(h["month"] == month_key for h in pac["history"]):
         return None, public
+    if st["paused"]:
+        # nessun suggerimento di acquisto, ma una volta al mese un promemoria
+        # con lo stato del mercato (il mese resta "aperto": se riprendi il PAC
+        # il suggerimento arriva al run successivo)
+        if pac.get("paused_notice") == month_key:
+            return None, public
+        pac["paused_notice"] = month_key
+        label = f"{MONTHS[today.month - 1]} {today.year}"
+        msg = (f"⏸ <b>PAC {label}: in pausa</b>\n"
+               f"Mercato (MSCI World): {fmt_pct(state['drawdown_pct'])} dai massimi a 1 anno"
+               + (f", {fmt_pct(state['above_sma_pct'])} rispetto alla media 200gg" if state["above_sma_pct"] is not None else "")
+               + f" → moltiplicatore ×{fmt_num(state['multiplier'], 2)}.\n"
+               "Nessun acquisto suggerito. Quando vuoi ripartire: «pac budget N», «pac base N», poi «pac riprendi».")
+        return msg, public
     if stale and today.day < 5:
         # prezzi degli ETF non aggiornati all'ultima seduta: meglio aspettare
         # il prossimo run che calcolare il mese su dati vecchi
@@ -154,8 +243,7 @@ def run_pac(private: dict, pac_cfg: dict, data: dict, today: date, stale: list =
         print("PAC: prezzi mancanti per", missing, "- rimando a domani")
         return None, public
 
-    budget = env_number("PAC_BUDGET", pac_cfg.get("budget_default", 40000))
-    base = env_number("PAC_MONTHLY_BASE", pac_cfg.get("monthly_base_default", 3000))
+    budget, base = st["budget"], st["base"]
     invested = sum(pac["invested"].values())
     min_order = pac_cfg.get("min_order_eur", 200)
     amount = monthly_amount(base, state["multiplier"], budget, invested, min_order)

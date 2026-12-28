@@ -3,6 +3,8 @@
 
   "pac": {
     "enabled": true,
+    "_pausa": "paused=true: nessun suggerimento di acquisto (solo stato del mercato). Da Telegram «pac riprendi» lo riattiva senza toccare questo file; «pac budget N» e «pac base N» cambiano gli importi (salvati cifrati).",
+    "paused": true,
     "budget_default": 40000,
     "monthly_base_default": 3000,
     "max_buys_per_month": 2,

@@ -67,6 +67,7 @@ function renderPac(m) {
       <div>Dai massimi 1 anno: <b class="${cls(m.drawdown_pct)}">${pct(m.drawdown_pct)}</b></div>
       <div>Vs media 200gg: <b class="${cls(m.above_sma_pct)}">${pct(m.above_sma_pct)}</b></div>
     </div></div>
+    ${m.paused ? '<div class="card"><b>⏸ PAC in pausa</b>: nessun acquisto suggerito, solo monitoraggio del mercato.</div>' : ''}
     <div class="muted">Importi e posizioni del PAC arrivano solo su Telegram (non sono pubblici).</div>`;
 }
 
