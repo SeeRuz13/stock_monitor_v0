@@ -1,0 +1,3980 @@
+{
+ "rows": [
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-09-24",
+   "close": 51543.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-09-25",
+   "close": 51867.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-09-28",
+   "close": 51760.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-09-29",
+   "close": 51805.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-09-30",
+   "close": 51372.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-10-01",
+   "close": 50238.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-10-02",
+   "close": 50483.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-10-05",
+   "close": 50818.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-10-06",
+   "close": 51261.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-10-07",
+   "close": 49972.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-10-08",
+   "close": 49298.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-10-09",
+   "close": 49746.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-10-12",
+   "close": 50035.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-10-13",
+   "close": 50057.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-10-14",
+   "close": 49754.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-10-15",
+   "close": 49398.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-10-16",
+   "close": 49857.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-10-19",
+   "close": 49086.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-10-20",
+   "close": 49071.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-10-21",
+   "close": 49644.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-10-22",
+   "close": 48384.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-10-23",
+   "close": 48559.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-10-26",
+   "close": 49187.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-10-27",
+   "close": 49628.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-10-28",
+   "close": 49824.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-10-29",
+   "close": 50002.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-10-30",
+   "close": 49501.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-11-02",
+   "close": 49948.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-11-03",
+   "close": 49942.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-11-04",
+   "close": 51031.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-11-05",
+   "close": 50506.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-11-06",
+   "close": 50053.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-11-09",
+   "close": 51400.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-11-10",
+   "close": 51755.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-11-11",
+   "close": 51947.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-11-12",
+   "close": 51809.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-11-13",
+   "close": 51859.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-11-16",
+   "close": 51521.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-11-17",
+   "close": 50846.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-11-18",
+   "close": 50174.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-11-19",
+   "close": 49941.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-11-20",
+   "close": 48704.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-11-23",
+   "close": 49022.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-11-24",
+   "close": 48121.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-11-25",
+   "close": 47249.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-11-26",
+   "close": 48362.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-11-27",
+   "close": 49276.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-11-30",
+   "close": 49294.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-12-01",
+   "close": 49936.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-12-02",
+   "close": 50428.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-12-03",
+   "close": 50094.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-12-04",
+   "close": 49893.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-12-07",
+   "close": 49763.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-12-08",
+   "close": 49765.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-12-09",
+   "close": 50453.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-12-10",
+   "close": 49788.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-12-11",
+   "close": 49236.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-12-14",
+   "close": 49258.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-12-15",
+   "close": 48686.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-12-16",
+   "close": 48261.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-12-17",
+   "close": 49244.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-12-18",
+   "close": 49774.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-12-21",
+   "close": 50336.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-12-22",
+   "close": 50635.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-12-23",
+   "close": 51193.0
+  },
+  {
+   "ticker": "FTSEMIB.MI",
+   "date": "2026-12-28",
+   "close": 51317.1016
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-09-24",
+   "close": 6272.5
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-09-25",
+   "close": 6302.8198
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-09-28",
+   "close": 6301.2798
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-09-29",
+   "close": 6320.2598
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-09-30",
+   "close": 6269.02
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-10-01",
+   "close": 6175.4502
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-10-02",
+   "close": 6238.5
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-10-05",
+   "close": 6242.1401
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-10-06",
+   "close": 6272.23
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-10-07",
+   "close": 6180.29
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-10-08",
+   "close": 6126.73
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-10-09",
+   "close": 6173.3701
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-10-12",
+   "close": 6201.21
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-10-13",
+   "close": 6167.0098
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-10-14",
+   "close": 6190.3701
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-10-15",
+   "close": 6168.2598
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-10-16",
+   "close": 6204.23
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-10-19",
+   "close": 6144.8101
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-10-20",
+   "close": 6121.6602
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-10-21",
+   "close": 6207.52
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-10-22",
+   "close": 6087.0098
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-10-23",
+   "close": 6068.2202
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-10-26",
+   "close": 6116.23
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-10-27",
+   "close": 6164.6899
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-10-28",
+   "close": 6167.8101
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-10-29",
+   "close": 6207.0698
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-10-30",
+   "close": 6131.3101
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-11-02",
+   "close": 6176.0601
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-11-03",
+   "close": 6144.5601
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-11-04",
+   "close": 6265.71
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-11-05",
+   "close": 6231.54
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-11-06",
+   "close": 6170.4902
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-11-09",
+   "close": 6290.4502
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-11-10",
+   "close": 6327.8701
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-11-11",
+   "close": 6393.3901
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-11-12",
+   "close": 6398.98
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-11-13",
+   "close": 6386.8599
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-11-16",
+   "close": 6348.3501
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-11-17",
+   "close": 6212.1099
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-11-18",
+   "close": 6154.3901
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-11-19",
+   "close": 6113.8599
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-11-20",
+   "close": 5941.9502
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-11-23",
+   "close": 6074.4702
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-11-24",
+   "close": 6003.7598
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-11-25",
+   "close": 5894.46
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-11-26",
+   "close": 6014.7402
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-11-27",
+   "close": 6089.2002
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-11-30",
+   "close": 6092.0898
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-12-01",
+   "close": 6137.3599
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-12-02",
+   "close": 6210.5898
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-12-03",
+   "close": 6221.0098
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-12-04",
+   "close": 6201.54
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-12-07",
+   "close": 6188.3901
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-12-08",
+   "close": 6173.8701
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-12-09",
+   "close": 6210.2998
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-12-10",
+   "close": 6120.96
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-12-11",
+   "close": 6075.4302
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-12-14",
+   "close": 6075.1499
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-12-15",
+   "close": 6008.2998
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-12-16",
+   "close": 5948.7202
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-12-17",
+   "close": 6051.2798
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-12-18",
+   "close": 6120.5898
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-12-21",
+   "close": 6160.2598
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-12-22",
+   "close": 6173.0298
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-12-23",
+   "close": 6241.5
+  },
+  {
+   "ticker": "^STOXX50E",
+   "date": "2026-12-28",
+   "close": 6251.75
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-09-24",
+   "close": 25266.5293
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-09-25",
+   "close": 25408.6406
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-09-28",
+   "close": 25374.4199
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-09-29",
+   "close": 25399.2109
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-09-30",
+   "close": 25199.1895
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-10-01",
+   "close": 24939.3496
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-10-02",
+   "close": 25231.1992
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-10-05",
+   "close": 25254.2109
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-10-06",
+   "close": 25449.1895
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-10-07",
+   "close": 25104.3594
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-10-08",
+   "close": 24806.9707
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-10-09",
+   "close": 25087.2695
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-10-12",
+   "close": 25277.6797
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-10-13",
+   "close": 25259.9004
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-10-14",
+   "close": 25298.6094
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-10-15",
+   "close": 25382.6191
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-10-16",
+   "close": 25622.6094
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-10-19",
+   "close": 25319.7695
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-10-20",
+   "close": 25304.4199
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-10-21",
+   "close": 25645.0391
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-10-22",
+   "close": 25371.75
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-10-23",
+   "close": 25181.6504
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-10-26",
+   "close": 25410.8398
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-10-27",
+   "close": 25590.7695
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-10-28",
+   "close": 25704.0195
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-10-29",
+   "close": 26039.6797
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-10-30",
+   "close": 25818.2109
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-11-02",
+   "close": 25981.0898
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-11-03",
+   "close": 25864.6191
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-11-04",
+   "close": 26437.6699
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-11-05",
+   "close": 26325.0098
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-11-06",
+   "close": 25820.3594
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-11-09",
+   "close": 26267.1895
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-11-10",
+   "close": 26347.4492
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-11-11",
+   "close": 26662.7695
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-11-12",
+   "close": 26771.8809
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-11-13",
+   "close": 26749.9492
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-11-16",
+   "close": 26598.6406
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-11-17",
+   "close": 26045.3691
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-11-18",
+   "close": 25736.2402
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-11-19",
+   "close": 25463.8105
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-11-20",
+   "close": 24802.7793
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-11-23",
+   "close": 25337.2695
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-11-24",
+   "close": 25017.8105
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-11-25",
+   "close": 24702.1309
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-11-26",
+   "close": 25215.5195
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-11-27",
+   "close": 25441.2402
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-11-30",
+   "close": 25373.6797
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-12-01",
+   "close": 25558.8008
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-12-02",
+   "close": 25801.2402
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-12-03",
+   "close": 25812.6797
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-12-04",
+   "close": 25917.0508
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-12-07",
+   "close": 25799.3594
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-12-08",
+   "close": 25758.9902
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-12-09",
+   "close": 25975.2598
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-12-10",
+   "close": 25605.0508
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-12-11",
+   "close": 25315.5996
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-12-14",
+   "close": 25358.3203
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-12-15",
+   "close": 25141.7695
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-12-16",
+   "close": 24823.3691
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-12-17",
+   "close": 25175.5098
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-12-18",
+   "close": 25464.8809
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-12-21",
+   "close": 25786.9707
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-12-22",
+   "close": 25939.9297
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-12-23",
+   "close": 26305.6191
+  },
+  {
+   "ticker": "^GDAXI",
+   "date": "2026-12-28",
+   "close": 26323.4902
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-09-23",
+   "close": 7706.0298
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-09-24",
+   "close": 7704.1299
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-09-25",
+   "close": 7743.4102
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-09-28",
+   "close": 7683.6899
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-09-29",
+   "close": 7670.8398
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-09-30",
+   "close": 7651.54
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-10-01",
+   "close": 7666.4502
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-10-02",
+   "close": 7722.7202
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-10-05",
+   "close": 7773.9502
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-10-06",
+   "close": 7818.9302
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-10-07",
+   "close": 7801.77
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-10-08",
+   "close": 7765.3599
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-10-09",
+   "close": 7811.54
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-10-12",
+   "close": 7807.2402
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-10-13",
+   "close": 7805.4502
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-10-14",
+   "close": 7718.9399
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-10-15",
+   "close": 7744.0601
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-10-16",
+   "close": 7659.4399
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-10-19",
+   "close": 7690.73
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-10-20",
+   "close": 7712.5698
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-10-21",
+   "close": 7757.1699
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-10-22",
+   "close": 7663.4302
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-10-23",
+   "close": 7623.6802
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-10-26",
+   "close": 7676.77
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-10-27",
+   "close": 7722.6001
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-10-28",
+   "close": 7743.98
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-10-29",
+   "close": 7720.3901
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-10-30",
+   "close": 7580.0698
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-11-02",
+   "close": 7541.3999
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-11-03",
+   "close": 7568.9199
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-11-04",
+   "close": 7688.6201
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-11-05",
+   "close": 7353.73
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-11-06",
+   "close": 7376.8599
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-11-09",
+   "close": 7549.9399
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-11-10",
+   "close": 7520.9302
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-11-11",
+   "close": 7619.3799
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-11-12",
+   "close": 7592.3999
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-11-13",
+   "close": 7561.6699
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-11-16",
+   "close": 7416.5898
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-11-17",
+   "close": 7340.5298
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-11-18",
+   "close": 7323.6299
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-11-19",
+   "close": 7175.8301
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-11-20",
+   "close": 6910.3901
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-11-23",
+   "close": 7237.1699
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-11-24",
+   "close": 7201.0898
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-11-25",
+   "close": 7182.7798
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-11-27",
+   "close": 7297.4902
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-11-30",
+   "close": 7344.73
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-12-01",
+   "close": 7404.2002
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-12-02",
+   "close": 7401.2598
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-12-03",
+   "close": 7405.98
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-12-04",
+   "close": 7297.0698
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-12-07",
+   "close": 7222.54
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-12-08",
+   "close": 7257.0801
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-12-09",
+   "close": 7258.0698
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-12-10",
+   "close": 7046.5698
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-12-11",
+   "close": 7066.1699
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-12-14",
+   "close": 6984.5801
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-12-15",
+   "close": 6893.46
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-12-16",
+   "close": 6974.0801
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-12-17",
+   "close": 7196.6001
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-12-18",
+   "close": 7301.3301
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-12-21",
+   "close": 7349.1602
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-12-22",
+   "close": 7318.0698
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-12-23",
+   "close": 7378.4399
+  },
+  {
+   "ticker": "^GSPC",
+   "date": "2026-12-24",
+   "close": 7430.9302
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-09-23",
+   "close": 26936.0391
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-09-24",
+   "close": 26939.3691
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-09-25",
+   "close": 27068.7207
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-09-28",
+   "close": 26820.3809
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-09-29",
+   "close": 26797.5391
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-09-30",
+   "close": 26861.0605
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-10-01",
+   "close": 26871.5996
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-10-02",
+   "close": 27190.8594
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-10-05",
+   "close": 27477.3105
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-10-06",
+   "close": 27599.7891
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-10-07",
+   "close": 27538.6895
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-10-08",
+   "close": 27193.3398
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-10-09",
+   "close": 27366.1699
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-10-12",
+   "close": 27245.9004
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-10-13",
+   "close": 27204.3809
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-10-14",
+   "close": 26692.8691
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-10-15",
+   "close": 26713.0293
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-10-16",
+   "close": 26140.0293
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-10-19",
+   "close": 26430.8906
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-10-20",
+   "close": 26424.8203
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-10-21",
+   "close": 26702.8594
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-10-22",
+   "close": 26008.8594
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-10-23",
+   "close": 25955.3398
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-10-26",
+   "close": 26169.3809
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-10-27",
+   "close": 26477.8105
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-10-28",
+   "close": 26549.8496
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-10-29",
+   "close": 26184.7207
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-10-30",
+   "close": 25437.0
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-11-02",
+   "close": 25164.3105
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-11-03",
+   "close": 25372.0098
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-11-04",
+   "close": 25736.5098
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-11-05",
+   "close": 24315.0
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-11-06",
+   "close": 24579.4297
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-11-09",
+   "close": 25253.1406
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-11-10",
+   "close": 25065.8691
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-11-11",
+   "close": 25466.1895
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-11-12",
+   "close": 25366.0898
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-11-13",
+   "close": 25136.2695
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-11-16",
+   "close": 24509.7598
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-11-17",
+   "close": 24328.3809
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-11-18",
+   "close": 24429.8809
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-11-19",
+   "close": 23879.1992
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-11-20",
+   "close": 22617.7305
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-11-23",
+   "close": 24089.5605
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-11-24",
+   "close": 23733.5391
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-11-25",
+   "close": 23585.8008
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-11-27",
+   "close": 24129.5
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-11-30",
+   "close": 24479.2109
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-12-01",
+   "close": 24800.0508
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-12-02",
+   "close": 24689.0098
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-12-03",
+   "close": 24773.0195
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-12-04",
+   "close": 24186.7793
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-12-07",
+   "close": 23826.0391
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-12-08",
+   "close": 24026.1094
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-12-09",
+   "close": 24063.3809
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-12-10",
+   "close": 23334.3398
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-12-11",
+   "close": 23587.9609
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-12-14",
+   "close": 23308.75
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-12-15",
+   "close": 23106.4297
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-12-16",
+   "close": 23448.5
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-12-17",
+   "close": 24420.1797
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-12-18",
+   "close": 24888.1797
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-12-21",
+   "close": 25017.2793
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-12-22",
+   "close": 24745.9805
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-12-23",
+   "close": 25028.9609
+  },
+  {
+   "ticker": "^IXIC",
+   "date": "2026-12-24",
+   "close": 25187.1504
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-09-18",
+   "close": 65018.9492
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-09-24",
+   "close": 65513.9883
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-09-25",
+   "close": 66364.2031
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-09-28",
+   "close": 65877.6172
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-09-29",
+   "close": 65481.2695
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-09-30",
+   "close": 66753.7188
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-10-01",
+   "close": 68956.7188
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-10-02",
+   "close": 68309.4609
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-10-05",
+   "close": 69946.8594
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-10-06",
+   "close": 70683.9766
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-10-07",
+   "close": 70035.7109
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-10-08",
+   "close": 69042.1094
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-10-09",
+   "close": 69030.9219
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-10-13",
+   "close": 67777.5234
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-10-14",
+   "close": 67744.2891
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-10-15",
+   "close": 64425.9492
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-10-16",
+   "close": 65324.2891
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-10-19",
+   "close": 64916.6992
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-10-20",
+   "close": 64075.4219
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-10-21",
+   "close": 64621.2383
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-10-22",
+   "close": 62907.8398
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-10-23",
+   "close": 62693.1602
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-10-26",
+   "close": 62189.6484
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-10-27",
+   "close": 63268.3711
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-10-28",
+   "close": 63954.1914
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-10-29",
+   "close": 64659.4688
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-10-30",
+   "close": 63290.1094
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-11-02",
+   "close": 63081.8594
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-11-04",
+   "close": 62188.6289
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-11-05",
+   "close": 61077.8984
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-11-06",
+   "close": 57434.7695
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-11-09",
+   "close": 58775.5
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-11-10",
+   "close": 60459.5781
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-11-11",
+   "close": 61248.5898
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-11-12",
+   "close": 60819.3594
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-11-13",
+   "close": 61142.3516
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-11-16",
+   "close": 59662.0195
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-11-17",
+   "close": 58860.4297
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-11-18",
+   "close": 59024.2812
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-11-19",
+   "close": 59444.2109
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-11-20",
+   "close": 56436.6484
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-11-24",
+   "close": 58644.6289
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-11-25",
+   "close": 57011.6211
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-11-26",
+   "close": 57499.1602
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-11-27",
+   "close": 58711.1094
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-11-30",
+   "close": 60070.75
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-12-01",
+   "close": 60355.8516
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-12-02",
+   "close": 60632.7305
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-12-03",
+   "close": 61609.8984
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-12-04",
+   "close": 59944.7305
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-12-07",
+   "close": 59623.3594
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-12-08",
+   "close": 60012.3281
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-12-09",
+   "close": 59354.9883
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-12-10",
+   "close": 59814.0391
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-12-11",
+   "close": 57564.6094
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-12-14",
+   "close": 58683.5586
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-12-15",
+   "close": 58198.2109
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-12-16",
+   "close": 58033.1094
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-12-17",
+   "close": 59765.9609
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-12-18",
+   "close": 60482.3516
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-12-21",
+   "close": 61438.7617
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-12-22",
+   "close": 61013.6016
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-12-23",
+   "close": 60196.6289
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-12-24",
+   "close": 60615.3906
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-12-25",
+   "close": 60245.0391
+  },
+  {
+   "ticker": "^N225",
+   "date": "2026-12-28",
+   "close": 59947.2695
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-09-25",
+   "close": 14.87
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-09-28",
+   "close": 16.07
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-09-29",
+   "close": 16.04
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-09-30",
+   "close": 16.34
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-10-01",
+   "close": 16.39
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-10-02",
+   "close": 15.31
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-10-05",
+   "close": 15.52
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-10-06",
+   "close": 15.01
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-10-07",
+   "close": 15.08
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-10-08",
+   "close": 15.41
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-10-09",
+   "close": 14.84
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-10-12",
+   "close": 15.21
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-10-13",
+   "close": 15.27
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-10-14",
+   "close": 16.87
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-10-15",
+   "close": 16.46
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-10-16",
+   "close": 19.99
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-10-19",
+   "close": 18.44
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-10-20",
+   "close": 17.31
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-10-21",
+   "close": 16.68
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-10-22",
+   "close": 19.03
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-10-23",
+   "close": 19.45
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-10-26",
+   "close": 18.39
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-10-27",
+   "close": 17.52
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-10-28",
+   "close": 16.91
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-10-29",
+   "close": 17.2
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-10-30",
+   "close": 19.42
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-11-02",
+   "close": 21.15
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-11-03",
+   "close": 20.83
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-11-04",
+   "close": 16.61
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-11-05",
+   "close": 28.18
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-11-06",
+   "close": 25.64
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-11-09",
+   "close": 19.92
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-11-10",
+   "close": 19.46
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-11-11",
+   "close": 17.49
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-11-12",
+   "close": 18.7
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-11-13",
+   "close": 19.3
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-11-16",
+   "close": 22.91
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-11-17",
+   "close": 25.46
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-11-18",
+   "close": 24.56
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-11-19",
+   "close": 28.44
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-11-20",
+   "close": 35.89
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-11-23",
+   "close": 26.62
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-11-24",
+   "close": 26.36
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-11-25",
+   "close": 28.29
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-11-26",
+   "close": 26.8
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-11-27",
+   "close": 23.81
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-11-30",
+   "close": 21.96
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-12-01",
+   "close": 19.26
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-12-02",
+   "close": 18.38
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-12-03",
+   "close": 18.46
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-12-04",
+   "close": 21.67
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-12-07",
+   "close": 23.26
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-12-08",
+   "close": 21.83
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-12-09",
+   "close": 20.73
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-12-10",
+   "close": 26.23
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-12-11",
+   "close": 23.25
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-12-14",
+   "close": 24.61
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-12-15",
+   "close": 25.4
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-12-16",
+   "close": 23.77
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-12-17",
+   "close": 20.38
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-12-18",
+   "close": 17.39
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-12-21",
+   "close": 17.0
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-12-22",
+   "close": 17.35
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-12-23",
+   "close": 15.68
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-12-24",
+   "close": 14.82
+  },
+  {
+   "ticker": "^VIX",
+   "date": "2026-12-28",
+   "close": 17.14
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-09-25",
+   "close": 1.1375
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-09-28",
+   "close": 1.1378
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-09-29",
+   "close": 1.1373
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-09-30",
+   "close": 1.1341
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-10-01",
+   "close": 1.1327
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-10-02",
+   "close": 1.125
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-10-05",
+   "close": 1.1255
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-10-06",
+   "close": 1.1217
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-10-07",
+   "close": 1.1254
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-10-08",
+   "close": 1.1201
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-10-09",
+   "close": 1.1213
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-10-12",
+   "close": 1.1205
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-10-13",
+   "close": 1.116
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-10-14",
+   "close": 1.1204
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-10-15",
+   "close": 1.1195
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-10-16",
+   "close": 1.1213
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-10-19",
+   "close": 1.1225
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-10-20",
+   "close": 1.1216
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-10-21",
+   "close": 1.1227
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-10-22",
+   "close": 1.1235
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-10-23",
+   "close": 1.1221
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-10-26",
+   "close": 1.1218
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-10-27",
+   "close": 1.1174
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-10-28",
+   "close": 1.113
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-10-29",
+   "close": 1.1156
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-10-30",
+   "close": 1.1183
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-11-02",
+   "close": 1.1157
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-11-03",
+   "close": 1.1192
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-11-04",
+   "close": 1.1207
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-11-05",
+   "close": 1.1235
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-11-06",
+   "close": 1.1228
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-11-09",
+   "close": 1.1147
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-11-10",
+   "close": 1.1222
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-11-11",
+   "close": 1.1169
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-11-12",
+   "close": 1.1095
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-11-13",
+   "close": 1.105
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-11-16",
+   "close": 1.1025
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-11-17",
+   "close": 1.0998
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-11-18",
+   "close": 1.0993
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-11-19",
+   "close": 1.0972
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-11-20",
+   "close": 1.097
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-11-23",
+   "close": 1.0972
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-11-24",
+   "close": 1.0908
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-11-25",
+   "close": 1.0962
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-11-26",
+   "close": 1.097
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-11-27",
+   "close": 1.0972
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-11-30",
+   "close": 1.0933
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-12-01",
+   "close": 1.0883
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-12-02",
+   "close": 1.0858
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-12-03",
+   "close": 1.0844
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-12-04",
+   "close": 1.0813
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-12-07",
+   "close": 1.0822
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-12-08",
+   "close": 1.0871
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-12-09",
+   "close": 1.0866
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-12-10",
+   "close": 1.0892
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-12-11",
+   "close": 1.0762
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-12-14",
+   "close": 1.0785
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-12-15",
+   "close": 1.0743
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-12-16",
+   "close": 1.076
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-12-17",
+   "close": 1.0672
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-12-18",
+   "close": 1.0731
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-12-21",
+   "close": 1.0681
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-12-22",
+   "close": 1.0707
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-12-23",
+   "close": 1.0703
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-12-24",
+   "close": 1.0675
+  },
+  {
+   "ticker": "EURUSD=X",
+   "date": "2026-12-28",
+   "close": 1.0686
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-09-24",
+   "close": 4298.0
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-09-25",
+   "close": 4321.2002
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-09-28",
+   "close": 4168.3999
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-09-29",
+   "close": 4179.7002
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-09-30",
+   "close": 4186.7002
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-10-01",
+   "close": 4202.2998
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-10-02",
+   "close": 4162.2998
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-10-05",
+   "close": 4156.7998
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-10-06",
+   "close": 4187.1001
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-10-07",
+   "close": 4140.7002
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-10-08",
+   "close": 4157.0
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-10-09",
+   "close": 4216.2998
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-10-12",
+   "close": 4190.6001
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-10-13",
+   "close": 4177.2998
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-10-14",
+   "close": 4107.8999
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-10-15",
+   "close": 4170.1001
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-10-16",
+   "close": 4181.1001
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-10-19",
+   "close": 4160.1001
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-10-20",
+   "close": 4142.6001
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-10-21",
+   "close": 4150.0
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-10-22",
+   "close": 4060.3999
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-10-23",
+   "close": 4007.8999
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-10-26",
+   "close": 4038.3999
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-10-27",
+   "close": 4074.6001
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-10-28",
+   "close": 4051.6001
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-10-29",
+   "close": 4031.3999
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-10-30",
+   "close": 3898.8999
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-11-02",
+   "close": 3969.6001
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-11-03",
+   "close": 3940.3999
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-11-04",
+   "close": 4073.0
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-11-05",
+   "close": 4113.5
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-11-06",
+   "close": 4074.8999
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-11-09",
+   "close": 4114.5
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-11-10",
+   "close": 4030.2
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-11-11",
+   "close": 4000.5
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-11-12",
+   "close": 3885.3
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-11-13",
+   "close": 3886.3
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-11-16",
+   "close": 3853.0
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-11-17",
+   "close": 3864.2
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-11-18",
+   "close": 3741.8999
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-11-19",
+   "close": 3685.5
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-11-20",
+   "close": 3515.3999
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-11-23",
+   "close": 3651.3999
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-11-24",
+   "close": 3561.8999
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-11-25",
+   "close": 3535.8
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-11-27",
+   "close": 3639.6001
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-11-30",
+   "close": 3665.8
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-12-01",
+   "close": 3627.7
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-12-02",
+   "close": 3679.5
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-12-03",
+   "close": 3770.8999
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-12-04",
+   "close": 3783.3
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-12-07",
+   "close": 3784.8
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-12-08",
+   "close": 3797.1001
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-12-09",
+   "close": 3801.8
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-12-10",
+   "close": 3745.8
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-12-11",
+   "close": 3743.7
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-12-14",
+   "close": 3689.6001
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-12-15",
+   "close": 3738.1001
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-12-16",
+   "close": 3638.8
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-12-17",
+   "close": 3734.6001
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-12-18",
+   "close": 3677.8999
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-12-21",
+   "close": 3635.8999
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-12-22",
+   "close": 3607.3
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-12-23",
+   "close": 3618.6001
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-12-24",
+   "close": 3646.7
+  },
+  {
+   "ticker": "GC=F",
+   "date": "2026-12-28",
+   "close": 3611.3
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-09-24",
+   "close": 106.6
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-09-25",
+   "close": 104.32
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-09-28",
+   "close": 105.28
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-09-29",
+   "close": 102.59
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-09-30",
+   "close": 103.53
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-10-01",
+   "close": 102.31
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-10-02",
+   "close": 102.25
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-10-05",
+   "close": 100.32
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-10-06",
+   "close": 100.58
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-10-07",
+   "close": 100.2
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-10-08",
+   "close": 104.28
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-10-09",
+   "close": 104.72
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-10-12",
+   "close": 106.65
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-10-13",
+   "close": 105.69
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-10-14",
+   "close": 106.06
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-10-15",
+   "close": 105.92
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-10-16",
+   "close": 109.86
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-10-19",
+   "close": 109.55
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-10-20",
+   "close": 108.79
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-10-21",
+   "close": 108.82
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-10-22",
+   "close": 113.17
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-10-23",
+   "close": 116.72
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-10-26",
+   "close": 115.81
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-10-27",
+   "close": 113.88
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-10-28",
+   "close": 115.32
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-10-29",
+   "close": 114.88
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-10-30",
+   "close": 117.64
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-11-02",
+   "close": 104.77
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-11-03",
+   "close": 103.6
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-11-04",
+   "close": 94.62
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-11-05",
+   "close": 98.29
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-11-06",
+   "close": 98.32
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-11-09",
+   "close": 92.57
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-11-10",
+   "close": 91.49
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-11-11",
+   "close": 92.76
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-11-12",
+   "close": 95.82
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-11-13",
+   "close": 95.84
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-11-16",
+   "close": 92.44
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-11-17",
+   "close": 93.14
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-11-18",
+   "close": 91.95
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-11-19",
+   "close": 91.98
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-11-20",
+   "close": 92.57
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-11-23",
+   "close": 89.37
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-11-24",
+   "close": 91.4
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-11-25",
+   "close": 94.61
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-11-27",
+   "close": 95.44
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-11-30",
+   "close": 95.66
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-12-01",
+   "close": 94.79
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-12-02",
+   "close": 95.33
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-12-03",
+   "close": 92.94
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-12-04",
+   "close": 91.63
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-12-07",
+   "close": 89.89
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-12-08",
+   "close": 90.75
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-12-09",
+   "close": 89.7
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-12-10",
+   "close": 90.18
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-12-11",
+   "close": 84.77
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-12-14",
+   "close": 84.78
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-12-15",
+   "close": 83.17
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-12-16",
+   "close": 86.18
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-12-17",
+   "close": 89.66
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-12-18",
+   "close": 90.02
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-12-21",
+   "close": 90.61
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-12-22",
+   "close": 93.9
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-12-23",
+   "close": 90.65
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-12-24",
+   "close": 90.8
+  },
+  {
+   "ticker": "BZ=F",
+   "date": "2026-12-28",
+   "close": 88.72
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-09-23",
+   "close": 5.114
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-09-24",
+   "close": 5.162
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-09-25",
+   "close": 5.184
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-09-28",
+   "close": 5.24
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-09-29",
+   "close": 5.255
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-09-30",
+   "close": 5.293
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-10-01",
+   "close": 5.237
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-10-02",
+   "close": 5.277
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-10-05",
+   "close": 5.311
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-10-06",
+   "close": 5.269
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-10-07",
+   "close": 5.277
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-10-08",
+   "close": 5.231
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-10-09",
+   "close": 5.244
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-10-12",
+   "close": 5.24
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-10-13",
+   "close": 5.217
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-10-14",
+   "close": 5.19
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-10-15",
+   "close": 5.089
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-10-16",
+   "close": 5.098
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-10-19",
+   "close": 5.136
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-10-20",
+   "close": 5.117
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-10-21",
+   "close": 5.146
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-10-22",
+   "close": 4.953
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-10-23",
+   "close": 4.988
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-10-26",
+   "close": 4.986
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-10-27",
+   "close": 4.993
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-10-28",
+   "close": 5.045
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-10-29",
+   "close": 4.989
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-10-30",
+   "close": 4.929
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-11-02",
+   "close": 4.894
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-11-03",
+   "close": 4.952
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-11-04",
+   "close": 4.894
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-11-05",
+   "close": 4.837
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-11-06",
+   "close": 4.859
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-11-09",
+   "close": 4.864
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-11-10",
+   "close": 4.983
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-11-11",
+   "close": 4.998
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-11-12",
+   "close": 5.103
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-11-13",
+   "close": 5.154
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-11-16",
+   "close": 5.121
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-11-17",
+   "close": 5.103
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-11-18",
+   "close": 5.066
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-11-19",
+   "close": 5.052
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-11-20",
+   "close": 4.912
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-11-23",
+   "close": 4.918
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-11-24",
+   "close": 4.904
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-11-25",
+   "close": 4.848
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-11-27",
+   "close": 4.936
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-11-30",
+   "close": 4.923
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-12-01",
+   "close": 5.054
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-12-02",
+   "close": 5.076
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-12-03",
+   "close": 5.076
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-12-04",
+   "close": 5.022
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-12-07",
+   "close": 5.004
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-12-08",
+   "close": 5.004
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-12-09",
+   "close": 4.937
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-12-10",
+   "close": 4.929
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-12-11",
+   "close": 4.883
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-12-14",
+   "close": 4.859
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-12-15",
+   "close": 4.839
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-12-16",
+   "close": 4.895
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-12-17",
+   "close": 4.971
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-12-18",
+   "close": 4.979
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-12-21",
+   "close": 5.01
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-12-22",
+   "close": 5.011
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-12-23",
+   "close": 5.028
+  },
+  {
+   "ticker": "^TNX",
+   "date": "2026-12-24",
+   "close": 5.028
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-10-24",
+   "close": 80790.8359
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-10-25",
+   "close": 80024.0078
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-10-26",
+   "close": 80006.6562
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-10-27",
+   "close": 80805.0781
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-10-28",
+   "close": 81267.5859
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-10-29",
+   "close": 77775.1094
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-10-30",
+   "close": 77198.2109
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-10-31",
+   "close": 77434.75
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-01",
+   "close": 78248.4531
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-02",
+   "close": 76677.2969
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-03",
+   "close": 77345.0469
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-04",
+   "close": 80405.2891
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-05",
+   "close": 75942.125
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-06",
+   "close": 75746.9297
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-07",
+   "close": 75747.5781
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-08",
+   "close": 74584.6484
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-09",
+   "close": 75223.1484
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-10",
+   "close": 73720.1172
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-11",
+   "close": 73964.4688
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-12",
+   "close": 71342.9688
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-13",
+   "close": 68249.2734
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-14",
+   "close": 64128.0508
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-15",
+   "close": 65305.0625
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-16",
+   "close": 64855.8438
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-17",
+   "close": 64893.9453
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-18",
+   "close": 62987.2656
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-19",
+   "close": 61901.8203
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-20",
+   "close": 58798.9805
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-21",
+   "close": 60094.0898
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-22",
+   "close": 61161.9102
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-23",
+   "close": 61210.9844
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-24",
+   "close": 59747.7656
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-25",
+   "close": 60378.1992
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-26",
+   "close": 60494.7109
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-27",
+   "close": 59866.3711
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-28",
+   "close": 59321.4219
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-29",
+   "close": 59959.4844
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-11-30",
+   "close": 59535.6602
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-01",
+   "close": 59621.582
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-02",
+   "close": 58867.9922
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-03",
+   "close": 52760.8906
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-04",
+   "close": 45358.2891
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-05",
+   "close": 43018.3359
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-06",
+   "close": 46408.9492
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-07",
+   "close": 47403.4336
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-08",
+   "close": 47297.5195
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-09",
+   "close": 50420.1289
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-10",
+   "close": 46876.6289
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-11",
+   "close": 46930.4453
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-12",
+   "close": 47602.0625
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-13",
+   "close": 47585.7734
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-14",
+   "close": 45696.6406
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-15",
+   "close": 44234.3945
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-16",
+   "close": 43988.5391
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-17",
+   "close": 44772.5352
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-18",
+   "close": 45702.8281
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-19",
+   "close": 47046.8398
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-20",
+   "close": 46406.3281
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-21",
+   "close": 44984.3203
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-22",
+   "close": 47983.5195
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-23",
+   "close": 46998.7852
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-24",
+   "close": 49187.4961
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-25",
+   "close": 49856.1289
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-26",
+   "close": 49297.6445
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-27",
+   "close": 49236.9883
+  },
+  {
+   "ticker": "BTC-USD",
+   "date": "2026-12-28",
+   "close": 48156.3516
+  }
+ ],
+ "meta": [
+  {
+   "label": "Fonte",
+   "value": "Yahoo Finance (yfinance), prezzi di chiusura rettificati"
+  },
+  {
+   "label": "Generato",
+   "value": "2026-12-28T10:59Z"
+  },
+  {
+   "label": "market_report.py",
+   "value": "\"\"\"\nDati per il report del mattino (indici, settori, titoli, termometro, sistema).\n\nGira su GitHub Actions (workflow \"Report mercati\") perche' Yahoo Finance e'\nraggiungibile solo da li'. Scrive in docs/report/ un file JSON per sezione,\nnel formato {\"rows\": [...], \"meta\": [...]}, che poi viene caricato nella\npagina del report. Nessun importo personale: solo prezzi e variazioni.\n\"\"\"\n\nimport json\nimport math\nimport os\nfrom datetime import datetime, timezone\n\nimport pandas as pd\n\nfrom common import BASE_DIR as ROOT, download_history, load_config, load_json\nfrom indicators import sma\nfrom pac import market_state\n\nOUT_DIR = os.path.join(ROOT, \"docs\", \"report\")\n\n# (ticker Yahoo, nome, gruppo)\nTILES = [\n    (\"FTSEMIB.MI\", \"FTSE MIB\", \"Europa\"),\n    (\"^STOXX50E\", \"Euro Stoxx 50\", \"Europa\"),\n    (\"^GDAXI\", \"DAX\", \"Europa\"),\n    (\"^GSPC\", \"S&P 500\", \"USA\"),\n    (\"^IXIC\", \"Nasdaq\", \"USA\"),\n    (\"^N225\", \"Nikkei 225\", \"Asia\"),\n    (\"^VIX\", \"VIX (paura)\", \"Rischio\"),\n    (\"EURUSD=X\", \"EUR/USD\", \"Valute e materie prime\"),\n    (\"GC=F\", \"Oro\", \"Valute e materie prime\"),\n    (\"BZ=F\", \"Petrolio Brent\", \"Valute e materie prime\"),\n    (\"^TNX\", \"Rendimento USA 10 anni\", \"Tassi\"),\n    (\"BTC-USD\", \"Bitcoin\", \"Cripto\"),\n]\n\nSECTORS = [\n    (\"XLK\", \"Tecnologia\"), (\"XLC\", \"Comunicazione\"), (\"XLY\", \"Consumi discrezionali\"),\n    (\"XLF\", \"Finanza\"), (\"XLV\", \"Salute\"), (\"XLI\", \"Industria\"), (\"XLE\", \"Energia\"),\n    (\"XLB\", \"Materiali\"), (\"XLP\", \"Beni di prima necessita'\"), (\"XLU\", \"Utility\"),\n    (\"XLRE\", \"Immobiliare\"),\n]\n\nHISTORY_SESSIONS = 66  # circa 3 mesi per i mini grafici\n\n\ndef pct(a, b):\n    if a is None or b is None or not b or any(math.isnan(x) for x in (a, b)):\n        return None\n    return round((a / b - 1) * 100, 2)\n\n\ndef changes(close: pd.Series) -> dict:\n    close = close.dropna()\n    last = float(close.iloc[-1])\n    prev = float(close.iloc[-2]) if len(close) > 1 else None\n    m1 = float(close.iloc[-22]) if len(close) > 22 else None\n    year_start = close[close.index.year < close.index[-1].year]\n    ytd_base = float(year_start.iloc[-1]) if len(year_start) else None\n    return {\n        \"date\": close.index[-1].date().isoformat(),\n        \"last\": round(last, 4),\n        \"chg_pct\": pct(last, prev),\n        \"chg_1m_pct\": pct(last, m1),\n        \"ytd_pct\": pct(last, ytd_base),\n    }\n\n\ndef meta(source: str, generated: str) -> list:\n    with open(os.path.abspath(__file__), encoding=\"utf-8\") as f:\n        code = f.read()\n    return [\n        {\"label\": \"Fonte\", \"value\": source},\n        {\"label\": \"Generato\", \"value\": generated},\n        {\"label\": \"market_report.py\", \"value\": code, \"type\": \"code\", \"lang\": \"python\"},\n    ]\n\n\ndef write(name: str, rows: list, source: str, generated: str):\n    os.makedirs(OUT_DIR, exist_ok=True)\n    path = os.path.join(OUT_DIR, f\"{name}.json\")\n    with open(path, \"w\", encoding=\"utf-8\") as f:\n        json.dump({\"rows\": rows, \"meta\": meta(source, generated)}, f, ensure_ascii=False, indent=1, allow_nan=False)\n    print(\"Scritto\", path, len(rows), \"righe\")\n\n\ndef main():\n    generated = datetime.now(timezone.utc).strftime(\"%Y-%m-%dT%H:%MZ\")\n    config = load_config()\n    universe = load_json(os.path.join(ROOT, \"universe.json\"), {\"stocks\": []})[\"stocks\"]\n    pac_cfg = config.get(\"pac\", {})\n    ref = pac_cfg.get(\"reference_ticker\", \"CW8.PA\")\n\n    tickers = sorted({t for t, _, _ in TILES} | {t for t, _ in SECTORS} | {s[\"ticker\"] for s in universe} | {ref})\n    data = download_history(tickers, \"2y\")\n    yahoo = \"Yahoo Finance (yfinance), prezzi di chiusura rettificati\"\n\n    # --- indici e mercati\n    tiles, history = [], []\n    for order, (t, name, group) in enumerate(TILES):\n        if t not in data:\n            continue\n        close = data[t][\"Close\"].dropna()\n        tiles.append({\"order\": order, \"ticker\": t, \"name\": name, \"group\": group, **changes(close)})\n        for d, v in close.iloc[-HISTORY_SESSIONS:].items():\n            history.append({\"ticker\": t, \"date\": d.date().isoformat(), \"close\": round(float(v), 4)})\n    write(\"mercati\", tiles, yahoo, generated)\n    write(\"storico\", history, yahoo, generated)\n\n    # --- settori USA (ETF Select Sector SPDR)\n    sectors = []\n    for t, name in SECTORS:\n        if t in data:\n            c = changes(data[t][\"Close\"])\n            sectors.append({\"ticker\": t, \"sector\": name, \"chg_pct\": c[\"chg_pct\"], \"chg_1m_pct\": c[\"chg_1m_pct\"], \"date\": c[\"date\"]})\n    write(\"settori\", sectors, yahoo + \"; settori USA tramite gli ETF Select Sector SPDR\", generated)\n\n    # --- titoli dell'universo\n    stocks, above = [], []\n    for s in universe:\n        t = s[\"ticker\"]\n        if t not in data:\n            continue\n        close = data[t][\"Close\"].dropna()\n        trend = sma(close, 200)\n        is_above = bool(close.iloc[-1] > trend.iloc[-1]) if pd.notna(trend.iloc[-1]) else None\n        if is_above is not None:\n            above.append(is_above)\n        c = changes(close)\n        stocks.append({\"ticker\": t, \"name\": s[\"name\"], \"market\": s.get(\"market\", \"\"), \"last\": c[\"last\"],\n                       \"chg_pct\": c[\"chg_pct\"], \"chg_1m_pct\": c[\"chg_1m_pct\"], \"above_sma200\": is_above, \"date\": c[\"date\"]})\n    write(\"titoli\", stocks, yahoo + \"; universo di universe.json\", generated)\n\n    # --- termometro\n    thermo = {\"date\": None}\n    if \"^VIX\" in data:\n        v = changes(data[\"^VIX\"][\"Close\"])\n        thermo.update({\"vix\": round(v[\"last\"], 2), \"vix_chg_pct\": v[\"chg_pct\"], \"date\": v[\"date\"]})\n    thermo[\"breadth_pct\"] = round(sum(above) / len(above) * 100, 1) if above else None\n    thermo[\"breadth_count\"] = f\"{sum(above)} su {len(above)}\"\n    if ref in data:\n        st = market_state(data[ref][\"Close\"].dropna(), pac_cfg)\n        thermo.update({\"world_drawdown_pct\": st[\"drawdown_pct\"], \"world_above_sma_pct\": st[\"above_sma_pct\"],\n                       \"pac_multiplier\": st[\"multiplier\"]})\n    write(\"termometro\", [thermo], yahoo + f\"; VIX, quota dei titoli dell'universo sopra la media a 200 giorni, {ref} per il PAC\", generated)\n\n    # --- il nostro sistema (operazioni simulate e segnali)\n    state = load_json(os.path.join(ROOT, \"docs\", \"state.json\"), {})\n    log = load_json(os.path.join(ROOT, \"docs\", \"swing_log.json\"), {\"trades\": []})\n    system = []\n    for sct in state.get(\"setups_today\", []) or []:\n        if sct.get(\"eligible\"):\n            system.append({\"kind\": \"Nuovo segnale\", \"name\": sct.get(\"name\"), \"ticker\": sct.get(\"ticker\"),\n                           \"setup\": sct.get(\"setup\"), \"status\": \"segnale\", \"return_pct\": None, \"days\": None,\n                           \"entry\": sct.get(\"entry\"), \"stop\": sct.get(\"stop\"), \"target\": sct.get(\"target\")})\n    trades = sorted(log.get(\"trades\", []), key=lambda x: x.get(\"signal_date\", \"\"), reverse=True)\n    for tr in trades[:8]:\n        if tr.get(\"status\") not in (\"open\", \"pending\", \"closed\"):\n            continue\n        system.append({\"kind\": \"Operazione simulata\", \"name\": tr.get(\"name\"), \"ticker\": tr.get(\"ticker\"),\n                       \"setup\": tr.get(\"setup\"), \"status\": {\"open\": \"aperta\", \"pending\": \"in attesa\", \"closed\": \"chiusa\"}[tr[\"status\"]],\n                       \"return_pct\": tr.get(\"return_pct\"), \"days\": tr.get(\"days\"), \"entry\": tr.get(\"entry\"),\n                       \"stop\": tr.get(\"stop\"), \"target\": tr.get(\"target\"), \"exit_reason\": tr.get(\"exit_reason\"),\n                       \"exit_date\": tr.get(\"exit_date\")})\n    write(\"sistema\", system, \"Stato del sistema (docs/state.json, docs/swing_log.json): operazioni simulate, nessun importo\", generated)\n\n\nif __name__ == \"__main__\":\n    main()\n",
+   "type": "code",
+   "lang": "python"
+  }
+ ]
+}
