@@ -39,7 +39,7 @@ TILES = [
 SECTORS = [
     ("XLK", "Tecnologia"), ("XLC", "Comunicazione"), ("XLY", "Consumi discrezionali"),
     ("XLF", "Finanza"), ("XLV", "Salute"), ("XLI", "Industria"), ("XLE", "Energia"),
-    ("XLB", "Materiali"), ("XLP", "Beni di prima necessita'"), ("XLU", "Utility"),
+    ("XLB", "Materiali"), ("XLP", "Beni di prima necessità"), ("XLU", "Utility"),
     ("XLRE", "Immobiliare"),
 ]
 
