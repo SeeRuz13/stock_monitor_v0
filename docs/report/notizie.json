@@ -1,0 +1,68 @@
+{
+ "rows": [
+  {
+   "ordine": 1,
+   "tema": "Wall Street",
+   "impatto": "negativo",
+   "titolo": "Wall Street chiude un filo sotto",
+   "perche": "Ieri S&P 500 −0,2% e Nasdaq −0,4%: hanno pesato i big della tecnologia come Apple, Alphabet e Meta. Niente di drammatico, ma è il primo passo indietro dopo una bella serie.",
+   "fonte": "IC Markets, dati Yahoo Finance",
+   "url": "https://www.icmarkets.com.au/blog/u-s-stock-futures-hold-steady-as-markets-enter-final-week-of-2026-29th-december-2026-ic-markets/"
+  },
+  {
+   "ordine": 2,
+   "tema": "Chip",
+   "impatto": "negativo",
+   "titolo": "La stretta sui chip verso la Cina diventa legge",
+   "perche": "Trump ha detto che la lascerà passare anche senza firmarla. Per chi produce chip vuol dire vendere meno in Cina: ieri Micron ha perso quasi il 2%.",
+   "fonte": "IC Markets, TipRanks",
+   "url": "https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins"
+  },
+  {
+   "ordine": 3,
+   "tema": "Europa",
+   "impatto": "positivo",
+   "titolo": "L'Europa invece ha chiuso bene",
+   "perche": "Ieri Euro Stoxx 50 +0,8%, Francoforte +0,6% e Milano +0,4%. Tra i migliori Rheinmetall (+3%), la difesa continua a tirare.",
+   "fonte": "dati Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/"
+  },
+  {
+   "ordine": 4,
+   "tema": "Asia",
+   "impatto": "positivo",
+   "titolo": "Stanotte l'Asia è salita",
+   "perche": "Tokyo +1,3% e Hong Kong in rialzo di circa l'1% nelle prime ore: per l'apertura europea è un segnale tranquillo.",
+   "fonte": "IC Markets, dati Yahoo Finance",
+   "url": "https://www.icmarkets.com.au/blog/u-s-stock-futures-hold-steady-as-markets-enter-final-week-of-2026-29th-december-2026-ic-markets/"
+  },
+  {
+   "ordine": 5,
+   "tema": "Petrolio e oro",
+   "impatto": "neutro",
+   "titolo": "Cuba spaventa poco: il petrolio scende",
+   "perche": "Dopo l'attacco USA a Cuba il petrolio era salito subito, poi è tornato giù: stamattina il Brent perde circa l'1,6%. L'oro ieri è sceso dell'1% abbondante e oggi recupera un po'.",
+   "fonte": "IC Markets, dati Yahoo Finance",
+   "url": "https://www.icmarkets.com.au/blog/u-s-stock-futures-hold-steady-as-markets-enter-final-week-of-2026-29th-december-2026-ic-markets/"
+  },
+  {
+   "ordine": 6,
+   "tema": "Fed",
+   "impatto": "neutro",
+   "titolo": "Domani sera i verbali della Fed",
+   "perche": "Ci diranno quanti membri vogliono alzare ancora i tassi. Se sono tanti, la tecnologia potrebbe soffrire un po'.",
+   "fonte": "Trading Economics",
+   "url": "https://tradingeconomics.com/articles/12242026175241.htm"
+  }
+ ],
+ "meta": [
+  {
+   "label": "Fonti",
+   "value": "IC Markets, TipRanks, Trading Economics, dati Yahoo Finance"
+  },
+  {
+   "label": "Preparato",
+   "value": "2026-12-29T06:50Z da Claude con ricerche web"
+  }
+ ]
+}

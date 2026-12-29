@@ -1,0 +1,56 @@
+{
+ "rows": [
+  {
+   "ordine": 1,
+   "data": "2026-12-30",
+   "quando": "Mer 30",
+   "evento": "Ultima seduta dell'anno a Milano",
+   "perche": "Poi Piazza Affari chiude per le feste"
+  },
+  {
+   "ordine": 2,
+   "data": "2026-12-30",
+   "quando": "Mer 30, 20:00",
+   "evento": "Verbali della Fed (riunione dell'8-9 dicembre)",
+   "perche": "Per capire se arrivano altri rialzi dei tassi"
+  },
+  {
+   "ordine": 3,
+   "data": "2026-12-31",
+   "quando": "Gio 31",
+   "evento": "Dati sull'industria cinese (PMI di dicembre)",
+   "perche": "Contano per materie prime e lusso"
+  },
+  {
+   "ordine": 4,
+   "data": "2026-12-31",
+   "quando": "Gio 31",
+   "evento": "Milano, Francoforte e Tokyo chiuse, Wall Street aperta",
+   "perche": "Mercato quasi vuoto, possibili movimenti strani"
+  },
+  {
+   "ordine": 5,
+   "data": "2027-01-01",
+   "quando": "Ven 1",
+   "evento": "Capodanno: borse chiuse ovunque",
+   "perche": "Buon anno! 🎉"
+  },
+  {
+   "ordine": 6,
+   "data": "2027-01-04",
+   "quando": "Lun 4",
+   "evento": "Milano riapre",
+   "perche": "Prima seduta del 2027 in Italia (Wall Street riparte venerdì 2)"
+  }
+ ],
+ "meta": [
+  {
+   "label": "Fonti",
+   "value": "Trading Economics, Newsquawk, Federal Reserve, Ora Finanza"
+  },
+  {
+   "label": "Preparato",
+   "value": "2026-12-29T06:50Z da Claude con ricerche web"
+  }
+ ]
+}

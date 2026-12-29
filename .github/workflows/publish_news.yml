@@ -1,0 +1,48 @@
+name: Pubblica notizie
+
+# Il compito programmato del mattino passa qui notizie e agenda (JSON
+# {"rows": [...], "meta": [...]}) per la pagina pubblica docs/mercati/.
+on:
+  workflow_dispatch:
+    inputs:
+      notizie:
+        description: "JSON di docs/report/notizie.json"
+        required: true
+      agenda:
+        description: "JSON di docs/report/agenda.json"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: state-writers
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Scrivi i file
+        env:
+          NOTIZIE: ${{ inputs.notizie }}
+          AGENDA: ${{ inputs.agenda }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          for name in ("notizie", "agenda"):
+              doc = json.loads(os.environ[name.upper()])
+              assert isinstance(doc.get("rows"), list), name + ": manca rows"
+              with open(f"docs/report/{name}.json", "w", encoding="utf-8") as f:
+                  json.dump(doc, f, ensure_ascii=False, indent=1)
+          PY
+
+      - name: Commit
+        run: |
+          git config user.name "stock-monitor-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/report/notizie.json docs/report/agenda.json
+          git diff --cached --quiet || git commit -m "Aggiorna notizie del report"
+          git pull --rebase && git push
