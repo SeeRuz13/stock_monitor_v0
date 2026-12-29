@@ -43,6 +43,9 @@ SECTORS = [
     ("XLRE", "Immobiliare"),
 ]
 
+# indice di riferimento per capire qual e' l'ultima seduta di ogni mercato
+MARKET_INDEX = {"IT": "FTSEMIB.MI", "EU": "^STOXX50E", "US": "^GSPC"}
+
 HISTORY_SESSIONS = 66  # circa 3 mesi per i mini grafici
 
 
@@ -106,6 +109,9 @@ def main():
         by_market.setdefault(s.get("market", ""), []).append(s["ticker"])
     for market, group in by_market.items():
         dates = [last_date(data[t]) for t in group if t in data]
+        index = MARKET_INDEX.get(market)
+        if index in data:
+            dates.append(last_date(data[index]))
         if not dates:
             continue
         target = max(dates)
