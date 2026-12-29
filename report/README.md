@@ -14,3 +14,11 @@ nell'artifact). Campi attesi:
 
 - notizie: `ordine, tema, impatto (positivo|negativo|neutro), titolo, perche, fonte, url`
 - agenda: `ordine, data (AAAA-MM-GG), quando, evento, perche`
+
+## Versione pubblica
+
+`docs/mercati/index.html` (GitHub Pages, `.../stock_monitor_v0/mercati/`) e' la
+stessa pagina, leggibile senza account: la genera `python report/build_public.py`
+da `report/index.html` e legge i JSON di `docs/report/`. Notizie e agenda
+arrivano ogni mattina dal workflow **Pubblica notizie** (input `notizie` e
+`agenda`), avviato dal compito programmato.

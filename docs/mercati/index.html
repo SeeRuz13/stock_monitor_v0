@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mercati del mattino</title>
+<style>
+:root {
+  --color-fg: #1f1e1c; --color-fg-muted: #6b6862; --color-bg: #ffffff; --color-panel: #f6f4ef;
+  --color-border-line: #e3dfd6; --color-ok: #2e7d4f; --color-warn: #c98a00; --color-bad: #c0392b;
+  --cds-chart-grid: #ece9e2; --cds-chart-muted: #a9a59c; --cds-chart-axis: #b7b2a8; --cds-chart-reference: #c9c4ba;
+  --cds-text-secondary: #6b6862; --cds-surface-popover: #ffffff; --cds-border: #d6d1c6;
+  --cds-shadow-popover: 0 4px 16px rgba(0,0,0,.12); --cds-radius: 8px;
+  --cds-pad-xs: 3px; --cds-pad-sm: 6px; --cds-pad-md: 10px; --cds-pad-lg: 16px; --cds-pad-xl: 24px;
+  --cds-gap-xs: 4px; --cds-gap-sm: 8px; --cds-gap-md: 12px; --cds-gap-lg: 20px; --cds-gap-xl: 28px;
+  --cds-font-size-caption: 12px; --cds-font-size-body: 15px; --cds-font-size-heading: 18px; --cds-font-size-title: 26px;
+  --cds-font-weight-medium: 600; --cds-dur-slow: .4s; --cds-ease-out: cubic-bezier(.2,.8,.2,1);
+  --font-anthropic-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-anthropic-serif: Georgia, serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-fg: #ecebe8; --color-fg-muted: #a5a29b; --color-bg: #1b1a18; --color-panel: #262522;
+    --color-border-line: #3a3833; --color-ok: #4cb27a; --color-warn: #e0a83a; --color-bad: #e06a5c;
+    --cds-chart-grid: #34322e; --cds-chart-muted: #77736b; --cds-chart-axis: #5d5a53; --cds-chart-reference: #55524b;
+    --cds-text-secondary: #a5a29b; --cds-surface-popover: #2c2b28; --cds-border: #45433d;
+  }
+}
+html, body { margin: 0; background: var(--color-bg); color: var(--color-fg); }
+#dash-root { max-width: 1100px; margin: 0 auto; padding: 16px; }
+.dash-skeleton { color: transparent !important; }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script>
+// Sostituto minimo di `dash` (quello vero lo fornisce Claude nell'artifact).
+(function () {
+  const ids = ["mercati", "storico", "settori", "titoli", "termometro", "sistema", "notizie", "agenda"];
+  const store = {};
+  const draws = {};
+  ids.forEach((id) => (store[id] = { status: "loading", data: [] }));
+  const run = (name) => document.querySelectorAll('[data-draw="' + name + '"]').forEach((el) => {
+    try { draws[name](el); } catch (e) { console.error("draw " + name, e); }
+  });
+  const runAll = () => Object.keys(draws).forEach(run);
+  window.dash = {
+    colors: ["#4e79a7", "#f28e2b", "#59a14f", "#e15759"],
+    data: (id) => store[id] || { status: "missing", data: [] },
+    onData: (fn) => fn(),
+    draw: (name, fn) => { if (fn) draws[name] = fn; else run(name); },
+    params: () => ({}), setParams() {}, resetParams() {}, setLink() {}, refresh() {},
+  };
+  const v = Date.now();
+  Promise.all(ids.map((id) =>
+    fetch("../report/" + id + ".json?v=" + v).then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+      .then((j) => { store[id] = { status: "ok", data: j.rows || [] }; })
+      .catch(() => { store[id] = { status: "error", data: [] }; })
+  )).then(() => (document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", runAll) : runAll()));
+  let w = window.innerWidth;
+  window.addEventListener("resize", () => { if (Math.abs(window.innerWidth - w) > 40) { w = window.innerWidth; runAll(); } });
+})();
+</script>
+</head>
+<body>
+<div id="dash-root">
+<style>
+.mr { font-family: var(--font-anthropic-sans); color: var(--color-fg); display: grid; gap: var(--cds-gap-xl); }
+.mr-hero { background: color-mix(in srgb, var(--color-warn) 12%, var(--color-panel)); border: 1px solid var(--color-border-line); border-radius: calc(var(--cds-radius) * 2); padding: var(--cds-pad-lg) var(--cds-pad-xl, 24px); }
+.mr-hello { font-size: var(--cds-font-size-title); font-weight: var(--cds-font-weight-medium); line-height: 1.2; }
+.mr-box { background: var(--color-panel); border: 1px solid var(--color-border-line); border-top: 4px solid var(--mr-accent, var(--color-border-line)); border-radius: calc(var(--cds-radius) * 2); padding: var(--cds-pad-lg); }
+.mr-c1 { --mr-accent: #4e79a7; } .mr-c2 { --mr-accent: #e8a33d; } .mr-c3 { --mr-accent: #59a14f; } .mr-c4 { --mr-accent: #76b7b2; }
+.mr-c5 { --mr-accent: #e15759; } .mr-c6 { --mr-accent: #b07aa1; } .mr-c7 { --mr-accent: #9c755f; }
+.mr-ico { display: inline-grid; place-items: center; width: 1.8em; height: 1.8em; border-radius: 50%; background: color-mix(in srgb, var(--mr-accent) 18%, var(--color-bg)); margin-right: 4px; font-size: 0.9em; }
+.mr h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); display: flex; align-items: center; }
+.mr-note { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 0 0 var(--cds-gap-sm); }
+.mr-take { font-size: var(--cds-font-size-body); margin: var(--cds-gap-sm) 0 var(--cds-gap-xs); line-height: 1.55; }
+.mr-take b, .mr-num { font-variant-numeric: tabular-nums; }
+.mr-up { color: var(--color-ok); } .mr-down { color: var(--color-bad); } .mr-flat { color: var(--color-fg-muted); }
+.mr-card { background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); position: relative; }
+.mr-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--cds-gap-sm); min-height: 120px; }
+.mr-tile { border-radius: calc(var(--cds-radius) * 1.5); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md); position: relative; display: grid; gap: 2px; }
+.mr-tile .mr-group { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.mr-tile .mr-name { font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-body); }
+.mr-tile .mr-last { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+.mr-tile .mr-chg { font-variant-numeric: tabular-nums; font-weight: var(--cds-font-weight-medium); }
+.mr-tile .mr-sub { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+.mr-spark { width: 100%; height: 36px; display: block; margin-top: var(--cds-gap-xs); touch-action: pan-y; }
+.mr-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-xs) var(--cds-pad-sm); font-size: var(--cds-font-size-caption); white-space: nowrap; z-index: 5; font-variant-numeric: tabular-nums; }
+.mr-thermo { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--cds-gap-sm); }
+.mr-label { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.mr-big { font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; }
+.mr-gauge { min-height: 110px; }
+.mr-bar { height: 10px; border-radius: 5px; background: var(--cds-chart-grid); overflow: hidden; margin: var(--cds-gap-xs) 0; }
+.mr-bar > span { display: block; height: 100%; background: var(--color-ok); }
+.mr-seg { display: inline-flex; border: 1px solid var(--color-border-line); border-radius: 999px; background: var(--color-bg); overflow: hidden; margin-bottom: var(--cds-gap-sm); }
+.mr-seg button { font: inherit; font-size: var(--cds-font-size-caption); background: transparent; color: var(--color-fg-muted); border: 0; padding: var(--cds-pad-xs) var(--cds-pad-md); cursor: pointer; }
+.mr-seg button[aria-pressed="true"] { background: color-mix(in srgb, var(--mr-accent, var(--color-fg)) 22%, var(--color-bg)); color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+.mr-seg button:focus-visible, .mr-cell:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 1px; }
+.mr-heat { display: grid; gap: var(--cds-gap-md); min-height: 200px; }
+.mr-heat-group h3 { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+.mr-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(70px, 1fr)); gap: 3px; }
+.mr-cell { border: 0; border-radius: 8px; padding: 6px 4px; min-height: 46px; color: var(--color-fg); font: inherit; font-size: var(--cds-font-size-caption); text-align: center; cursor: pointer; display: grid; align-content: center; gap: 1px; }
+.mr-cell .mr-cn { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mr-cell .mr-cv { font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+.mr-cell[aria-pressed="true"] { outline: 2px solid var(--color-fg); }
+.mr-detail { min-height: 44px; font-size: var(--cds-font-size-body); }
+.mr-detail .mr-num { font-weight: var(--cds-font-weight-medium); }
+.mr-sectors { min-height: 300px; position: relative; }
+.mr-sectors text { font-size: var(--cds-font-size-caption); fill: var(--cds-text-secondary); }
+.mr-sectors text.mr-val { fill: var(--color-fg); font-variant-numeric: tabular-nums; }
+.mr-news { display: grid; gap: var(--cds-gap-sm); min-height: 120px; }
+.mr-news-item { border-radius: calc(var(--cds-radius) * 1.5); display: grid; grid-template-columns: 6px 1fr; gap: var(--cds-gap-md); }
+.mr-news-item .mr-stripe { border-radius: 3px; background: var(--cds-chart-muted); }
+.mr-news-item.positivo .mr-stripe { background: var(--color-ok); }
+.mr-news-item.negativo .mr-stripe { background: var(--color-bad); }
+.mr-news-tag { display: inline-block; font-size: var(--cds-font-size-caption); color: var(--color-fg); background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: 999px; padding: 1px 8px; }
+.mr-news-title { font-weight: var(--cds-font-weight-medium); margin: 2px 0; }
+.mr-news-why { margin: 0; line-height: 1.45; }
+.mr-news-src { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: 4px; }
+.mr-news-src a { color: inherit; }
+.mr-agenda { display: grid; gap: 0; min-height: 80px; }
+.mr-agenda { gap: var(--cds-gap-sm); }
+.mr-ag-row { display: grid; grid-template-columns: minmax(90px, 120px) 1fr; gap: var(--cds-gap-md); padding: var(--cds-pad-sm) var(--cds-pad-md); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: calc(var(--cds-radius) * 1.5); }
+.mr-ag-when { color: var(--mr-accent); }
+.mr-ag-when { font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+.mr-ag-why { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.mr-sys { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: var(--cds-gap-sm); min-height: 80px; }
+.mr-sys .mr-card { border-radius: calc(var(--cds-radius) * 1.5); }
+.mr-sys .mr-prog { position: relative; height: 8px; border-radius: 4px; background: var(--cds-chart-grid); margin: var(--cds-gap-sm) 0 2px; }
+.mr-sys .mr-prog i { position: absolute; top: -3px; width: 3px; height: 14px; border-radius: 2px; background: var(--color-fg); }
+.mr-sys .mr-prog-l { display: flex; justify-content: space-between; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+.mr-empty { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+details.mr-foot { padding: 0 var(--cds-pad-sm); }
+details.mr-foot summary { cursor: pointer; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+details.mr-foot p { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+@media (prefers-reduced-motion: no-preference) { .mr-bar > span { transition: width var(--cds-dur-slow) var(--cds-ease-out); } }
+</style>
+
+<div class="mr" lang="it" data-read>
+  <header id="intestazione" class="mr-hero">
+    <div class="mr-hello">☀️ Buongiorno! Ecco com'è messa la borsa</div>
+    <p class="mr-take" data-draw="sintesi">—</p>
+    <p class="mr-note">Prezzi aggiornati a <span data-draw="aggiornato">—</span></p>
+  </header>
+
+  <section id="mercati" class="mr-box mr-c1">
+    <h2><span class="mr-ico" aria-hidden="true">📈</span> Com'è andata</h2>
+    <p class="mr-note">L'ultima seduta di ogni mercato. Il mini grafico copre gli ultimi 3 mesi: toccalo per leggere i valori.</p>
+    <div class="mr-tiles" data-draw="tiles" data-source="mercati storico"></div>
+  </section>
+
+  <section id="termometro" class="mr-box mr-c2">
+    <h2><span class="mr-ico" aria-hidden="true">🌡️</span> Quanta paura c'è?</h2>
+    <div class="mr-thermo">
+      <div class="mr-card" id="card-vix" data-embeddable>
+        <div class="mr-label">Indice della paura (VIX)</div>
+        <div class="mr-gauge" data-draw="vix">—</div>
+        <p class="mr-note">Sotto 20 tutto tranquillo, tra 20 e 30 un po' di nervosismo, sopra 30 panico.</p>
+      </div>
+      <div class="mr-card" id="card-trend" data-embeddable>
+        <div class="mr-label">Titoli che stanno salendo nel lungo periodo</div>
+        <div data-draw="breadth">—</div>
+        <p class="mr-note">Quanti degli 80 titoli che seguiamo sono sopra la loro media a 200 giorni.</p>
+      </div>
+      <div class="mr-card" id="card-world" data-embeddable>
+        <div class="mr-label">Borse mondiali (MSCI World) dal massimo</div>
+        <div data-draw="world">—</div>
+        <p class="mr-note">Il PAC compra di più se scende sotto −5% (×1,25), −10% (×1,5) e −20% (×2).</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="mappa" class="mr-box mr-c3">
+    <h2><span class="mr-ico" aria-hidden="true">🗺️</span> Chi sale e chi scende</h2>
+    <p class="mr-note">Gli 80 titoli che il sistema tiene d'occhio. Verde sale, rosso scende: tocca un riquadro per i dettagli.</p>
+    <div class="mr-seg" role="group" aria-label="Periodo della mappa">
+      <button type="button" data-heat="chg_pct" aria-pressed="true">Ieri</button>
+      <button type="button" data-heat="chg_1m_pct" aria-pressed="false">Ultimo mese</button>
+    </div>
+    <div class="mr-heat" data-draw="heatmap" data-source="titoli"></div>
+  </section>
+
+  <section id="settori" class="mr-box mr-c4">
+    <h2><span class="mr-ico" aria-hidden="true">🏭</span> Settori in America</h2>
+    <p class="mr-note">Quali settori di Wall Street sono andati meglio e quali peggio.</p>
+    <div class="mr-seg" role="group" aria-label="Periodo dei settori">
+      <button type="button" data-sect="chg_pct" aria-pressed="true">Ieri</button>
+      <button type="button" data-sect="chg_1m_pct" aria-pressed="false">Ultimo mese</button>
+    </div>
+    <div class="mr-sectors" id="grafico-settori" data-embeddable data-draw="settori" data-source="settori"></div>
+  </section>
+
+  <section id="notizie" class="mr-box mr-c5">
+    <h2><span class="mr-ico" aria-hidden="true">📰</span> Di cosa si parla</h2>
+    <p class="mr-note">Solo fatti, niente consigli. 🟢 buona notizia per i mercati · 🔴 cattiva · ⚪ neutra.</p>
+    <div class="mr-news" data-draw="notizie" data-source="notizie"></div>
+  </section>
+
+  <section id="agenda" class="mr-box mr-c6">
+    <h2><span class="mr-ico" aria-hidden="true">📅</span> Cosa ci aspetta</h2>
+    <div class="mr-agenda" data-draw="agenda" data-source="agenda"></div>
+  </section>
+
+  <section id="sistema" class="mr-box mr-c7">
+    <h2><span class="mr-ico" aria-hidden="true">🤖</span> Il nostro sistema</h2>
+    <p class="mr-note">Segnali e operazioni simulate (solo su carta). La barra va dallo stop all'obiettivo: il segno nero è dove siamo adesso.</p>
+    <div class="mr-sys" data-draw="sistema" data-source="sistema"></div>
+  </section>
+
+  <details class="mr-foot" id="note">
+    <summary>Da dove arrivano i numeri?</summary>
+    <p>I prezzi vengono da Yahoo Finance e li scarica GitHub ogni mattina (repository stock_monitor_v0). Europa e Asia mostrano l'ultima seduta disponibile, Wall Street la chiusura della sera prima. Notizie e agenda le raccoglie Claude con ricerche web, sempre con la fonte. In questa pagina non ci sono importi personali.</p>
+  </details>
+</div>
+
+<script>
+(function () {
+  const it = d3.formatLocale({ decimal: ",", thousands: ".", grouping: [3], currency: ["", " €"] });
+  const POL = { "^VIX": -1, "^TNX": 0, "EURUSD=X": 0, "BZ=F": 0 };
+  const enc = (s) => String(s).replace(/%/g, "%25").replace(/&/g, "%26").replace(/=/g, "%3D");
+  const fmtPct = (v, d = 1) => {
+    if (v == null || isNaN(v)) return "—";
+    const r = +(+v).toFixed(d);
+    return (r > 0 ? "+" : r < 0 ? "−" : "") + it.format("." + d + "f")(Math.abs(r)) + "%";
+  };
+  const fmtNum = (v) => {
+    if (v == null || isNaN(v)) return "—";
+    const a = Math.abs(v);
+    return it.format(a >= 1000 ? ",.0f" : a >= 10 ? ",.2f" : ",.4f")(v);
+  };
+  const parseDay = d3.utcParse("%Y-%m-%d");
+  const fmtDay = (s) => { const d = parseDay(s); return d ? d3.utcFormat("%d/%m")(d) : "—"; };
+  const MONTHS = ["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"];
+  const DAYS = ["domenica","lunedì","martedì","mercoledì","giovedì","venerdì","sabato"];
+  const longDay = (s) => { const d = parseDay(s); return d ? DAYS[d.getUTCDay()] + " " + d.getUTCDate() + " " + MONTHS[d.getUTCMonth()] : "—"; };
+  const cls = (v, pol = 1) => v == null || pol === 0 || Math.abs(v) < 0.005 ? "mr-flat" : (v * pol > 0 ? "mr-up" : "mr-down");
+  const heatColor = (v, scale, pol = 1) => {
+    if (v == null || isNaN(v)) return "var(--color-panel)";
+    const p = Math.round(12 + Math.min(Math.abs(v) / scale, 1) * 60);
+    const good = v * pol > 0;
+    return `color-mix(in srgb, ${good ? "var(--color-ok)" : "var(--color-bad)"} ${p}%, var(--color-bg))`;
+  };
+  const span = (parent, text, attrs = {}, className) => {
+    const s = document.createElement("span");
+    if (className) s.className = className;
+    for (const [k, v] of Object.entries(attrs)) s.setAttribute(k, v);
+    s.textContent = text;
+    parent.appendChild(s);
+    return s;
+  };
+  const mark = (src, field, where) => ({ "data-source": src, "data-field": field, "data-where": where });
+  const failed = (el, ds) => {
+    const st = dash.data(ds).status;
+    if (st === "ok") return false;
+    el.classList.toggle("dash-skeleton", st === "loading");
+    if (st === "error" || st === "missing") { el.replaceChildren(); span(el, "Dati non disponibili in questo momento.", {}, "mr-empty"); }
+    else el.textContent = "—";
+    return true;
+  };
+  const done = (el) => el.classList.remove("dash-skeleton");
+  window.mrState = window.mrState || { heat: "chg_pct", sect: "chg_pct", pick: null };
+
+  // ---------------------------------------------------------------- intestazione
+  dash.draw("sintesi", (el) => {
+    if (failed(el, "mercati")) return;
+    done(el);
+    const rows = dash.data("mercati").data;
+    const by = Object.fromEntries(rows.map((r) => [r.ticker, r]));
+    el.replaceChildren();
+    const add = (t) => el.appendChild(document.createTextNode(t));
+    const chg = (tk, label) => {
+      const r = by[tk]; if (!r) return;
+      add(label + " ");
+      span(el, fmtPct(r.chg_pct, 2), mark("mercati", "chg_pct", "ticker=" + enc(tk)), cls(r.chg_pct, POL[tk] ?? 1)).style.fontWeight = "500";
+    };
+    const eu = ["FTSEMIB.MI", "^STOXX50E", "^GDAXI"].map((t) => by[t]).filter(Boolean);
+    const euAvg = d3.mean(eu, (r) => r.chg_pct);
+    add(euAvg == null ? "Europa: " : euAvg > 0.5 ? "Europa di buon umore 😊 " : euAvg > 0.1 ? "Europa che sale piano piano: " : euAvg < -0.5 ? "Giornata storta in Europa 😬 " : euAvg < -0.1 ? "Europa un po' giù: " : "Europa ferma, senza grandi movimenti: ");
+    chg("FTSEMIB.MI", "Milano"); add(", "); chg("^GDAXI", "Francoforte"); add(". ");
+    if (by["^GSPC"]) {
+      const us = by["^GSPC"].chg_pct;
+      add(us == null ? "Wall Street " : us > 0.5 ? "Wall Street corre " : us > 0 ? "Wall Street in leggero rialzo " : us < -0.5 ? "Wall Street pesante " : "Wall Street un filo sotto ");
+      add("(" + fmtDay(by["^GSPC"].date) + "): "); chg("^GSPC", "S&P 500"); add(", "); chg("^IXIC", "Nasdaq"); add(". ");
+    }
+    if (by["^VIX"]) {
+      const v = by["^VIX"].last;
+      add(v < 20 ? "Nessun panico in giro (VIX " : v < 30 ? "Un po' di nervosismo nell'aria (VIX " : "Aria di panico (VIX ");
+      span(el, it.format(",.1f")(v), mark("mercati", "last", "ticker=" + enc("^VIX")), "");
+      add(").");
+    }
+  });
+
+  dash.draw("aggiornato", (el) => {
+    if (failed(el, "mercati")) return;
+    done(el);
+    const d = d3.max(dash.data("mercati").data, (r) => r.date);
+    el.textContent = longDay(d);
+  });
+
+  // ---------------------------------------------------------------- riquadri
+  dash.draw("tiles", (el) => {
+    if (failed(el, "mercati")) return;
+    done(el);
+    const rows = dash.data("mercati").data.slice().sort((a, b) => a.order - b.order);
+    const hist = dash.data("storico").status === "ok" ? d3.group(dash.data("storico").data, (r) => r.ticker) : new Map();
+    el.replaceChildren();
+    for (const r of rows) {
+      const pol = POL[r.ticker] ?? 1;
+      const w = "ticker=" + enc(r.ticker);
+      const card = document.createElement("div");
+      card.className = "mr-tile";
+      card.id = "tile-" + r.ticker.replace(/[^A-Za-z0-9]/g, "");
+      span(card, r.group, {}, "mr-group");
+      span(card, r.name, mark("mercati", "name", w), "mr-name");
+      span(card, fmtNum(r.last) + (r.ticker === "^TNX" ? "%" : ""), mark("mercati", "last", w), "mr-last");
+      span(card, fmtPct(r.chg_pct, 2), mark("mercati", "chg_pct", w), "mr-chg " + cls(r.chg_pct, pol));
+      const sub = document.createElement("div"); sub.className = "mr-sub";
+      sub.appendChild(document.createTextNode("1 mese "));
+      span(sub, fmtPct(r.chg_1m_pct), mark("mercati", "chg_1m_pct", w), cls(r.chg_1m_pct, pol));
+      sub.appendChild(document.createTextNode(" · da inizio anno "));
+      span(sub, fmtPct(r.ytd_pct), mark("mercati", "ytd_pct", w), cls(r.ytd_pct, pol));
+      card.appendChild(sub);
+      el.appendChild(card);
+      const series = (hist.get(r.ticker) || []).map((h) => ({ d: parseDay(h.date), v: +h.close })).filter((h) => h.d && !isNaN(h.v));
+      if (series.length > 1) card.appendChild(sparkline(series, r, pol));
+    }
+  });
+
+  function sparkline(series, r, pol) {
+    const ns = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("class", "mr-spark");
+    svg.setAttribute("role", "img");
+    svg.setAttribute("aria-label", r.name + ": andamento degli ultimi 3 mesi");
+    svg.setAttribute("data-source", "storico");
+    requestAnimationFrame(() => {
+      const W = svg.clientWidth || 140, H = 36;
+      svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+      const x = d3.scaleUtc(d3.extent(series, (s) => s.d), [1, W - 1]);
+      const y = d3.scaleLinear(d3.extent(series, (s) => s.v), [H - 3, 3]);
+      const first = series[0].v, last = series[series.length - 1].v;
+      const color = pol === 0 ? "var(--cds-chart-muted)" : ((last - first) * pol >= 0 ? "var(--color-ok)" : "var(--color-bad)");
+      const s = d3.select(svg);
+      s.append("line").attr("x1", 0).attr("x2", W).attr("y1", y(first)).attr("y2", y(first)).style("stroke", "var(--cds-chart-reference)").style("stroke-dasharray", "2 3");
+      s.append("path").attr("d", d3.line().x((p) => x(p.d)).y((p) => y(p.v))(series)).style("fill", "none").style("stroke", color).style("stroke-width", 1.5);
+      const dot = s.append("circle").attr("r", 3).style("fill", color).style("display", "none");
+      const tip = document.createElement("div"); tip.className = "mr-tip"; tip.hidden = true;
+      svg.parentNode && svg.parentNode.appendChild(tip);
+      const show = (ev) => {
+        const rect = svg.getBoundingClientRect();
+        const px = Math.max(0, Math.min(W, (ev.clientX - rect.left) * (W / rect.width)));
+        const i = d3.bisectCenter(series.map((p) => +p.d), +x.invert(px));
+        const p = series[Math.max(0, Math.min(series.length - 1, i))];
+        dot.style("display", null).attr("cx", x(p.d)).attr("cy", y(p.v));
+        tip.textContent = d3.utcFormat("%d/%m/%Y")(p.d) + " · " + fmtNum(p.v);
+        tip.hidden = false;
+        const left = Math.min(Math.max(4, svg.offsetLeft + x(p.d) * (rect.width / W) - 50), (svg.parentNode.clientWidth || W) - 110);
+        tip.style.left = left + "px";
+        tip.style.top = (svg.offsetTop - 26) + "px";
+      };
+      const hide = () => { dot.style("display", "none"); tip.hidden = true; };
+      svg.addEventListener("pointermove", show);
+      svg.addEventListener("pointerdown", show);
+      svg.addEventListener("pointerleave", hide);
+    });
+    return svg;
+  }
+
+  // ---------------------------------------------------------------- termometro
+  const thermo = () => dash.data("termometro").data[0] || {};
+
+  dash.draw("vix", (el) => {
+    if (failed(el, "termometro")) return;
+    done(el);
+    const t = thermo();
+    el.replaceChildren();
+    const v = t.vix;
+    const W = Math.max(180, el.clientWidth || 220), H = 96, R = Math.min(W / 2 - 10, 80), cx = W / 2, cy = H - 6;
+    const ns = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.setAttribute("width", "100%"); svg.setAttribute("height", H);
+    svg.setAttribute("role", "img"); svg.setAttribute("aria-label", "Indicatore del VIX: " + (v == null ? "non disponibile" : it.format(",.1f")(v)));
+    const a = d3.scaleLinear([10, 45], [-Math.PI / 2, Math.PI / 2]).clamp(true);
+    const arc = d3.arc().innerRadius(R - 12).outerRadius(R);
+    const g = d3.select(svg).append("g").attr("transform", `translate(${cx},${cy})`);
+    [[10, 20, "var(--color-ok)"], [20, 30, "var(--color-warn)"], [30, 45, "var(--color-bad)"]].forEach(([s, e, c]) =>
+      g.append("path").attr("d", arc({ startAngle: a(s), endAngle: a(e) })).style("fill", c).style("opacity", 0.85));
+    if (v != null) {
+      const ang = a(v) - Math.PI / 2;
+      g.append("line").attr("x1", 0).attr("y1", 0).attr("x2", Math.cos(ang) * (R - 16)).attr("y2", Math.sin(ang) * (R - 16))
+        .style("stroke", "var(--color-fg)").style("stroke-width", 3).style("stroke-linecap", "round");
+      g.append("circle").attr("r", 5).style("fill", "var(--color-fg)");
+    }
+    el.appendChild(svg);
+    const line = document.createElement("div");
+    span(line, v == null ? "—" : it.format(",.1f")(v), { "data-source": "termometro", "data-field": "vix", "data-row": "0" }, "mr-big");
+    line.appendChild(document.createTextNode("  "));
+    span(line, fmtPct(t.vix_chg_pct), { "data-source": "termometro", "data-field": "vix_chg_pct", "data-row": "0" }, cls(t.vix_chg_pct, -1));
+    span(line, v == null ? "" : (v < 20 ? " · tranquillo 😌" : v < 30 ? " · nervoso 😟" : " · panico 😱"), {}, "mr-flat");
+    el.appendChild(line);
+  });
+
+  dash.draw("breadth", (el) => {
+    if (failed(el, "termometro")) return;
+    done(el);
+    const t = thermo();
+    el.replaceChildren();
+    span(el, t.breadth_pct == null ? "—" : it.format(",.0f")(t.breadth_pct) + "%", { "data-source": "termometro", "data-field": "breadth_pct", "data-row": "0" }, "mr-big");
+    const bar = document.createElement("div"); bar.className = "mr-bar";
+    const fill = document.createElement("span"); fill.style.width = (t.breadth_pct || 0) + "%";
+    fill.style.background = (t.breadth_pct || 0) >= 50 ? "var(--color-ok)" : "var(--color-bad)";
+    bar.appendChild(fill); el.appendChild(bar);
+    span(el, t.breadth_count || "", { "data-source": "termometro", "data-field": "breadth_count", "data-row": "0" }, "mr-flat");
+  });
+
+  dash.draw("world", (el) => {
+    if (failed(el, "termometro")) return;
+    done(el);
+    const t = thermo();
+    el.replaceChildren();
+    span(el, fmtPct(t.world_drawdown_pct), { "data-source": "termometro", "data-field": "world_drawdown_pct", "data-row": "0" }, "mr-big");
+    const bar = document.createElement("div"); bar.className = "mr-bar";
+    const depth = Math.min(Math.abs(t.world_drawdown_pct || 0) / 25, 1) * 100;
+    const fill = document.createElement("span"); fill.style.width = Math.max(depth, 1) + "%";
+    fill.style.background = (t.world_drawdown_pct || 0) <= -5 ? "var(--color-warn)" : "var(--cds-chart-muted)";
+    bar.appendChild(fill); el.appendChild(bar);
+    const p = document.createElement("div"); p.className = "mr-flat";
+    p.appendChild(document.createTextNode("Vs media 200 giorni "));
+    span(p, fmtPct(t.world_above_sma_pct), { "data-source": "termometro", "data-field": "world_above_sma_pct", "data-row": "0" });
+    p.appendChild(document.createTextNode(" · moltiplicatore PAC ×"));
+    span(p, t.pac_multiplier == null ? "—" : it.format(",.2f")(t.pac_multiplier), { "data-source": "termometro", "data-field": "pac_multiplier", "data-row": "0" });
+    el.appendChild(p);
+  });
+
+  // ---------------------------------------------------------------- mappa
+  const MARKETS = [["IT", "Italia"], ["EU", "Europa"], ["US", "Stati Uniti"]];
+  dash.draw("heatmap", (el) => {
+    if (failed(el, "titoli")) return;
+    done(el);
+    const key = window.mrState.heat;
+    const scale = key === "chg_pct" ? 3 : 12;
+    const rows = dash.data("titoli").data;
+    el.replaceChildren();
+    const detail = document.createElement("div"); detail.className = "mr-detail mr-card";
+    el.appendChild(detail);
+    const showDetail = (r) => {
+      detail.replaceChildren();
+      if (!r) { span(detail, "👆 Tocca un titolo per vedere prezzo, variazioni e tendenza.", {}, "mr-empty"); return; }
+      const w = "ticker=" + enc(r.ticker);
+      const b = document.createElement("b"); b.textContent = r.name; detail.appendChild(b);
+      detail.appendChild(document.createTextNode(" (" + r.ticker + ") · ultimo "));
+      span(detail, fmtNum(r.last), mark("titoli", "last", w), "mr-num");
+      detail.appendChild(document.createTextNode(" · seduta "));
+      span(detail, fmtPct(r.chg_pct, 2), mark("titoli", "chg_pct", w), "mr-num " + cls(r.chg_pct));
+      detail.appendChild(document.createTextNode(" · 1 mese "));
+      span(detail, fmtPct(r.chg_1m_pct), mark("titoli", "chg_1m_pct", w), "mr-num " + cls(r.chg_1m_pct));
+      detail.appendChild(document.createTextNode(r.above_sma200 == null ? "" : r.above_sma200 ? " · sopra la media a 200 giorni" : " · sotto la media a 200 giorni"));
+      detail.appendChild(document.createTextNode(" · dati del " + fmtDay(r.date)));
+    };
+    const picked = rows.find((r) => r.ticker === window.mrState.pick);
+    showDetail(picked);
+    for (const [code, label] of MARKETS) {
+      const list = rows.filter((r) => r.market === code).sort((a, b) => (b[key] ?? -1e9) - (a[key] ?? -1e9));
+      if (!list.length) continue;
+      const grp = document.createElement("div"); grp.className = "mr-heat-group";
+      const h = document.createElement("h3"); h.textContent = label; grp.appendChild(h);
+      const grid = document.createElement("div"); grid.className = "mr-grid";
+      for (const r of list) {
+        const w = "ticker=" + enc(r.ticker);
+        const c = document.createElement("button");
+        c.type = "button"; c.className = "mr-cell";
+        c.style.background = heatColor(r[key], scale);
+        c.setAttribute("aria-pressed", String(r.ticker === window.mrState.pick));
+        c.setAttribute("aria-label", r.name + " " + fmtPct(r[key]));
+        span(c, r.name, mark("titoli", "name", w), "mr-cn");
+        span(c, fmtPct(r[key]), mark("titoli", key, w), "mr-cv");
+        c.addEventListener("click", () => {
+          window.mrState.pick = window.mrState.pick === r.ticker ? null : r.ticker;
+          grid.closest(".mr-heat").querySelectorAll(".mr-cell").forEach((x) => x.setAttribute("aria-pressed", "false"));
+          c.setAttribute("aria-pressed", String(window.mrState.pick === r.ticker));
+          showDetail(window.mrState.pick ? r : null);
+        });
+        c.addEventListener("pointerenter", (ev) => { if (ev.pointerType === "mouse" && !window.mrState.pick) showDetail(r); });
+        grid.appendChild(c);
+      }
+      grp.appendChild(grid);
+      el.appendChild(grp);
+    }
+  });
+
+  // ---------------------------------------------------------------- settori
+  dash.draw("settori", (el) => {
+    if (failed(el, "settori")) return;
+    done(el);
+    const key = window.mrState.sect;
+    const rows = dash.data("settori").data.filter((r) => r[key] != null).sort((a, b) => b[key] - a[key]);
+    el.replaceChildren();
+    const W = Math.max(280, el.clientWidth || 360), rowH = 26, top = 4, H = top + rows.length * rowH + 4;
+    const ns = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.setAttribute("width", "100%"); svg.setAttribute("height", H);
+    svg.setAttribute("role", "img"); svg.setAttribute("aria-label", "Variazione dei settori USA, dal migliore al peggiore");
+    el.appendChild(svg);
+    const s = d3.select(svg);
+    const probe = s.append("text").text("Beni di prima necessità");
+    const labelW = Math.min((probe.node().getComputedTextLength() || 150) + 10, W * 0.45);
+    probe.remove();
+    const valW = 52;
+    const ext = d3.max(rows, (r) => Math.abs(r[key])) || 1;
+    const x = d3.scaleLinear([-ext, ext], [labelW + valW, W - valW]);
+    s.append("line").attr("x1", x(0)).attr("x2", x(0)).attr("y1", 0).attr("y2", H).style("stroke", "var(--cds-chart-axis)");
+    const tip = document.createElement("div"); tip.className = "mr-tip"; tip.hidden = true; el.appendChild(tip);
+    rows.forEach((r, i) => {
+      const y = top + i * rowH;
+      const v = r[key];
+      s.append("text").attr("x", 0).attr("y", y + rowH / 2 + 4).text(r.sector);
+      const bar = s.append("rect").attr("x", Math.min(x(0), x(v))).attr("y", y + 5).attr("height", rowH - 10)
+        .attr("width", Math.max(1, Math.abs(x(v) - x(0)))).attr("rx", 3)
+        .style("fill", v >= 0 ? "var(--color-ok)" : "var(--color-bad)");
+      s.append("text").attr("class", "mr-val").attr("x", v >= 0 ? x(v) + 4 : x(v) - 4).attr("text-anchor", v >= 0 ? "start" : "end")
+        .attr("y", y + rowH / 2 + 4).text(fmtPct(v));
+      const hit = s.append("rect").attr("x", 0).attr("y", y).attr("width", W).attr("height", rowH).style("fill", "transparent");
+      const show = () => {
+        bar.style("opacity", 0.75);
+        tip.textContent = r.sector + " (" + r.ticker + ") · seduta " + fmtPct(r.chg_pct, 2) + " · 1 mese " + fmtPct(r.chg_1m_pct) + " · " + fmtDay(r.date);
+        tip.hidden = false;
+        tip.style.left = Math.max(0, Math.min(labelW, (el.clientWidth || W) - 260)) + "px";
+        tip.style.top = (y * (svg.clientHeight / H || 1) - 28) + "px";
+      };
+      hit.on("pointerenter", show).on("pointerdown", show).on("pointerleave", () => { bar.style("opacity", 1); tip.hidden = true; });
+    });
+  });
+
+  // ---------------------------------------------------------------- notizie
+  dash.draw("notizie", (el) => {
+    if (failed(el, "notizie")) return;
+    done(el);
+    const rows = dash.data("notizie").data.slice().sort((a, b) => a.ordine - b.ordine);
+    el.replaceChildren();
+    rows.forEach((r) => {
+      const w = "ordine=" + enc(r.ordine);
+      const item = document.createElement("article");
+      item.className = "mr-news-item mr-card " + (["positivo", "negativo"].includes(r.impatto) ? r.impatto : "neutro");
+      const stripe = document.createElement("div"); stripe.className = "mr-stripe"; item.appendChild(stripe);
+      const body = document.createElement("div");
+      span(body, r.tema, mark("notizie", "tema", w), "mr-news-tag");
+      const t = document.createElement("div"); t.className = "mr-news-title"; t.textContent = r.titolo;
+      Object.entries(mark("notizie", "titolo", w)).forEach(([k, v]) => t.setAttribute(k, v));
+      body.appendChild(t);
+      const p = document.createElement("p"); p.className = "mr-news-why"; p.textContent = r.perche;
+      Object.entries(mark("notizie", "perche", w)).forEach(([k, v]) => p.setAttribute(k, v));
+      body.appendChild(p);
+      const src = document.createElement("div"); src.className = "mr-news-src";
+      src.appendChild(document.createTextNode("Fonte: "));
+      if (typeof r.url === "string" && /^https?:\/\//.test(r.url)) {
+        const a = document.createElement("a"); a.href = r.url; a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = r.fonte;
+        src.appendChild(a);
+      } else src.appendChild(document.createTextNode(r.fonte || ""));
+      body.appendChild(src);
+      item.appendChild(body);
+      el.appendChild(item);
+    });
+  });
+
+  // ---------------------------------------------------------------- agenda
+  dash.draw("agenda", (el) => {
+    if (failed(el, "agenda")) return;
+    done(el);
+    const rows = dash.data("agenda").data.slice().sort((a, b) => a.ordine - b.ordine);
+    el.replaceChildren();
+    if (!rows.length) { span(el, "Nessun evento importante in calendario.", {}, "mr-empty"); return; }
+    rows.forEach((r) => {
+      const w = "ordine=" + enc(r.ordine);
+      const row = document.createElement("div"); row.className = "mr-ag-row";
+      span(row, r.quando, mark("agenda", "quando", w), "mr-ag-when");
+      const right = document.createElement("div");
+      const ev = document.createElement("div"); ev.textContent = r.evento;
+      Object.entries(mark("agenda", "evento", w)).forEach(([k, v]) => ev.setAttribute(k, v));
+      right.appendChild(ev);
+      const why = document.createElement("div"); why.className = "mr-ag-why"; why.textContent = r.perche;
+      Object.entries(mark("agenda", "perche", w)).forEach(([k, v]) => why.setAttribute(k, v));
+      right.appendChild(why);
+      row.appendChild(right);
+      el.appendChild(row);
+    });
+  });
+
+  // ---------------------------------------------------------------- sistema
+  dash.draw("sistema", (el) => {
+    if (failed(el, "sistema")) return;
+    done(el);
+    const rows = dash.data("sistema").data;
+    el.replaceChildren();
+    if (!rows.length) { span(el, "Nessun segnale e nessuna operazione simulata.", {}, "mr-empty"); return; }
+    rows.forEach((r, i) => {
+      const m = (f) => ({ "data-source": "sistema", "data-field": f, "data-row": String(i) });
+      const card = document.createElement("div"); card.className = "mr-card";
+      span(card, (r.status === "aperta" ? "🟡 " : r.status === "chiusa" ? (r.return_pct > 0 ? "✅ " : "⚪ ") : "🆕 ") + r.kind + " · " + r.status + (r.exit_reason ? " (" + r.exit_reason + ")" : ""), {}, "mr-label");
+      const name = document.createElement("div"); name.className = "mr-news-title";
+      span(name, r.name, m("name")); name.appendChild(document.createTextNode(" "));
+      span(name, r.ticker, m("ticker"), "mr-flat");
+      card.appendChild(name);
+      if (r.return_pct != null) {
+        const ret = document.createElement("div");
+        span(ret, fmtPct(r.return_pct), m("return_pct"), "mr-big " + cls(r.return_pct));
+        if (r.days != null) { ret.appendChild(document.createTextNode("  ")); span(ret, r.days + " sedute", m("days"), "mr-flat"); }
+        card.appendChild(ret);
+      }
+      if (r.stop != null && r.target != null && r.entry != null) {
+        const now = r.return_pct != null ? r.entry * (1 + r.return_pct / 100) : r.entry;
+        const pos = Math.max(0, Math.min(1, (now - r.stop) / (r.target - r.stop)));
+        const prog = document.createElement("div"); prog.className = "mr-prog";
+        prog.setAttribute("role", "img");
+        prog.setAttribute("aria-label", "Posizione tra stop e obiettivo: " + Math.round(pos * 100) + "%");
+        const entryMark = document.createElement("i");
+        entryMark.style.left = (Math.max(0, Math.min(1, (r.entry - r.stop) / (r.target - r.stop))) * 100) + "%";
+        entryMark.style.background = "var(--cds-chart-muted)";
+        const nowMark = document.createElement("i"); nowMark.style.left = "calc(" + (pos * 100) + "% - 1px)";
+        prog.appendChild(entryMark); prog.appendChild(nowMark);
+        card.appendChild(prog);
+        const lab = document.createElement("div"); lab.className = "mr-prog-l";
+        const l = document.createElement("span"); l.appendChild(document.createTextNode("stop ")); span(l, fmtNum(r.stop), m("stop"));
+        const c = document.createElement("span"); c.appendChild(document.createTextNode("ingresso ")); span(c, fmtNum(r.entry), m("entry"));
+        const rr = document.createElement("span"); rr.appendChild(document.createTextNode("obiettivo ")); span(rr, fmtNum(r.target), m("target"));
+        lab.append(l, c, rr);
+        card.appendChild(lab);
+      }
+      el.appendChild(card);
+    });
+  });
+
+  // ---------------------------------------------------------------- controlli
+  const wire = (attr, stateKey, drawName) => {
+    const btns = document.querySelectorAll("[" + attr + "]");
+    btns.forEach((b) => b.addEventListener("click", () => {
+      window.mrState[stateKey] = b.getAttribute(attr);
+      btns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      dash.draw(drawName);
+    }));
+  };
+  wire("data-heat", "heat", "heatmap");
+  wire("data-sect", "sect", "settori");
+})();
+</script>
+<p style="font-size:12px;color:var(--color-fg-muted);margin-top:24px">Pagina pubblica, aggiornata ogni mattina di borsa. Solo informazione: niente consigli di investimento.</p>
+</div>
+</body>
+</html>
