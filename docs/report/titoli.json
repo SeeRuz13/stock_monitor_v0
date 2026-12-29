@@ -4,259 +4,259 @@
    "ticker": "ISP.MI",
    "name": "Intesa Sanpaolo",
    "market": "IT",
-   "last": 5.802,
-   "chg_pct": 0.29,
-   "chg_1m_pct": 5.57,
+   "last": 5.785,
+   "chg_pct": 1.4,
+   "chg_1m_pct": 1.74,
    "above_sma200": false,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "UCG.MI",
    "name": "UniCredit",
    "market": "IT",
-   "last": 81.99,
-   "chg_pct": 0.27,
-   "chg_1m_pct": 11.99,
+   "last": 81.77,
+   "chg_pct": 1.64,
+   "chg_1m_pct": 7.98,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "ENI.MI",
    "name": "Eni",
    "market": "IT",
-   "last": 24.685,
-   "chg_pct": 0.88,
-   "chg_1m_pct": 5.95,
+   "last": 24.47,
+   "chg_pct": -0.24,
+   "chg_1m_pct": 4.74,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "ENEL.MI",
    "name": "Enel",
    "market": "IT",
-   "last": 10.106,
-   "chg_pct": 0.28,
-   "chg_1m_pct": 7.48,
+   "last": 10.078,
+   "chg_pct": 0.83,
+   "chg_1m_pct": 6.94,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "STLAM.MI",
    "name": "Stellantis",
    "market": "IT",
-   "last": 2.9695,
-   "chg_pct": 1.38,
-   "chg_1m_pct": -8.26,
+   "last": 2.929,
+   "chg_pct": 2.93,
+   "chg_1m_pct": -6.27,
    "above_sma200": false,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "RACE.MI",
    "name": "Ferrari",
    "market": "IT",
-   "last": 385.3,
-   "chg_pct": -0.01,
-   "chg_1m_pct": 5.36,
+   "last": 385.35,
+   "chg_pct": 0.38,
+   "chg_1m_pct": 6.69,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "G.MI",
    "name": "Generali",
    "market": "IT",
-   "last": 45.97,
-   "chg_pct": 0.13,
-   "chg_1m_pct": 7.23,
+   "last": 45.91,
+   "chg_pct": 1.41,
+   "chg_1m_pct": 5.95,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "STMMI.MI",
    "name": "STMicroelectronics",
    "market": "IT",
-   "last": 41.79,
-   "chg_pct": -0.36,
-   "chg_1m_pct": 22.48,
+   "last": 41.94,
+   "chg_pct": 0.39,
+   "chg_1m_pct": 17.0,
    "above_sma200": false,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "LDO.MI",
    "name": "Leonardo",
    "market": "IT",
-   "last": 61.74,
-   "chg_pct": 0.73,
-   "chg_1m_pct": 26.1,
+   "last": 61.29,
+   "chg_pct": 1.32,
+   "chg_1m_pct": 24.57,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "PRY.MI",
    "name": "Prysmian",
    "market": "IT",
-   "last": 105.75,
-   "chg_pct": 0.67,
-   "chg_1m_pct": 13.56,
+   "last": 105.05,
+   "chg_pct": 1.84,
+   "chg_1m_pct": 6.71,
    "above_sma200": false,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "BMPS.MI",
    "name": "Banca MPS",
    "market": "IT",
-   "last": 11.056,
-   "chg_pct": 0.11,
-   "chg_1m_pct": 6.25,
+   "last": 11.044,
+   "chg_pct": 1.21,
+   "chg_1m_pct": 2.98,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "BAMI.MI",
    "name": "Banco BPM",
    "market": "IT",
-   "last": 14.475,
-   "chg_pct": 0.31,
-   "chg_1m_pct": 10.12,
+   "last": 14.43,
+   "chg_pct": 0.63,
+   "chg_1m_pct": 5.68,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "BPE.MI",
    "name": "BPER Banca",
    "market": "IT",
-   "last": 12.768,
-   "chg_pct": 0.14,
-   "chg_1m_pct": 9.5,
+   "last": 12.75,
+   "chg_pct": 1.5,
+   "chg_1m_pct": 4.99,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "TIT.MI",
    "name": "Telecom Italia",
    "market": "IT",
-   "last": 6.022,
-   "chg_pct": -0.17,
-   "chg_1m_pct": 14.92,
+   "last": 6.032,
+   "chg_pct": 0.53,
+   "chg_1m_pct": 12.73,
    "above_sma200": false,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "MONC.MI",
    "name": "Moncler",
    "market": "IT",
-   "last": 36.01,
-   "chg_pct": 0.31,
-   "chg_1m_pct": -10.6,
+   "last": 35.9,
+   "chg_pct": 0.62,
+   "chg_1m_pct": -11.51,
    "above_sma200": false,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "TEN.MI",
    "name": "Tenaris",
    "market": "IT",
-   "last": 29.14,
-   "chg_pct": 0.17,
-   "chg_1m_pct": 18.74,
+   "last": 29.09,
+   "chg_pct": 1.54,
+   "chg_1m_pct": 18.54,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "SRG.MI",
    "name": "Snam",
    "market": "IT",
-   "last": 6.036,
-   "chg_pct": 0.17,
-   "chg_1m_pct": -0.23,
+   "last": 6.026,
+   "chg_pct": 1.24,
+   "chg_1m_pct": 0.63,
    "above_sma200": false,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "TRN.MI",
    "name": "Terna",
    "market": "IT",
    "last": 9.55,
-   "chg_pct": 0.0,
-   "chg_1m_pct": 1.36,
+   "chg_pct": 1.27,
+   "chg_1m_pct": 2.01,
    "above_sma200": false,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "PST.MI",
    "name": "Poste Italiane",
    "market": "IT",
-   "last": 24.91,
-   "chg_pct": -0.28,
-   "chg_1m_pct": 7.56,
+   "last": 24.98,
+   "chg_pct": 0.97,
+   "chg_1m_pct": 7.53,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "CPR.MI",
    "name": "Campari",
    "market": "IT",
-   "last": 6.886,
-   "chg_pct": -1.74,
-   "chg_1m_pct": 2.78,
+   "last": 7.008,
+   "chg_pct": -0.09,
+   "chg_1m_pct": 5.77,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "FBK.MI",
    "name": "FinecoBank",
    "market": "IT",
-   "last": 21.68,
-   "chg_pct": 0.05,
-   "chg_1m_pct": 4.23,
+   "last": 21.67,
+   "chg_pct": 1.17,
+   "chg_1m_pct": 0.65,
    "above_sma200": false,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "A2A.MI",
    "name": "A2A",
    "market": "IT",
-   "last": 2.21,
-   "chg_pct": 0.68,
-   "chg_1m_pct": 0.09,
+   "last": 2.195,
+   "chg_pct": 1.06,
+   "chg_1m_pct": -0.5,
    "above_sma200": false,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "NEXI.MI",
    "name": "Nexi",
    "market": "IT",
-   "last": 4.412,
-   "chg_pct": -1.19,
-   "chg_1m_pct": 2.44,
+   "last": 4.465,
+   "chg_pct": -0.76,
+   "chg_1m_pct": 4.37,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "MB.MI",
    "name": "Mediobanca",
    "market": "IT",
    "last": 26.68,
-   "chg_pct": 0.0,
-   "chg_1m_pct": 6.93,
+   "chg_pct": 1.52,
+   "chg_1m_pct": 3.37,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "UNI.MI",
    "name": "Unipol",
    "market": "IT",
-   "last": 29.15,
-   "chg_pct": -0.07,
-   "chg_1m_pct": 21.21,
+   "last": 29.17,
+   "chg_pct": 2.57,
+   "chg_1m_pct": 17.86,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "ASML.AS",
    "name": "ASML",
    "market": "EU",
-   "last": 1255.6,
-   "chg_pct": -1.27,
-   "chg_1m_pct": 7.48,
+   "last": 1298.0,
+   "chg_pct": 2.06,
+   "chg_1m_pct": 11.11,
    "above_sma200": false,
    "date": "2026-12-28"
   },
@@ -264,9 +264,9 @@
    "ticker": "SAP.DE",
    "name": "SAP",
    "market": "EU",
-   "last": 190.52,
-   "chg_pct": 0.42,
-   "chg_1m_pct": 0.37,
+   "last": 191.64,
+   "chg_pct": 1.01,
+   "chg_1m_pct": 0.96,
    "above_sma200": true,
    "date": "2026-12-28"
   },
@@ -274,9 +274,9 @@
    "ticker": "SIE.DE",
    "name": "Siemens",
    "market": "EU",
-   "last": 263.35,
-   "chg_pct": -0.08,
-   "chg_1m_pct": 7.27,
+   "last": 264.9,
+   "chg_pct": 0.51,
+   "chg_1m_pct": 7.9,
    "above_sma200": true,
    "date": "2026-12-28"
   },
@@ -284,9 +284,9 @@
    "ticker": "ALV.DE",
    "name": "Allianz",
    "market": "EU",
-   "last": 482.8,
-   "chg_pct": 0.04,
-   "chg_1m_pct": 6.46,
+   "last": 486.0,
+   "chg_pct": 0.7,
+   "chg_1m_pct": 7.17,
    "above_sma200": true,
    "date": "2026-12-28"
   },
@@ -294,9 +294,9 @@
    "ticker": "DTE.DE",
    "name": "Deutsche Telekom",
    "market": "EU",
-   "last": 29.21,
-   "chg_pct": 0.14,
-   "chg_1m_pct": 8.87,
+   "last": 29.24,
+   "chg_pct": 0.24,
+   "chg_1m_pct": 8.98,
    "above_sma200": true,
    "date": "2026-12-28"
   },
@@ -304,9 +304,9 @@
    "ticker": "RHM.DE",
    "name": "Rheinmetall",
    "market": "EU",
-   "last": 845.5,
-   "chg_pct": 2.57,
-   "chg_1m_pct": 14.91,
+   "last": 850.6,
+   "chg_pct": 3.19,
+   "chg_1m_pct": 15.6,
    "above_sma200": false,
    "date": "2026-12-28"
   },
@@ -314,9 +314,9 @@
    "ticker": "ADS.DE",
    "name": "Adidas",
    "market": "EU",
-   "last": 163.7,
-   "chg_pct": 0.65,
-   "chg_1m_pct": -3.96,
+   "last": 165.0,
+   "chg_pct": 1.44,
+   "chg_1m_pct": -3.2,
    "above_sma200": true,
    "date": "2026-12-28"
   },
@@ -324,9 +324,9 @@
    "ticker": "BAS.DE",
    "name": "BASF",
    "market": "EU",
-   "last": 50.56,
-   "chg_pct": 0.82,
-   "chg_1m_pct": 2.76,
+   "last": 50.55,
+   "chg_pct": 0.8,
+   "chg_1m_pct": 2.74,
    "above_sma200": false,
    "date": "2026-12-28"
   },
@@ -334,9 +334,9 @@
    "ticker": "MBG.DE",
    "name": "Mercedes-Benz",
    "market": "EU",
-   "last": 39.44,
-   "chg_pct": -0.85,
-   "chg_1m_pct": 5.06,
+   "last": 39.43,
+   "chg_pct": -0.88,
+   "chg_1m_pct": 5.03,
    "above_sma200": false,
    "date": "2026-12-28"
   },
@@ -344,109 +344,109 @@
    "ticker": "MC.PA",
    "name": "LVMH",
    "market": "EU",
-   "last": 374.0,
-   "chg_pct": 0.21,
-   "chg_1m_pct": -5.43,
+   "last": 373.2,
+   "chg_pct": 0.24,
+   "chg_1m_pct": -3.21,
    "above_sma200": false,
-   "date": "2026-12-28"
+   "date": "2026-12-24"
   },
   {
    "ticker": "OR.PA",
    "name": "L'Oreal",
    "market": "EU",
-   "last": 454.95,
-   "chg_pct": -0.23,
-   "chg_1m_pct": 2.2,
+   "last": 456.0,
+   "chg_pct": 0.5,
+   "chg_1m_pct": 3.17,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-24"
   },
   {
    "ticker": "TTE.PA",
    "name": "TotalEnergies",
    "market": "EU",
-   "last": 79.71,
-   "chg_pct": 1.04,
-   "chg_1m_pct": 1.72,
+   "last": 78.89,
+   "chg_pct": -0.18,
+   "chg_1m_pct": 2.08,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-24"
   },
   {
    "ticker": "SAN.PA",
    "name": "Sanofi",
    "market": "EU",
-   "last": 101.18,
-   "chg_pct": 0.38,
-   "chg_1m_pct": 2.38,
+   "last": 100.8,
+   "chg_pct": 0.14,
+   "chg_1m_pct": 2.69,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-24"
   },
   {
    "ticker": "AIR.PA",
    "name": "Airbus",
    "market": "EU",
-   "last": 209.8,
-   "chg_pct": -0.19,
-   "chg_1m_pct": 8.23,
+   "last": 210.2,
+   "chg_pct": -0.07,
+   "chg_1m_pct": 10.63,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-24"
   },
   {
    "ticker": "BNP.PA",
    "name": "BNP Paribas",
    "market": "EU",
-   "last": 96.07,
-   "chg_pct": 0.59,
-   "chg_1m_pct": 5.99,
+   "last": 95.51,
+   "chg_pct": 0.22,
+   "chg_1m_pct": 8.26,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-24"
   },
   {
    "ticker": "SU.PA",
    "name": "Schneider Electric",
    "market": "EU",
-   "last": 235.75,
-   "chg_pct": -0.04,
-   "chg_1m_pct": 7.62,
+   "last": 235.85,
+   "chg_pct": 0.0,
+   "chg_1m_pct": 8.86,
    "above_sma200": false,
-   "date": "2026-12-28"
+   "date": "2026-12-24"
   },
   {
    "ticker": "IBE.MC",
    "name": "Iberdrola",
    "market": "EU",
    "last": 23.9,
-   "chg_pct": 0.0,
-   "chg_1m_pct": 3.78,
+   "chg_pct": 0.08,
+   "chg_1m_pct": 5.19,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-24"
   },
   {
    "ticker": "SAN.MC",
    "name": "Banco Santander",
    "market": "EU",
-   "last": 10.688,
-   "chg_pct": -0.48,
-   "chg_1m_pct": 2.38,
+   "last": 10.74,
+   "chg_pct": 1.0,
+   "chg_1m_pct": 7.1,
    "above_sma200": false,
-   "date": "2026-12-28"
+   "date": "2026-12-24"
   },
   {
    "ticker": "ITX.MC",
    "name": "Inditex",
    "market": "EU",
-   "last": 59.32,
-   "chg_pct": -0.64,
-   "chg_1m_pct": 1.19,
+   "last": 59.7,
+   "chg_pct": 0.44,
+   "chg_1m_pct": 3.9,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-24"
   },
   {
    "ticker": "INGA.AS",
    "name": "ING",
    "market": "EU",
-   "last": 27.505,
-   "chg_pct": 0.26,
-   "chg_1m_pct": 2.5,
+   "last": 27.54,
+   "chg_pct": 0.38,
+   "chg_1m_pct": 2.63,
    "above_sma200": false,
    "date": "2026-12-28"
   },
@@ -454,49 +454,49 @@
    "ticker": "NOVO-B.CO",
    "name": "Novo Nordisk",
    "market": "EU",
-   "last": 279.25,
-   "chg_pct": 1.93,
-   "chg_1m_pct": 1.8,
-   "above_sma200": true,
-   "date": "2026-12-28"
+   "last": 273.95,
+   "chg_pct": 0.18,
+   "chg_1m_pct": -0.25,
+   "above_sma200": false,
+   "date": "2026-12-23"
   },
   {
    "ticker": "NESN.SW",
    "name": "Nestle",
    "market": "EU",
-   "last": 87.17,
-   "chg_pct": 0.41,
-   "chg_1m_pct": 0.02,
+   "last": 86.81,
+   "chg_pct": 1.05,
+   "chg_1m_pct": 0.61,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "RO.SW",
    "name": "Roche",
    "market": "EU",
-   "last": 421.2,
-   "chg_pct": 0.62,
-   "chg_1m_pct": 2.48,
+   "last": 418.6,
+   "chg_pct": 0.82,
+   "chg_1m_pct": 1.55,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "NOVN.SW",
    "name": "Novartis",
    "market": "EU",
-   "last": 131.62,
-   "chg_pct": 0.66,
-   "chg_1m_pct": 2.75,
+   "last": 130.76,
+   "chg_pct": 0.9,
+   "chg_1m_pct": 1.68,
    "above_sma200": true,
-   "date": "2026-12-28"
+   "date": "2026-12-23"
   },
   {
    "ticker": "UBSG.SW",
    "name": "UBS",
    "market": "EU",
-   "last": 38.04,
-   "chg_pct": 0.63,
-   "chg_1m_pct": 3.37,
+   "last": 38.12,
+   "chg_pct": 0.85,
+   "chg_1m_pct": 3.59,
    "above_sma200": false,
    "date": "2026-12-28"
   },
@@ -504,301 +504,301 @@
    "ticker": "AAPL",
    "name": "Apple",
    "market": "US",
-   "last": 345.67,
-   "chg_pct": 0.95,
-   "chg_1m_pct": -2.37,
+   "last": 343.76,
+   "chg_pct": -0.55,
+   "chg_1m_pct": -3.32,
    "above_sma200": true,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "MSFT",
    "name": "Microsoft",
    "market": "US",
-   "last": 466.63,
-   "chg_pct": 1.4,
-   "chg_1m_pct": -5.95,
+   "last": 463.73,
+   "chg_pct": -0.62,
+   "chg_1m_pct": -5.35,
    "above_sma200": true,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "NVDA",
    "name": "Nvidia",
    "market": "US",
-   "last": 141.83,
-   "chg_pct": 0.72,
-   "chg_1m_pct": -8.57,
+   "last": 141.85,
+   "chg_pct": 0.01,
+   "chg_1m_pct": -4.84,
    "above_sma200": false,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "AMZN",
    "name": "Amazon",
    "market": "US",
-   "last": 274.21,
-   "chg_pct": 0.35,
-   "chg_1m_pct": 8.69,
+   "last": 274.04,
+   "chg_pct": -0.06,
+   "chg_1m_pct": 12.11,
    "above_sma200": true,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "GOOGL",
    "name": "Alphabet",
    "market": "US",
-   "last": 292.91,
-   "chg_pct": 1.21,
-   "chg_1m_pct": 5.05,
+   "last": 290.16,
+   "chg_pct": -0.94,
+   "chg_1m_pct": 6.33,
    "above_sma200": false,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "META",
    "name": "Meta",
    "market": "US",
-   "last": 736.89,
-   "chg_pct": 0.91,
-   "chg_1m_pct": 25.03,
+   "last": 729.11,
+   "chg_pct": -1.06,
+   "chg_1m_pct": 19.64,
    "above_sma200": true,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "TSLA",
    "name": "Tesla",
    "market": "US",
-   "last": 393.52,
-   "chg_pct": -0.13,
-   "chg_1m_pct": 2.3,
+   "last": 385.83,
+   "chg_pct": -1.95,
+   "chg_1m_pct": 1.5,
    "above_sma200": true,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "AVGO",
    "name": "Broadcom",
    "market": "US",
-   "last": 398.38,
-   "chg_pct": -0.32,
-   "chg_1m_pct": 32.56,
+   "last": 404.12,
+   "chg_pct": 1.44,
+   "chg_1m_pct": 34.57,
    "above_sma200": true,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "AMD",
    "name": "AMD",
    "market": "US",
-   "last": 481.1,
-   "chg_pct": -1.34,
-   "chg_1m_pct": 16.41,
+   "last": 484.13,
+   "chg_pct": 0.63,
+   "chg_1m_pct": 19.24,
    "above_sma200": true,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "NFLX",
    "name": "Netflix",
    "market": "US",
-   "last": 65.59,
-   "chg_pct": 1.3,
-   "chg_1m_pct": 11.41,
+   "last": 64.6,
+   "chg_pct": -1.51,
+   "chg_1m_pct": 8.74,
    "above_sma200": false,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "JPM",
    "name": "JPMorgan",
    "market": "US",
-   "last": 311.5,
-   "chg_pct": 0.81,
-   "chg_1m_pct": -1.77,
+   "last": 311.42,
+   "chg_pct": -0.03,
+   "chg_1m_pct": -1.68,
    "above_sma200": false,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "BAC",
    "name": "Bank of America",
    "market": "US",
-   "last": 47.45,
-   "chg_pct": 1.19,
-   "chg_1m_pct": -1.62,
+   "last": 47.23,
+   "chg_pct": -0.46,
+   "chg_1m_pct": -2.04,
    "above_sma200": false,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "V",
    "name": "Visa",
    "market": "US",
-   "last": 447.41,
-   "chg_pct": 1.51,
-   "chg_1m_pct": 7.35,
+   "last": 447.08,
+   "chg_pct": -0.07,
+   "chg_1m_pct": 5.35,
    "above_sma200": true,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "MA",
    "name": "Mastercard",
    "market": "US",
-   "last": 685.49,
-   "chg_pct": 1.8,
-   "chg_1m_pct": 5.88,
+   "last": 682.01,
+   "chg_pct": -0.51,
+   "chg_1m_pct": 3.34,
    "above_sma200": true,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "XOM",
    "name": "Exxon Mobil",
    "market": "US",
-   "last": 160.16,
-   "chg_pct": 0.62,
-   "chg_1m_pct": 1.22,
+   "last": 161.4,
+   "chg_pct": 0.77,
+   "chg_1m_pct": 2.1,
    "above_sma200": true,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "KO",
    "name": "Coca-Cola",
    "market": "US",
-   "last": 94.07,
-   "chg_pct": 0.51,
-   "chg_1m_pct": -3.1,
+   "last": 94.86,
+   "chg_pct": 0.84,
+   "chg_1m_pct": -2.26,
    "above_sma200": true,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "WMT",
    "name": "Walmart",
    "market": "US",
-   "last": 124.71,
-   "chg_pct": 1.1,
-   "chg_1m_pct": -5.56,
+   "last": 124.33,
+   "chg_pct": -0.3,
+   "chg_1m_pct": -5.58,
    "above_sma200": true,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "COST",
    "name": "Costco",
    "market": "US",
-   "last": 1051.8101,
-   "chg_pct": 0.5,
-   "chg_1m_pct": -3.65,
+   "last": 1053.08,
+   "chg_pct": 0.12,
+   "chg_1m_pct": -3.1,
    "above_sma200": true,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "LLY",
    "name": "Eli Lilly",
    "market": "US",
-   "last": 1349.8101,
-   "chg_pct": 1.55,
-   "chg_1m_pct": -4.1,
+   "last": 1346.24,
+   "chg_pct": -0.26,
+   "chg_1m_pct": -3.3,
    "above_sma200": true,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "UNH",
    "name": "UnitedHealth",
    "market": "US",
-   "last": 350.35,
-   "chg_pct": 1.17,
-   "chg_1m_pct": 3.14,
+   "last": 355.21,
+   "chg_pct": 1.39,
+   "chg_1m_pct": 3.27,
    "above_sma200": false,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "JNJ",
    "name": "Johnson & Johnson",
    "market": "US",
-   "last": 257.76,
-   "chg_pct": 0.62,
-   "chg_1m_pct": -6.76,
+   "last": 259.13,
+   "chg_pct": 0.53,
+   "chg_1m_pct": -5.41,
    "above_sma200": true,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "ORCL",
    "name": "Oracle",
    "market": "US",
-   "last": 120.04,
-   "chg_pct": 1.88,
-   "chg_1m_pct": 9.63,
+   "last": 117.71,
+   "chg_pct": -1.94,
+   "chg_1m_pct": 13.31,
    "above_sma200": false,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "CRM",
    "name": "Salesforce",
    "market": "US",
-   "last": 156.67,
-   "chg_pct": 1.87,
-   "chg_1m_pct": -18.7,
+   "last": 156.03,
+   "chg_pct": -0.41,
+   "chg_1m_pct": -20.66,
    "above_sma200": false,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "INTC",
    "name": "Intel",
    "market": "US",
-   "last": 57.07,
-   "chg_pct": -1.6,
-   "chg_1m_pct": 4.14,
+   "last": 58.44,
+   "chg_pct": 2.4,
+   "chg_1m_pct": 7.29,
    "above_sma200": false,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "MU",
    "name": "Micron",
    "market": "US",
-   "last": 760.19,
-   "chg_pct": -1.41,
-   "chg_1m_pct": 20.71,
+   "last": 746.26,
+   "chg_pct": -1.81,
+   "chg_1m_pct": 24.14,
    "above_sma200": false,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "QCOM",
    "name": "Qualcomm",
    "market": "US",
-   "last": 164.86,
-   "chg_pct": 0.41,
-   "chg_1m_pct": 0.49,
+   "last": 164.41,
+   "chg_pct": -0.27,
+   "chg_1m_pct": -1.98,
    "above_sma200": false,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "PLTR",
    "name": "Palantir",
    "market": "US",
-   "last": 208.16,
-   "chg_pct": 0.16,
-   "chg_1m_pct": 29.15,
+   "last": 206.82,
+   "chg_pct": -0.64,
+   "chg_1m_pct": 26.43,
    "above_sma200": true,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "UBER",
    "name": "Uber",
    "market": "US",
-   "last": 61.67,
-   "chg_pct": 0.74,
-   "chg_1m_pct": -4.68,
+   "last": 60.86,
+   "chg_pct": -1.31,
+   "chg_1m_pct": -8.27,
    "above_sma200": false,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "DIS",
    "name": "Disney",
    "market": "US",
-   "last": 136.27,
-   "chg_pct": 0.99,
-   "chg_1m_pct": 12.1,
+   "last": 135.3,
+   "chg_pct": -0.71,
+   "chg_1m_pct": 8.56,
    "above_sma200": true,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   },
   {
    "ticker": "BA",
    "name": "Boeing",
    "market": "US",
-   "last": 162.22,
-   "chg_pct": 0.64,
-   "chg_1m_pct": -0.84,
+   "last": 161.74,
+   "chg_pct": -0.3,
+   "chg_1m_pct": -1.7,
    "above_sma200": false,
-   "date": "2026-12-24"
+   "date": "2026-12-28"
   }
  ],
  "meta": [
@@ -808,11 +808,11 @@
   },
   {
    "label": "Generato",
-   "value": "2026-12-28T10:59Z"
+   "value": "2026-12-29T06:42Z"
   },
   {
    "label": "market_report.py",
-   "value": "\"\"\"\nDati per il report del mattino (indici, settori, titoli, termometro, sistema).\n\nGira su GitHub Actions (workflow \"Report mercati\") perche' Yahoo Finance e'\nraggiungibile solo da li'. Scrive in docs/report/ un file JSON per sezione,\nnel formato {\"rows\": [...], \"meta\": [...]}, che poi viene caricato nella\npagina del report. Nessun importo personale: solo prezzi e variazioni.\n\"\"\"\n\nimport json\nimport math\nimport os\nfrom datetime import datetime, timezone\n\nimport pandas as pd\n\nfrom common import BASE_DIR as ROOT, download_history, load_config, load_json\nfrom indicators import sma\nfrom pac import market_state\n\nOUT_DIR = os.path.join(ROOT, \"docs\", \"report\")\n\n# (ticker Yahoo, nome, gruppo)\nTILES = [\n    (\"FTSEMIB.MI\", \"FTSE MIB\", \"Europa\"),\n    (\"^STOXX50E\", \"Euro Stoxx 50\", \"Europa\"),\n    (\"^GDAXI\", \"DAX\", \"Europa\"),\n    (\"^GSPC\", \"S&P 500\", \"USA\"),\n    (\"^IXIC\", \"Nasdaq\", \"USA\"),\n    (\"^N225\", \"Nikkei 225\", \"Asia\"),\n    (\"^VIX\", \"VIX (paura)\", \"Rischio\"),\n    (\"EURUSD=X\", \"EUR/USD\", \"Valute e materie prime\"),\n    (\"GC=F\", \"Oro\", \"Valute e materie prime\"),\n    (\"BZ=F\", \"Petrolio Brent\", \"Valute e materie prime\"),\n    (\"^TNX\", \"Rendimento USA 10 anni\", \"Tassi\"),\n    (\"BTC-USD\", \"Bitcoin\", \"Cripto\"),\n]\n\nSECTORS = [\n    (\"XLK\", \"Tecnologia\"), (\"XLC\", \"Comunicazione\"), (\"XLY\", \"Consumi discrezionali\"),\n    (\"XLF\", \"Finanza\"), (\"XLV\", \"Salute\"), (\"XLI\", \"Industria\"), (\"XLE\", \"Energia\"),\n    (\"XLB\", \"Materiali\"), (\"XLP\", \"Beni di prima necessita'\"), (\"XLU\", \"Utility\"),\n    (\"XLRE\", \"Immobiliare\"),\n]\n\nHISTORY_SESSIONS = 66  # circa 3 mesi per i mini grafici\n\n\ndef pct(a, b):\n    if a is None or b is None or not b or any(math.isnan(x) for x in (a, b)):\n        return None\n    return round((a / b - 1) * 100, 2)\n\n\ndef changes(close: pd.Series) -> dict:\n    close = close.dropna()\n    last = float(close.iloc[-1])\n    prev = float(close.iloc[-2]) if len(close) > 1 else None\n    m1 = float(close.iloc[-22]) if len(close) > 22 else None\n    year_start = close[close.index.year < close.index[-1].year]\n    ytd_base = float(year_start.iloc[-1]) if len(year_start) else None\n    return {\n        \"date\": close.index[-1].date().isoformat(),\n        \"last\": round(last, 4),\n        \"chg_pct\": pct(last, prev),\n        \"chg_1m_pct\": pct(last, m1),\n        \"ytd_pct\": pct(last, ytd_base),\n    }\n\n\ndef meta(source: str, generated: str) -> list:\n    with open(os.path.abspath(__file__), encoding=\"utf-8\") as f:\n        code = f.read()\n    return [\n        {\"label\": \"Fonte\", \"value\": source},\n        {\"label\": \"Generato\", \"value\": generated},\n        {\"label\": \"market_report.py\", \"value\": code, \"type\": \"code\", \"lang\": \"python\"},\n    ]\n\n\ndef write(name: str, rows: list, source: str, generated: str):\n    os.makedirs(OUT_DIR, exist_ok=True)\n    path = os.path.join(OUT_DIR, f\"{name}.json\")\n    with open(path, \"w\", encoding=\"utf-8\") as f:\n        json.dump({\"rows\": rows, \"meta\": meta(source, generated)}, f, ensure_ascii=False, indent=1, allow_nan=False)\n    print(\"Scritto\", path, len(rows), \"righe\")\n\n\ndef main():\n    generated = datetime.now(timezone.utc).strftime(\"%Y-%m-%dT%H:%MZ\")\n    config = load_config()\n    universe = load_json(os.path.join(ROOT, \"universe.json\"), {\"stocks\": []})[\"stocks\"]\n    pac_cfg = config.get(\"pac\", {})\n    ref = pac_cfg.get(\"reference_ticker\", \"CW8.PA\")\n\n    tickers = sorted({t for t, _, _ in TILES} | {t for t, _ in SECTORS} | {s[\"ticker\"] for s in universe} | {ref})\n    data = download_history(tickers, \"2y\")\n    yahoo = \"Yahoo Finance (yfinance), prezzi di chiusura rettificati\"\n\n    # --- indici e mercati\n    tiles, history = [], []\n    for order, (t, name, group) in enumerate(TILES):\n        if t not in data:\n            continue\n        close = data[t][\"Close\"].dropna()\n        tiles.append({\"order\": order, \"ticker\": t, \"name\": name, \"group\": group, **changes(close)})\n        for d, v in close.iloc[-HISTORY_SESSIONS:].items():\n            history.append({\"ticker\": t, \"date\": d.date().isoformat(), \"close\": round(float(v), 4)})\n    write(\"mercati\", tiles, yahoo, generated)\n    write(\"storico\", history, yahoo, generated)\n\n    # --- settori USA (ETF Select Sector SPDR)\n    sectors = []\n    for t, name in SECTORS:\n        if t in data:\n            c = changes(data[t][\"Close\"])\n            sectors.append({\"ticker\": t, \"sector\": name, \"chg_pct\": c[\"chg_pct\"], \"chg_1m_pct\": c[\"chg_1m_pct\"], \"date\": c[\"date\"]})\n    write(\"settori\", sectors, yahoo + \"; settori USA tramite gli ETF Select Sector SPDR\", generated)\n\n    # --- titoli dell'universo\n    stocks, above = [], []\n    for s in universe:\n        t = s[\"ticker\"]\n        if t not in data:\n            continue\n        close = data[t][\"Close\"].dropna()\n        trend = sma(close, 200)\n        is_above = bool(close.iloc[-1] > trend.iloc[-1]) if pd.notna(trend.iloc[-1]) else None\n        if is_above is not None:\n            above.append(is_above)\n        c = changes(close)\n        stocks.append({\"ticker\": t, \"name\": s[\"name\"], \"market\": s.get(\"market\", \"\"), \"last\": c[\"last\"],\n                       \"chg_pct\": c[\"chg_pct\"], \"chg_1m_pct\": c[\"chg_1m_pct\"], \"above_sma200\": is_above, \"date\": c[\"date\"]})\n    write(\"titoli\", stocks, yahoo + \"; universo di universe.json\", generated)\n\n    # --- termometro\n    thermo = {\"date\": None}\n    if \"^VIX\" in data:\n        v = changes(data[\"^VIX\"][\"Close\"])\n        thermo.update({\"vix\": round(v[\"last\"], 2), \"vix_chg_pct\": v[\"chg_pct\"], \"date\": v[\"date\"]})\n    thermo[\"breadth_pct\"] = round(sum(above) / len(above) * 100, 1) if above else None\n    thermo[\"breadth_count\"] = f\"{sum(above)} su {len(above)}\"\n    if ref in data:\n        st = market_state(data[ref][\"Close\"].dropna(), pac_cfg)\n        thermo.update({\"world_drawdown_pct\": st[\"drawdown_pct\"], \"world_above_sma_pct\": st[\"above_sma_pct\"],\n                       \"pac_multiplier\": st[\"multiplier\"]})\n    write(\"termometro\", [thermo], yahoo + f\"; VIX, quota dei titoli dell'universo sopra la media a 200 giorni, {ref} per il PAC\", generated)\n\n    # --- il nostro sistema (operazioni simulate e segnali)\n    state = load_json(os.path.join(ROOT, \"docs\", \"state.json\"), {})\n    log = load_json(os.path.join(ROOT, \"docs\", \"swing_log.json\"), {\"trades\": []})\n    system = []\n    for sct in state.get(\"setups_today\", []) or []:\n        if sct.get(\"eligible\"):\n            system.append({\"kind\": \"Nuovo segnale\", \"name\": sct.get(\"name\"), \"ticker\": sct.get(\"ticker\"),\n                           \"setup\": sct.get(\"setup\"), \"status\": \"segnale\", \"return_pct\": None, \"days\": None,\n                           \"entry\": sct.get(\"entry\"), \"stop\": sct.get(\"stop\"), \"target\": sct.get(\"target\")})\n    trades = sorted(log.get(\"trades\", []), key=lambda x: x.get(\"signal_date\", \"\"), reverse=True)\n    for tr in trades[:8]:\n        if tr.get(\"status\") not in (\"open\", \"pending\", \"closed\"):\n            continue\n        system.append({\"kind\": \"Operazione simulata\", \"name\": tr.get(\"name\"), \"ticker\": tr.get(\"ticker\"),\n                       \"setup\": tr.get(\"setup\"), \"status\": {\"open\": \"aperta\", \"pending\": \"in attesa\", \"closed\": \"chiusa\"}[tr[\"status\"]],\n                       \"return_pct\": tr.get(\"return_pct\"), \"days\": tr.get(\"days\"), \"entry\": tr.get(\"entry\"),\n                       \"stop\": tr.get(\"stop\"), \"target\": tr.get(\"target\"), \"exit_reason\": tr.get(\"exit_reason\"),\n                       \"exit_date\": tr.get(\"exit_date\")})\n    write(\"sistema\", system, \"Stato del sistema (docs/state.json, docs/swing_log.json): operazioni simulate, nessun importo\", generated)\n\n\nif __name__ == \"__main__\":\n    main()\n",
+   "value": "\"\"\"\nDati per il report del mattino (indici, settori, titoli, termometro, sistema).\n\nGira su GitHub Actions (workflow \"Report mercati\") perche' Yahoo Finance e'\nraggiungibile solo da li'. Scrive in docs/report/ un file JSON per sezione,\nnel formato {\"rows\": [...], \"meta\": [...]}, che poi viene caricato nella\npagina del report. Nessun importo personale: solo prezzi e variazioni.\n\"\"\"\n\nimport json\nimport math\nimport os\nfrom datetime import datetime, timezone\n\nimport pandas as pd\n\nfrom common import BASE_DIR as ROOT, download_history, load_config, load_json\nfrom indicators import sma\nfrom pac import market_state\n\nOUT_DIR = os.path.join(ROOT, \"docs\", \"report\")\n\n# (ticker Yahoo, nome, gruppo)\nTILES = [\n    (\"FTSEMIB.MI\", \"FTSE MIB\", \"Europa\"),\n    (\"^STOXX50E\", \"Euro Stoxx 50\", \"Europa\"),\n    (\"^GDAXI\", \"DAX\", \"Europa\"),\n    (\"^GSPC\", \"S&P 500\", \"USA\"),\n    (\"^IXIC\", \"Nasdaq\", \"USA\"),\n    (\"^N225\", \"Nikkei 225\", \"Asia\"),\n    (\"^VIX\", \"VIX (paura)\", \"Rischio\"),\n    (\"EURUSD=X\", \"EUR/USD\", \"Valute e materie prime\"),\n    (\"GC=F\", \"Oro\", \"Valute e materie prime\"),\n    (\"BZ=F\", \"Petrolio Brent\", \"Valute e materie prime\"),\n    (\"^TNX\", \"Rendimento USA 10 anni\", \"Tassi\"),\n    (\"BTC-USD\", \"Bitcoin\", \"Cripto\"),\n]\n\nSECTORS = [\n    (\"XLK\", \"Tecnologia\"), (\"XLC\", \"Comunicazione\"), (\"XLY\", \"Consumi discrezionali\"),\n    (\"XLF\", \"Finanza\"), (\"XLV\", \"Salute\"), (\"XLI\", \"Industria\"), (\"XLE\", \"Energia\"),\n    (\"XLB\", \"Materiali\"), (\"XLP\", \"Beni di prima necessità\"), (\"XLU\", \"Utility\"),\n    (\"XLRE\", \"Immobiliare\"),\n]\n\nHISTORY_SESSIONS = 66  # circa 3 mesi per i mini grafici\n\n\ndef pct(a, b):\n    if a is None or b is None or not b or any(math.isnan(x) for x in (a, b)):\n        return None\n    return round((a / b - 1) * 100, 2)\n\n\ndef changes(close: pd.Series) -> dict:\n    close = close.dropna()\n    last = float(close.iloc[-1])\n    prev = float(close.iloc[-2]) if len(close) > 1 else None\n    m1 = float(close.iloc[-22]) if len(close) > 22 else None\n    year_start = close[close.index.year < close.index[-1].year]\n    ytd_base = float(year_start.iloc[-1]) if len(year_start) else None\n    return {\n        \"date\": close.index[-1].date().isoformat(),\n        \"last\": round(last, 4),\n        \"chg_pct\": pct(last, prev),\n        \"chg_1m_pct\": pct(last, m1),\n        \"ytd_pct\": pct(last, ytd_base),\n    }\n\n\ndef meta(source: str, generated: str) -> list:\n    with open(os.path.abspath(__file__), encoding=\"utf-8\") as f:\n        code = f.read()\n    return [\n        {\"label\": \"Fonte\", \"value\": source},\n        {\"label\": \"Generato\", \"value\": generated},\n        {\"label\": \"market_report.py\", \"value\": code, \"type\": \"code\", \"lang\": \"python\"},\n    ]\n\n\ndef write(name: str, rows: list, source: str, generated: str):\n    os.makedirs(OUT_DIR, exist_ok=True)\n    path = os.path.join(OUT_DIR, f\"{name}.json\")\n    with open(path, \"w\", encoding=\"utf-8\") as f:\n        json.dump({\"rows\": rows, \"meta\": meta(source, generated)}, f, ensure_ascii=False, indent=1, allow_nan=False)\n    print(\"Scritto\", path, len(rows), \"righe\")\n\n\ndef main():\n    generated = datetime.now(timezone.utc).strftime(\"%Y-%m-%dT%H:%MZ\")\n    config = load_config()\n    universe = load_json(os.path.join(ROOT, \"universe.json\"), {\"stocks\": []})[\"stocks\"]\n    pac_cfg = config.get(\"pac\", {})\n    ref = pac_cfg.get(\"reference_ticker\", \"CW8.PA\")\n\n    tickers = sorted({t for t, _, _ in TILES} | {t for t, _ in SECTORS} | {s[\"ticker\"] for s in universe} | {ref})\n    data = download_history(tickers, \"2y\")\n    yahoo = \"Yahoo Finance (yfinance), prezzi di chiusura rettificati\"\n\n    # --- indici e mercati\n    tiles, history = [], []\n    for order, (t, name, group) in enumerate(TILES):\n        if t not in data:\n            continue\n        close = data[t][\"Close\"].dropna()\n        tiles.append({\"order\": order, \"ticker\": t, \"name\": name, \"group\": group, **changes(close)})\n        for d, v in close.iloc[-HISTORY_SESSIONS:].items():\n            history.append({\"ticker\": t, \"date\": d.date().isoformat(), \"close\": round(float(v), 4)})\n    write(\"mercati\", tiles, yahoo, generated)\n    write(\"storico\", history, yahoo, generated)\n\n    # --- settori USA (ETF Select Sector SPDR)\n    sectors = []\n    for t, name in SECTORS:\n        if t in data:\n            c = changes(data[t][\"Close\"])\n            sectors.append({\"ticker\": t, \"sector\": name, \"chg_pct\": c[\"chg_pct\"], \"chg_1m_pct\": c[\"chg_1m_pct\"], \"date\": c[\"date\"]})\n    write(\"settori\", sectors, yahoo + \"; settori USA tramite gli ETF Select Sector SPDR\", generated)\n\n    # --- titoli dell'universo\n    stocks, above = [], []\n    for s in universe:\n        t = s[\"ticker\"]\n        if t not in data:\n            continue\n        close = data[t][\"Close\"].dropna()\n        trend = sma(close, 200)\n        is_above = bool(close.iloc[-1] > trend.iloc[-1]) if pd.notna(trend.iloc[-1]) else None\n        if is_above is not None:\n            above.append(is_above)\n        c = changes(close)\n        stocks.append({\"ticker\": t, \"name\": s[\"name\"], \"market\": s.get(\"market\", \"\"), \"last\": c[\"last\"],\n                       \"chg_pct\": c[\"chg_pct\"], \"chg_1m_pct\": c[\"chg_1m_pct\"], \"above_sma200\": is_above, \"date\": c[\"date\"]})\n    write(\"titoli\", stocks, yahoo + \"; universo di universe.json\", generated)\n\n    # --- termometro\n    thermo = {\"date\": None}\n    if \"^VIX\" in data:\n        v = changes(data[\"^VIX\"][\"Close\"])\n        thermo.update({\"vix\": round(v[\"last\"], 2), \"vix_chg_pct\": v[\"chg_pct\"], \"date\": v[\"date\"]})\n    thermo[\"breadth_pct\"] = round(sum(above) / len(above) * 100, 1) if above else None\n    thermo[\"breadth_count\"] = f\"{sum(above)} su {len(above)}\"\n    if ref in data:\n        st = market_state(data[ref][\"Close\"].dropna(), pac_cfg)\n        thermo.update({\"world_drawdown_pct\": st[\"drawdown_pct\"], \"world_above_sma_pct\": st[\"above_sma_pct\"],\n                       \"pac_multiplier\": st[\"multiplier\"]})\n    write(\"termometro\", [thermo], yahoo + f\"; VIX, quota dei titoli dell'universo sopra la media a 200 giorni, {ref} per il PAC\", generated)\n\n    # --- il nostro sistema (operazioni simulate e segnali)\n    state = load_json(os.path.join(ROOT, \"docs\", \"state.json\"), {})\n    log = load_json(os.path.join(ROOT, \"docs\", \"swing_log.json\"), {\"trades\": []})\n    system = []\n    for sct in state.get(\"setups_today\", []) or []:\n        if sct.get(\"eligible\"):\n            system.append({\"kind\": \"Nuovo segnale\", \"name\": sct.get(\"name\"), \"ticker\": sct.get(\"ticker\"),\n                           \"setup\": sct.get(\"setup\"), \"status\": \"segnale\", \"return_pct\": None, \"days\": None,\n                           \"entry\": sct.get(\"entry\"), \"stop\": sct.get(\"stop\"), \"target\": sct.get(\"target\")})\n    trades = sorted(log.get(\"trades\", []), key=lambda x: x.get(\"signal_date\", \"\"), reverse=True)\n    for tr in trades[:8]:\n        if tr.get(\"status\") not in (\"open\", \"pending\", \"closed\"):\n            continue\n        system.append({\"kind\": \"Operazione simulata\", \"name\": tr.get(\"name\"), \"ticker\": tr.get(\"ticker\"),\n                       \"setup\": tr.get(\"setup\"), \"status\": {\"open\": \"aperta\", \"pending\": \"in attesa\", \"closed\": \"chiusa\"}[tr[\"status\"]],\n                       \"return_pct\": tr.get(\"return_pct\"), \"days\": tr.get(\"days\"), \"entry\": tr.get(\"entry\"),\n                       \"stop\": tr.get(\"stop\"), \"target\": tr.get(\"target\"), \"exit_reason\": tr.get(\"exit_reason\"),\n                       \"exit_date\": tr.get(\"exit_date\")})\n    write(\"sistema\", system, \"Stato del sistema (docs/state.json, docs/swing_log.json): operazioni simulate, nessun importo\", generated)\n\n\nif __name__ == \"__main__\":\n    main()\n",
    "type": "code",
    "lang": "python"
   }
