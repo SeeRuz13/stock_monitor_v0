@@ -14,7 +14,7 @@ from datetime import datetime, timezone
 
 import pandas as pd
 
-from common import BASE_DIR as ROOT, download_history, load_config, load_json
+from common import BASE_DIR as ROOT, download_history, last_date, load_config, load_json, refresh_stale
 from indicators import sma
 from pac import market_state
 
@@ -95,6 +95,23 @@ def main():
 
     tickers = sorted({t for t, _, _ in TILES} | {t for t, _ in SECTORS} | {s["ticker"] for s in universe} | {ref})
     data = download_history(tickers, "2y")
+
+    # il download multiplo a volte non ha le ultime sedute di alcuni titoli
+    # (visto con molti .MI fermi a giorni prima): riprova uno per uno rispetto
+    # alla seduta piu' recente del loro mercato; quelli ancora indietro non
+    # mostrano la variazione del giorno, per non spacciarla per quella di ieri
+    stale = set()
+    by_market = {}
+    for s in universe:
+        by_market.setdefault(s.get("market", ""), []).append(s["ticker"])
+    for market, group in by_market.items():
+        dates = [last_date(data[t]) for t in group if t in data]
+        if not dates:
+            continue
+        target = max(dates)
+        stale |= set(refresh_stale(data, [t for t in group if t in data and last_date(data[t]) < target], target, "2y"))
+    if stale:
+        print("Titoli ancora non aggiornati:", ", ".join(sorted(stale)))
     yahoo = "Yahoo Finance (yfinance), prezzi di chiusura rettificati"
 
     # --- indici e mercati
@@ -130,7 +147,7 @@ def main():
             above.append(is_above)
         c = changes(close)
         stocks.append({"ticker": t, "name": s["name"], "market": s.get("market", ""), "last": c["last"],
-                       "chg_pct": c["chg_pct"], "chg_1m_pct": c["chg_1m_pct"], "above_sma200": is_above, "date": c["date"]})
+                       "chg_pct": None if t in stale else c["chg_pct"], "chg_1m_pct": c["chg_1m_pct"], "above_sma200": is_above, "date": c["date"]})
     write("titoli", stocks, yahoo + "; universo di universe.json", generated)
 
     # --- termometro
