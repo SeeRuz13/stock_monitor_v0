@@ -53,7 +53,7 @@
       "id": "LDO.MI-2026-12-03-breakout",
       "ticker": "LDO.MI",
       "name": "Leonardo",
-      "status": "open",
+      "status": "closed",
       "setup": "breakout",
       "signal_date": "2026-12-03",
       "entry_ref": 55.37,
@@ -65,10 +65,13 @@
       "indicative_target": 61.7278,
       "entry_date": "2026-12-04",
       "entry": 55.14,
-      "return_pct": 10.931,
-      "r_multiple": 2.044,
+      "return_pct": 11.724,
+      "r_multiple": 2.192,
       "last_price": 61.29,
-      "days": 14
+      "days": 15,
+      "exit_date": "2026-12-28",
+      "exit": 61.7278,
+      "exit_reason": "obiettivo"
     }
   ],
   "last_weekly_summary": "2026-12-18"
