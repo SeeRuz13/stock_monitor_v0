@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-30T02:01+00:00",
+  "updated": "2026-12-31T01:49+00:00",
   "pac_market": {
     "reference": "CW8.PA",
-    "drawdown_pct": -0.04,
-    "above_sma_pct": 6.22,
+    "drawdown_pct": 0.0,
+    "above_sma_pct": 6.28,
     "multiplier": 1.0,
     "paused": true
   },
@@ -24,14 +24,14 @@
         "avg_days": 3.4
       },
       "setup": "pullback",
-      "signal_date": "2026-12-28",
-      "entry_ref": 6.884,
-      "stop": 6.5452,
+      "signal_date": "2026-12-29",
+      "entry_ref": 6.864,
+      "stop": 6.5398,
       "target": null,
       "exit_on_sma": true,
       "max_days": 10,
-      "atr": 0.1355,
-      "indicative_target": 7.0084
+      "atr": 0.1297,
+      "indicative_target": 6.9532
     }
   ],
   "paper": {
