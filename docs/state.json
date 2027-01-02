@@ -1,13 +1,63 @@
 {
-  "updated": "2027-01-01T01:58+00:00",
+  "updated": "2027-01-02T02:06+00:00",
   "pac_market": {
     "reference": "CW8.PA",
-    "drawdown_pct": -0.04,
-    "above_sma_pct": 6.15,
+    "drawdown_pct": -0.62,
+    "above_sma_pct": 5.45,
     "multiplier": 1.0,
     "paused": true
   },
   "setups_today": [
+    {
+      "ticker": "V",
+      "name": "Visa",
+      "eligible": false,
+      "score": 0.097,
+      "stats": {
+        "trades": 77,
+        "win_rate": 72.7,
+        "avg_win_pct": 1.44,
+        "avg_loss_pct": -2.4,
+        "expectancy_pct": 0.396,
+        "expectancy_r": 0.097,
+        "profit_factor": 1.61,
+        "avg_days": 3.1
+      },
+      "setup": "pullback",
+      "signal_date": "2026-12-31",
+      "entry_ref": 434.24,
+      "stop": 416.5056,
+      "target": null,
+      "exit_on_sma": true,
+      "max_days": 10,
+      "atr": 7.0938,
+      "indicative_target": 443.746
+    },
+    {
+      "ticker": "AMD",
+      "name": "AMD",
+      "eligible": false,
+      "score": 0.051,
+      "stats": {
+        "trades": 75,
+        "win_rate": 62.7,
+        "avg_win_pct": 4.07,
+        "avg_loss_pct": -5.98,
+        "expectancy_pct": 0.315,
+        "expectancy_r": 0.051,
+        "profit_factor": 1.14,
+        "avg_days": 3.4
+      },
+      "setup": "pullback",
+      "signal_date": "2026-12-31",
+      "entry_ref": 466.37,
+      "stop": 394.1679,
+      "target": null,
+      "exit_on_sma": true,
+      "max_days": 10,
+      "atr": 28.8808,
+      "indicative_target": 476.32
+    },
     {
       "ticker": "META",
       "name": "Meta",
@@ -24,14 +74,89 @@
         "avg_days": 3.3
       },
       "setup": "pullback",
-      "signal_date": "2026-12-30",
-      "entry_ref": 705.19,
-      "stop": 650.7874,
+      "signal_date": "2026-12-31",
+      "entry_ref": 703.13,
+      "stop": 650.4811,
       "target": null,
       "exit_on_sma": true,
       "max_days": 10,
-      "atr": 21.7611,
-      "indicative_target": 724.696
+      "atr": 21.0595,
+      "indicative_target": 719.278
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard",
+      "eligible": false,
+      "score": -0.02,
+      "stats": {
+        "trades": 84,
+        "win_rate": 60.7,
+        "avg_win_pct": 1.57,
+        "avg_loss_pct": -2.29,
+        "expectancy_pct": 0.053,
+        "expectancy_r": -0.02,
+        "profit_factor": 1.06,
+        "avg_days": 2.7
+      },
+      "setup": "pullback",
+      "signal_date": "2026-12-31",
+      "entry_ref": 663.6,
+      "stop": 635.6837,
+      "target": null,
+      "exit_on_sma": true,
+      "max_days": 10,
+      "atr": 11.1665,
+      "indicative_target": 678.16
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "eligible": false,
+      "score": -0.052,
+      "stats": {
+        "trades": 75,
+        "win_rate": 60.0,
+        "avg_win_pct": 1.95,
+        "avg_loss_pct": -3.33,
+        "expectancy_pct": -0.162,
+        "expectancy_r": -0.052,
+        "profit_factor": 0.88,
+        "avg_days": 3.0
+      },
+      "setup": "pullback",
+      "signal_date": "2026-12-31",
+      "entry_ref": 270.02,
+      "stop": 254.1427,
+      "target": null,
+      "exit_on_sma": true,
+      "max_days": 10,
+      "atr": 6.3509,
+      "indicative_target": 272.82
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "eligible": false,
+      "score": -0.079,
+      "stats": {
+        "trades": 91,
+        "win_rate": 59.3,
+        "avg_win_pct": 1.65,
+        "avg_loss_pct": -2.72,
+        "expectancy_pct": -0.125,
+        "expectancy_r": -0.079,
+        "profit_factor": 0.89,
+        "avg_days": 3.4
+      },
+      "setup": "pullback",
+      "signal_date": "2026-12-31",
+      "entry_ref": 337.33,
+      "stop": 321.9147,
+      "target": null,
+      "exit_on_sma": true,
+      "max_days": 10,
+      "atr": 6.1661,
+      "indicative_target": 342.028
     }
   ],
   "paper": {
